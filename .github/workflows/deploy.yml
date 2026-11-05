@@ -3,10 +3,22 @@ name: Deploy to cPanel
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (list what would change, upload nothing)"
+        type: boolean
+        default: true
+
+# Never run two FTP syncs at once; they would race on the state file.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -16,5 +28,29 @@ jobs:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
           local-dir: ./
+          # The deploy@ealsuite.com FTP account already opens in public_html.
           server-dir: ./
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          log-level: standard
+          # Only files listed in .ftp-deploy-sync-state.json (i.e. files this
+          # action uploaded earlier) are ever deleted from the server, so
+          # uploads/, cache, backups, etc. on the server are left alone.
+          # wp-config.php: repo copy is CHANGE_ME placeholders; live one has real creds.
+          # .htaccess: live copy carries the LiteSpeed Cache block the repo lacks.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            .claude/**
+            wp-config.php
+            .htaccess
+            *Password*.txt
+            *.sql
+            *.sql.gz
+            .env
+            wp-content/uploads/**
+            wp-content/cache/**
+            wp-content/litespeed/**
+            wp-content/upgrade/**
