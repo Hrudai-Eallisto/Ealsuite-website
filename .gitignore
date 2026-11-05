@@ -1,0 +1,27 @@
+# Secrets & data — never commit
+# wp-config.php is tracked with CHANGE_ME placeholders only; fill real values on the server.
+*.sql
+*.sql.gz
+*.wpress
+*.zip
+.env
+*Password*.txt
+
+# Logs
+error_log
+debug.log
+*.log
+
+# Uploaded media lives on the server (keep only the script-blocking .htaccess)
+wp-content/uploads/*
+!wp-content/uploads/.htaccess
+
+# Generated / caches / backups
+wp-content/cache/
+wp-content/litespeed/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/ai1wm-backups/
+wp-content/backups-dup-lite/
+wp-content/wp-staging/
+wp-content/wpvivid*/

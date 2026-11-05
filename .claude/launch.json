@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ealsuite-local",
+      "runtimeExecutable": "C:/xampp/php/php.exe",
+      "runtimeArgs": [
+        "-d", "memory_limit=512M",
+        "-d", "max_execution_time=120",
+        "-S", "localhost:8080",
+        "-t", "C:/Users/HRUDAI~1/AppData/Local/Temp/claude/C--Users-hrudai-04--claude-spares-spare-sPR2VO/140aa2ce-9a82-4e3d-b855-caf84265a27a/scratchpad/local-site",
+        "C:/Users/HRUDAI~1/AppData/Local/Temp/claude/C--Users-hrudai-04--claude-spares-spare-sPR2VO/140aa2ce-9a82-4e3d-b855-caf84265a27a/scratchpad/router.php"
+      ],
+      "port": 8080
+    },
+    {
+      "name": "live-reference-mirror",
+      "runtimeExecutable": "C:/xampp/php/php.exe",
+      "runtimeArgs": [
+        "-S", "localhost:8090",
+        "C:/Users/HRUDAI~1/AppData/Local/Temp/claude/C--Users-hrudai-04--claude-spares-spare-sPR2VO/140aa2ce-9a82-4e3d-b855-caf84265a27a/scratchpad/tools/mirror.php"
+      ],
+      "port": 8090
+    }
+  ]
+}
