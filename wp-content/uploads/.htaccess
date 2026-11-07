@@ -1,5 +1,0 @@
-# Uploads hold media only — never execute scripts from here.
-<FilesMatch "\.(php|php[0-9]|phtml|phar|pl|py|cgi|sh|asp|aspx|jsp)$">
-	Require all denied
-</FilesMatch>
-Options -Indexes -ExecCGI

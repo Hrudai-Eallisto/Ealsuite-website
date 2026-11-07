@@ -1,0 +1,215 @@
+# ealsuite.com — static Next.js export served by Apache (cPanel).
+# This file is copied to public_html by the deploy workflow; edit it in public/.htaccess.
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Canonical host: https://ealsuite.com (WordPress used to enforce this in PHP).
+RewriteCond %{HTTP_HOST} ^www\.ealsuite\.com$ [NC]
+RewriteRule ^ https://ealsuite.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{REQUEST_URI} !^/[.]well-known/
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+# Old URLs: the site used to live in /ae/ (a separate install); five industry pages also changed slug.
+RewriteRule ^ae/manufacturing/?$ /manufacturing-erp-uae/ [R=301,L]
+RewriteRule ^ae/construction-projects/?$ /construction-projects-erp-uae/ [R=301,L]
+RewriteRule ^ae/professional-services/?$ /professional-services-erp-uae/ [R=301,L]
+RewriteRule ^ae/saas-subscription/?$ /saas-subscription-erp-uae/ [R=301,L]
+RewriteRule ^ae/trading-and-wholesale-distribution/?$ /trading-and-wholesale-distribution-erp-uae/ [R=301,L]
+RewriteRule ^ae(?:/(.*))?$ /$1 [R=301,L]
+RewriteRule ^staging-ae(/|$) - [G,L]
+
+# Leftover WordPress URLs.
+RewriteRule ^sitemap_index[.]xml$ /sitemap.xml [R=301,L]
+RewriteRule ^page-sitemap[.]xml$ /sitemap.xml [R=301,L]
+RewriteRule ^category/uncategorized/?$ /blog/ [R=301,L]
+
+# Next.js asks for /<page>/__next.<page>.__PAGE__.txt but the export writes
+# /<page>/__next.<page>/__PAGE__.txt — map one to the other.
+RewriteRule ^(.*/)?(__next\.[^/]+)\.(__PAGE__\.txt)$ $1$2/$3 [L]
+</IfModule>
+
+# Images moved from /wp-content/uploads/ to /images/ (keeps old links and social previews working).
+<IfModule mod_alias.c>
+Redirect 301 /wp-content/uploads/2025/02/Ealsuit-Logo.png /images/Ealsuit-Logo.webp
+Redirect 301 /wp-content/uploads/2025/02/ealsuite-erp-uae.png /images/ealsuite-erp-uae.webp
+Redirect 301 /wp-content/uploads/2025/02/ealsuite-product-integration.png /images/ealsuite-product-integration.webp
+Redirect 301 /wp-content/uploads/2025/02/ealsuite-product-overview.png /images/ealsuite-product-overview.webp
+Redirect 301 /wp-content/uploads/2025/04/1-1.png /images/1-1.webp
+Redirect 301 /wp-content/uploads/2025/04/1.png /images/1.webp
+Redirect 301 /wp-content/uploads/2025/04/10.png /images/10.webp
+Redirect 301 /wp-content/uploads/2025/04/11.png /images/11.webp
+Redirect 301 /wp-content/uploads/2025/04/12.png /images/12.webp
+Redirect 301 /wp-content/uploads/2025/04/13.png /images/13.webp
+Redirect 301 /wp-content/uploads/2025/04/2-1.png /images/2-1.webp
+Redirect 301 /wp-content/uploads/2025/04/3-1.png /images/3-1.webp
+Redirect 301 /wp-content/uploads/2025/04/4-1.png /images/4-1.webp
+Redirect 301 /wp-content/uploads/2025/04/5-1.png /images/5-1.webp
+Redirect 301 /wp-content/uploads/2025/04/6-1.png /images/6-1.webp
+Redirect 301 /wp-content/uploads/2025/04/7.png /images/7.webp
+Redirect 301 /wp-content/uploads/2025/04/8.png /images/og/8.png
+Redirect 301 /wp-content/uploads/2025/04/9.png /images/9.webp
+Redirect 301 /wp-content/uploads/2025/04/accounting-1.png /images/accounting-1.webp
+Redirect 301 /wp-content/uploads/2025/04/accounting.png /images/accounting.webp
+Redirect 301 /wp-content/uploads/2025/04/appointment.png /images/appointment.webp
+Redirect 301 /wp-content/uploads/2025/04/arab-businessman-using-interactive-world-map-modern-office-scaled.jpg /images/arab-businessman-using-interactive-world-map-modern-office-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/Are-these-some-of-the-challenges-you-are-facing_-1.jpg /images/Are-these-some-of-the-challenges-you-are-facing_-1.webp
+Redirect 301 /wp-content/uploads/2025/04/Are-these-some-of-the-challenges-you-are-facing_-1.png /images/Are-these-some-of-the-challenges-you-are-facing_-1-png.webp
+Redirect 301 /wp-content/uploads/2025/04/Are-these-some-of-the-challenges-you-are-facing_.jpg /images/Are-these-some-of-the-challenges-you-are-facing_.webp
+Redirect 301 /wp-content/uploads/2025/04/Are-these-some-of-the-challenges-you-are-facing_.png /images/Are-these-some-of-the-challenges-you-are-facing_-png.webp
+Redirect 301 /wp-content/uploads/2025/04/Better-Integration.jpg /images/Better-Integration.webp
+Redirect 301 /wp-content/uploads/2025/04/budget.png /images/budget.webp
+Redirect 301 /wp-content/uploads/2025/04/business-concept-young-business-man-woking-financial-plan-strategy-analysis-scaled.jpg /images/business-concept-young-business-man-woking-financial-plan-strategy.webp
+Redirect 301 /wp-content/uploads/2025/04/business-people-discussing-meeting-room-scaled.jpg /images/business-people-discussing-meeting-room-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/business-people-working-with-ipad-high-angle-scaled.jpg /images/business-people-working-with-ipad-high-angle-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/business-person-looking-finance-graphs-1-scaled.jpg /images/business-person-looking-finance-graphs-1-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/business-person-looking-finance-graphs-scaled.jpg /images/og/business-person-looking-finance-graphs-scaled.jpg
+Redirect 301 /wp-content/uploads/2025/04/business-proposal.png /images/business-proposal.webp
+Redirect 301 /wp-content/uploads/2025/04/businessman-comparing-analytics-data-scaled.jpg /images/og/businessman-comparing-analytics-data-scaled.jpg
+Redirect 301 /wp-content/uploads/2025/04/check-2.png /images/check-2.webp
+Redirect 301 /wp-content/uploads/2025/04/construction.png /images/construction.webp
+Redirect 301 /wp-content/uploads/2025/04/Cost-Effective-ERP-for-Startups.png /images/Cost-Effective-ERP-for-Startups.webp
+Redirect 301 /wp-content/uploads/2025/04/Cost-Efficiency.jpg /images/Cost-Efficiency.webp
+Redirect 301 /wp-content/uploads/2025/04/customer-service-satisfaction-concept-hand-check-marks-positive-emotion-smiley-face-icon-five-stars-with-copy-space-satisfied-feedback-review-good-best-good-product-service-quality-scaled.jpg /images/customer-service-satisfaction-concept-hand-check-marks-positive.webp
+Redirect 301 /wp-content/uploads/2025/04/Customizable-ERP-for-SMEs.png /images/Customizable-ERP-for-SMEs.webp
+Redirect 301 /wp-content/uploads/2025/04/data-analytics.png /images/data-analytics.webp
+Redirect 301 /wp-content/uploads/2025/04/ealsuite_log_white.png /images/ealsuite_log_white.webp
+Redirect 301 /wp-content/uploads/2025/04/employees.png /images/employees.webp
+Redirect 301 /wp-content/uploads/2025/04/Enterprise-Level-Analytics.jpg /images/Enterprise-Level-Analytics.webp
+Redirect 301 /wp-content/uploads/2025/04/erp-enterprise-resource-planning-software-modish-business-plan-marketing-strategy-scaled.jpg /images/og/erp-enterprise-resource-planning-software-modish-business-plan.jpg
+Redirect 301 /wp-content/uploads/2025/04/executive-manager-shwoing-marketing-graphs-freelancer-woman-analyzing-company-strategy-working-partnership-project-startup-office-marketing-team-brainstorming-business-ideas-scaled.jpg /images/executive-manager-shwoing-marketing-graphs-freelancer-woman-analyzing.webp
+Redirect 301 /wp-content/uploads/2025/04/friendly-partners-handshaking-group-meeting-thanking-successful-teamwork-scaled.jpg /images/friendly-partners-handshaking-group-meeting-thanking-successful.webp
+Redirect 301 /wp-content/uploads/2025/04/Global-Collaboration.jpg /images/Global-Collaboration.webp
+Redirect 301 /wp-content/uploads/2025/04/group-business-people-working-together-meeting-room-scaled.jpg /images/group-business-people-working-together-meeting-room-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/group-people-standing-table-scaled.jpg /images/group-people-standing-table-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-1.png /images/icon-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-1_-1.png /images/icon-1_-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-1_-2.png /images/icon-1_-2.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-1_.png /images/icon-1_.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-4-1.png /images/icon-4-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-4-2.png /images/icon-4-2.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-4-3.png /images/icon-4-3.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-4.png /images/icon-4.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-5.png /images/icon-5.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-5_-1.png /images/icon-5_-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-5_-2.png /images/icon-5_-2.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-5_.png /images/icon-5_.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-6_-1.png /images/icon-6_-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-6_-2.png /images/icon-6_-2.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-6_-3.png /images/icon-6_-3.webp
+Redirect 301 /wp-content/uploads/2025/04/icon-6_.png /images/icon-6_.webp
+Redirect 301 /wp-content/uploads/2025/04/icon2_-1.png /images/icon2_-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon2_-2.png /images/icon2_-2.webp
+Redirect 301 /wp-content/uploads/2025/04/icon2_-3.png /images/icon2_-3.webp
+Redirect 301 /wp-content/uploads/2025/04/icon2_.png /images/icon2_.webp
+Redirect 301 /wp-content/uploads/2025/04/icon3.png /images/icon3.webp
+Redirect 301 /wp-content/uploads/2025/04/icon3_-1.png /images/icon3_-1.webp
+Redirect 301 /wp-content/uploads/2025/04/icon3_-2.png /images/icon3_-2.webp
+Redirect 301 /wp-content/uploads/2025/04/icon3_.png /images/icon3_.webp
+Redirect 301 /wp-content/uploads/2025/04/Improved-Decision-Making.png /images/Improved-Decision-Making.webp
+Redirect 301 /wp-content/uploads/2025/04/industry.png /images/industry.webp
+Redirect 301 /wp-content/uploads/2025/04/inventory-management.png /images/inventory-management.webp
+Redirect 301 /wp-content/uploads/2025/04/invoice.png /images/invoice.webp
+Redirect 301 /wp-content/uploads/2025/04/lead-generation.png /images/lead-generation.webp
+Redirect 301 /wp-content/uploads/2025/04/ledger.png /images/ledger.webp
+Redirect 301 /wp-content/uploads/2025/04/location-1.png /images/location-1.webp
+Redirect 301 /wp-content/uploads/2025/04/man-is-working-computer-with-graph-screen-scaled.jpg /images/man-is-working-computer-with-graph-screen-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/man-wearing-hard-hat-is-pointing-computer-screen-scaled.jpg /images/og/man-wearing-hard-hat-is-pointing-computer-screen-scaled.jpg
+Redirect 301 /wp-content/uploads/2025/04/man-working-with-infographics-indoors-scaled.jpg /images/man-working-with-infographics-indoors-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/medium-shot-colleagues-having-meeting-scaled.jpg /images/medium-shot-colleagues-having-meeting-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/medium-shot-smiley-man-warehouse-scaled.jpg /images/medium-shot-smiley-man-warehouse-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/medium-shot-woman-with-tablet-scaled.jpg /images/medium-shot-woman-with-tablet-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/midsection-man-using-mobile-phone-scaled.jpg /images/og/midsection-man-using-mobile-phone-scaled.jpg
+Redirect 301 /wp-content/uploads/2025/04/modern-equipped-computer-lab-scaled.jpg /images/modern-equipped-computer-lab-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/multi-ethnic-business-people-discussing-sticky-notes-office-modern-corporate-start-up-new-business-concept-with-entrepreneur-working-hard-scaled.jpg /images/multi-ethnic-business-people-discussing-sticky-notes-office-modern.webp
+Redirect 301 /wp-content/uploads/2025/04/office-worker-using-finance-graphs-scaled.jpg /images/office-worker-using-finance-graphs-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/online-shopping-concept-scaled.jpg /images/online-shopping-concept-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/payment.png /images/payment.webp
+Redirect 301 /wp-content/uploads/2025/04/people-analyzing-checking-finance-graphs-office-scaled.jpg /images/people-analyzing-checking-finance-graphs-office-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/performance.png /images/performance.webp
+Redirect 301 /wp-content/uploads/2025/04/photovoltaics-factory-engineer-shows-manager-facility-plans-cad-software-scaled.jpg /images/og/photovoltaics-factory-engineer-shows-manager-facility-plans-cad.jpg
+Redirect 301 /wp-content/uploads/2025/04/portrait-business-partners-greeting-one-another-by-handshaking-way-office-scaled.jpg /images/og/portrait-business-partners-greeting-one-another-by-handshaking-way.jpg
+Redirect 301 /wp-content/uploads/2025/04/pretty-concentrated-female-boss-leader-meeting-together-with-her-diverse-multiracial-colleagues-scaled.jpg /images/og/pretty-concentrated-female-boss-leader-meeting-together-with-her.jpg
+Redirect 301 /wp-content/uploads/2025/04/procurement.png /images/procurement.webp
+Redirect 301 /wp-content/uploads/2025/04/professionalism.png /images/professionalism.webp
+Redirect 301 /wp-content/uploads/2025/04/project-management-1.png /images/project-management-1.webp
+Redirect 301 /wp-content/uploads/2025/04/project-management.png /images/project-management.webp
+Redirect 301 /wp-content/uploads/2025/04/Quick-Effortless-Setup.png /images/Quick-Effortless-Setup.webp
+Redirect 301 /wp-content/uploads/2025/04/reorder.png /images/reorder.webp
+Redirect 301 /wp-content/uploads/2025/04/resources.png /images/resources.webp
+Redirect 301 /wp-content/uploads/2025/04/Scalability-and-Flexibility.jpg /images/Scalability-and-Flexibility.webp
+Redirect 301 /wp-content/uploads/2025/04/shipping-document-laptop-connection-homepage-scaled.jpg /images/shipping-document-laptop-connection-homepage-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/Smart-Automation.jpg /images/Smart-Automation.webp
+Redirect 301 /wp-content/uploads/2025/04/smartphone.png /images/smartphone.webp
+Redirect 301 /wp-content/uploads/2025/04/standard-quality-control-collage-concept-scaled.jpg /images/standard-quality-control-collage-concept-scaled.webp
+Redirect 301 /wp-content/uploads/2025/04/stock-market.png /images/stock-market.webp
+Redirect 301 /wp-content/uploads/2025/04/Streamlined-Compliance.png /images/Streamlined-Compliance.webp
+Redirect 301 /wp-content/uploads/2025/04/Streamlined-Operations.png /images/Streamlined-Operations.webp
+Redirect 301 /wp-content/uploads/2025/04/tax.png /images/tax.webp
+Redirect 301 /wp-content/uploads/2025/04/team-management.png /images/team-management.webp
+Redirect 301 /wp-content/uploads/2025/04/technological-futuristic-holograms-logistics-means-transport-scaled.jpg /images/og/technological-futuristic-holograms-logistics-means-transport-scaled.jpg
+Redirect 301 /wp-content/uploads/2025/04/using-stickers-glass-muslim-businessman-traditional-outfit-with-colleagues-office-scaled.jpg /images/using-stickers-glass-muslim-businessman-traditional-outfit-with.webp
+Redirect 301 /wp-content/uploads/2025/04/vendor.png /images/vendor.webp
+Redirect 301 /wp-content/uploads/2025/05/Best-ERP-for-Startups-in-the-UAE.png /images/og/Best-ERP-for-Startups-in-the-UAE.png
+Redirect 301 /wp-content/uploads/2025/05/customer-1.png /images/customer-1.webp
+Redirect 301 /wp-content/uploads/2025/05/data-integration.png /images/data-integration.webp
+Redirect 301 /wp-content/uploads/2025/05/ealuite-team.jpg /images/ealuite-team.webp
+Redirect 301 /wp-content/uploads/2025/05/ERP-Software-for-SMEs-in-UAE.png /images/og/ERP-Software-for-SMEs-in-UAE.png
+Redirect 301 /wp-content/uploads/2025/05/mobile-friendly.png /images/mobile-friendly.webp
+Redirect 301 /wp-content/uploads/2025/05/presentation-saudi-arabic-businessman-traditional-wear-billboard-employee-office-work-job-scaled.jpg /images/og/presentation-saudi-arabic-businessman-traditional-wear-billboard.jpg
+Redirect 301 /wp-content/uploads/2025/05/ramsankar.jpg /images/ramsankar.webp
+Redirect 301 /wp-content/uploads/2025/05/ramshad-1.jpg /images/ramshad-1.webp
+Redirect 301 /wp-content/uploads/2025/05/ramshad.jpg /images/ramshad.webp
+Redirect 301 /wp-content/uploads/2025/05/representation-user-experience-interface-design-scaled.jpg /images/og/representation-user-experience-interface-design-scaled.jpg
+Redirect 301 /wp-content/uploads/2025/05/robotic-process-automation.png /images/robotic-process-automation.webp
+Redirect 301 /wp-content/uploads/2025/05/sanjay.jpg /images/sanjay.webp
+Redirect 301 /wp-content/uploads/2025/05/varun.jpg /images/varun.webp
+Redirect 301 /wp-content/uploads/2025/05/waseem.jpg /images/waseem.webp
+</IfModule>
+
+# Never serve dotfiles, logs, dumps or archives.
+<FilesMatch "^\.">
+	Require all denied
+</FilesMatch>
+<FilesMatch "\.(sql|sql\.gz|bak|bk|log|wpress|zip|tar|gz|env|md|json)$">
+	Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+	Header always set X-Content-Type-Options "nosniff"
+	Header always set X-Frame-Options "SAMEORIGIN"
+	Header always set Referrer-Policy "strict-origin-when-cross-origin"
+	Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+	Header always set Strict-Transport-Security "max-age=31536000"
+
+	# (The server is LiteSpeed, which ignores Apache <If> blocks, so caching is set by file type.)
+	# JS/CSS are only ever Next.js build files, whose names change when their content does:
+	# cache for a year. Don't put hand-written .js/.css files in public/ without a version in the name.
+	<FilesMatch "\.(js|css)$">
+		Header set Cache-Control "public, max-age=31536000, immutable"
+	</FilesMatch>
+	# Images and fonts: a month.
+	<FilesMatch "\.(webp|png|jpe?g|svg|ico|woff2)$">
+		Header set Cache-Control "public, max-age=2592000"
+	</FilesMatch>
+	# Pages and page data: always revalidate so a deploy shows up immediately.
+	<FilesMatch "\.(html|txt)$">
+		Header set Cache-Control "public, max-age=0, must-revalidate"
+	</FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+	AddType image/webp .webp
+	AddType font/woff2 .woff2
+	AddType text/plain .txt
+</IfModule>
+
+<IfModule mod_deflate.c>
+	AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml application/xml
+</IfModule>
