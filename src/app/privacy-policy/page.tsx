@@ -148,7 +148,7 @@ export default function Page() {
                 Register. Once you register, you won’t need to do it again. Wherever you go on ealsuite.com, your information stays with you.
               </li>
             </ul>
-            <p className="wp-block-paragraph" style={{ lineHeight: "1.60" }}>
+            <p id="security" className="wp-block-paragraph" style={{ lineHeight: "1.60" }}>
               <strong>
                 SECURITY
               </strong>

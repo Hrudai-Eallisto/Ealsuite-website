@@ -1,8 +1,10 @@
+import SocialLinks from "./SocialLinks";
+
 // Site footer (identical on every page).
 export default function SiteFooter() {
   return (
     <footer className="site-footer wp-block-template-part">
-      <div className="wp-block-group has-white-color has-dark-background-color has-text-color has-background has-link-color wp-elements-1 has-global-padding is-layout-constrained wp-container-core-group-is-layout-43e57764 wp-block-group-is-layout-constrained" style={{ paddingTop: "81px", paddingBottom: "81px" }}>
+      <div className="wp-block-group has-white-color has-dark-background-color has-text-color has-background has-link-color wp-elements-1 has-global-padding is-layout-constrained wp-container-core-group-is-layout-43e57764 wp-block-group-is-layout-constrained" style={{ paddingTop: "48px", paddingBottom: "32px" }}>
         <div className="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-39e120b1 wp-block-columns-is-layout-flex">
           <div className="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
             <figure className="wp-block-image size-full is-resized">
@@ -13,6 +15,7 @@ export default function SiteFooter() {
             <p className="wp-block-paragraph">
               EalSuite, with its advanced technology, provides end-to-end ERP solutions in the UAE to automate, optimize, and transform your business operations.
             </p>
+            <SocialLinks />
           </div>
           <div className="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
             <h4 className="wp-block-heading" style={{ fontWeight: "700" }}>
@@ -47,6 +50,11 @@ export default function SiteFooter() {
               <li>
                 <a href="/terms-of-service/">
                   Terms of Service
+                </a>
+              </li>
+              <li>
+                <a href="/privacy-policy/#security">
+                  Security
                 </a>
               </li>
               <li>

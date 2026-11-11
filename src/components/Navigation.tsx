@@ -27,7 +27,7 @@ const OverlayOpen = createContext(false);
 type Opened = { click: boolean; hover: boolean; focus: boolean };
 const CLOSED: Opened = { click: false, hover: false, focus: false };
 
-function Submenu({ item }: { item: MenuGroup }) {
+function Submenu({ item, nested }: { item: MenuGroup; nested: boolean }) {
   const overlayOpen = useContext(OverlayOpen);
   const [opened, setOpened] = useState<Opened>(CLOSED);
   const li = useRef<HTMLLIElement>(null);
@@ -54,7 +54,8 @@ function Submenu({ item }: { item: MenuGroup }) {
   const onPointerLeave = (e: PointerEvent) => {
     if (e.pointerType !== "touch") close("hover");
   };
-  const onToggle = (e: React.MouseEvent<HTMLButtonElement>) => {
+  const onToggle = (e: React.MouseEvent<HTMLElement>) => {
+    e.preventDefault();
     const btn = e.currentTarget;
     if (document.activeElement !== btn) btn.focus();
     if (opened.click || opened.focus) close("click", "focus", "hover");
@@ -77,9 +78,17 @@ function Submenu({ item }: { item: MenuGroup }) {
   const classes = ["wp-block-navigation-item", "has-child", "open-on-hover-click", item.className, "wp-block-navigation-submenu"].filter(Boolean).join(" ");
   return (
     <li ref={li} tabIndex={-1} className={classes} onPointerEnter={onPointerEnter} onPointerLeave={onPointerLeave} onKeyDown={onKeyDown} onBlur={onBlur}>
-      <a className="wp-block-navigation-item__content" href="#">
-        <span className="wp-block-navigation-item__label">{item.label}</span>
-      </a>
+      {nested ? (
+        // Group heading inside the mega menu ("By Size", "By Industry"): a label, not a link.
+        <a className="wp-block-navigation-item__content">
+          <span className="wp-block-navigation-item__label">{item.label}</span>
+        </a>
+      ) : (
+        // Top-level item ("Solutions"): clicking it opens/closes its menu instead of going to "#".
+        <a className="wp-block-navigation-item__content" href="#" role="button" aria-haspopup="true" aria-expanded={overlayOpen || isOpen} onClick={onToggle}>
+          <span className="wp-block-navigation-item__label">{item.label}</span>
+        </a>
+      )}
       <button
         aria-label={`${item.label} submenu`}
         className="wp-block-navigation__submenu-icon wp-block-navigation-submenu__toggle"
@@ -91,16 +100,16 @@ function Submenu({ item }: { item: MenuGroup }) {
         </svg>
       </button>
       <ul className={["wp-block-navigation__submenu-container", item.className, "wp-block-navigation-submenu"].filter(Boolean).join(" ")}>
-        <Items items={item.children} />
+        <Items items={item.children} nested />
       </ul>
     </li>
   );
 }
 
-function Items({ items }: { items: MenuItem[] }) {
+function Items({ items, nested = false }: { items: MenuItem[]; nested?: boolean }) {
   return items.map((item) =>
     isGroup(item) ? (
-      <Submenu key={item.label} item={item} />
+      <Submenu key={item.label} item={item} nested={nested} />
     ) : (
       <li key={item.href} className="wp-block-navigation-item wp-block-navigation-link">
         <a className="wp-block-navigation-item__content" href={item.href}>
