@@ -2,10 +2,16 @@ name: Deploy to cPanel
 
 # Builds the Next.js site to static files (./out) and uploads them to public_html over FTPS.
 # Only changed files are uploaded; a normal deploy takes about a minute.
+# Also rebuilds once a day so the home page "Latest releases" section picks up new entries
+# from docs.ealsuite.com/docs/release-notes (fetched during the build) without a code change.
 
 on:
   push:
     branches: [ main ]
+  schedule:
+    # Daily at 00:17 UTC (04:17 in the UAE), a quiet time, off the busy top of the hour. Runs on main.
+    # Note: GitHub pauses scheduled runs if the repository has no activity for 60 days.
+    - cron: "17 0 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

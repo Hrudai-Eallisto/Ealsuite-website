@@ -42,6 +42,12 @@ export default function CalEmbed() {
       calLink: "ealsuite/enquiry",
     });
     Cal.ns.enquiry("ui", { hideEventTypeDetails: false, layout: "month_view" });
+    // After a successful booking, take the visitor to our own confirmation page.
+    // (cal.com fires the newer "bookingSuccessfulV2" and the older "bookingSuccessful"; handle both once.)
+    let sent = false;
+    const toConfirmation = () => { if (sent) return; sent = true; window.location.assign("/confirmation/"); };
+    Cal.ns.enquiry("on", { action: "bookingSuccessfulV2", callback: toConfirmation });
+    Cal.ns.enquiry("on", { action: "bookingSuccessful", callback: toConfirmation });
   }, []);
   return <div style={{ width: "100%", height: "100%", overflow: "scroll" }} id="my-cal-inline"></div>;
 }

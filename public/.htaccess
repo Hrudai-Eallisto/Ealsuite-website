@@ -29,6 +29,16 @@ RewriteRule ^staging-ae(/|$) - [G,L]
 RewriteRule ^sitemap_index[.]xml$ /sitemap.xml [R=301,L]
 RewriteRule ^page-sitemap[.]xml$ /sitemap.xml [R=301,L]
 RewriteRule ^category/uncategorized/?$ /blog/ [R=301,L]
+RewriteRule ^(?:category|tag)/ /blog/ [R=301,L]
+RewriteRule ^author/ /about/ [R=301,L]
+RewriteRule ^feed/?$ /blog/ [R=301,L]
+RewriteRule ^comments/feed/?$ / [R=301,L]
+# WordPress admin and API endpoints no longer exist.
+RewriteRule ^(?:wp-admin|wp-includes|wp-json)(?:/|$) - [G,L]
+RewriteRule ^(?:wp-login|xmlrpc|wp-cron)[.]php$ - [G,L]
+# Old WordPress query links (?p=123, ?page_id=45, ?s=search, ?cat=2) on the home page: drop the query.
+RewriteCond %{QUERY_STRING} (^|&)(?:p|page_id|s|cat|feed)= [NC]
+RewriteRule ^$ /? [R=301,L]
 
 # Next.js asks for /<page>/__next.<page>.__PAGE__.txt but the export writes
 # /<page>/__next.<page>/__PAGE__.txt — map one to the other.
@@ -156,11 +166,11 @@ Redirect 301 /wp-content/uploads/2025/04/team-management.png /images/team-manage
 Redirect 301 /wp-content/uploads/2025/04/technological-futuristic-holograms-logistics-means-transport-scaled.jpg /images/og/technological-futuristic-holograms-logistics-means-transport-scaled.jpg
 Redirect 301 /wp-content/uploads/2025/04/using-stickers-glass-muslim-businessman-traditional-outfit-with-colleagues-office-scaled.jpg /images/using-stickers-glass-muslim-businessman-traditional-outfit-with.webp
 Redirect 301 /wp-content/uploads/2025/04/vendor.png /images/vendor.webp
-Redirect 301 /wp-content/uploads/2025/05/Best-ERP-for-Startups-in-the-UAE.png /images/og/Best-ERP-for-Startups-in-the-UAE.png
+Redirect 301 /wp-content/uploads/2025/05/Best-ERP-for-Startups-in-the-UAE.png /images/og/Best-ERP-for-Startups-in-the-UAE.jpg
 Redirect 301 /wp-content/uploads/2025/05/customer-1.png /images/customer-1.webp
 Redirect 301 /wp-content/uploads/2025/05/data-integration.png /images/data-integration.webp
 Redirect 301 /wp-content/uploads/2025/05/ealuite-team.jpg /images/ealuite-team.webp
-Redirect 301 /wp-content/uploads/2025/05/ERP-Software-for-SMEs-in-UAE.png /images/og/ERP-Software-for-SMEs-in-UAE.png
+Redirect 301 /wp-content/uploads/2025/05/ERP-Software-for-SMEs-in-UAE.png /images/og/ERP-Software-for-SMEs-in-UAE.jpg
 Redirect 301 /wp-content/uploads/2025/05/mobile-friendly.png /images/mobile-friendly.webp
 Redirect 301 /wp-content/uploads/2025/05/presentation-saudi-arabic-businessman-traditional-wear-billboard-employee-office-work-job-scaled.jpg /images/og/presentation-saudi-arabic-businessman-traditional-wear-billboard.jpg
 Redirect 301 /wp-content/uploads/2025/05/ramsankar.jpg /images/ramsankar.webp
@@ -171,6 +181,8 @@ Redirect 301 /wp-content/uploads/2025/05/robotic-process-automation.png /images/
 Redirect 301 /wp-content/uploads/2025/05/sanjay.jpg /images/sanjay.webp
 Redirect 301 /wp-content/uploads/2025/05/varun.jpg /images/varun.webp
 Redirect 301 /wp-content/uploads/2025/05/waseem.jpg /images/waseem.webp
+	# Any other old upload (not mapped above) is gone for good. Must stay after the Redirect lines.
+	RedirectMatch gone ^/wp-content/
 </IfModule>
 
 # Never serve dotfiles, logs, dumps or archives.
@@ -194,8 +206,8 @@ Redirect 301 /wp-content/uploads/2025/05/waseem.jpg /images/waseem.webp
 	<FilesMatch "\.(js|css)$">
 		Header set Cache-Control "public, max-age=31536000, immutable"
 	</FilesMatch>
-	# Images and fonts: a month.
-	<FilesMatch "\.(webp|png|jpe?g|svg|ico|woff2)$">
+	# Images, fonts, videos and the web manifest: a month.
+	<FilesMatch "\.(webp|png|jpe?g|svg|ico|woff2|webm|mp4|webmanifest)$">
 		Header set Cache-Control "public, max-age=2592000"
 	</FilesMatch>
 	# Pages and page data: always revalidate so a deploy shows up immediately.
@@ -208,6 +220,9 @@ Redirect 301 /wp-content/uploads/2025/05/waseem.jpg /images/waseem.webp
 	AddType image/webp .webp
 	AddType font/woff2 .woff2
 	AddType text/plain .txt
+	AddType video/webm .webm
+	AddType video/mp4 .mp4
+	AddType application/manifest+json .webmanifest
 </IfModule>
 
 <IfModule mod_deflate.c>

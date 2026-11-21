@@ -1,0 +1,108 @@
+{
+  "source": "https://docs.ealsuite.com/docs/release-notes",
+  "fetchedAt": "2026-11-21",
+  "count": 174,
+  "first": "2021-02-17",
+  "latest": [
+    {
+      "date": "2026-10-31",
+      "features": [
+        {
+          "title": "Item Import with Series Manager",
+          "text": "Item import now follows the series manager, handling prefix and suffix separately. New branches get a default item-code config."
+        },
+        {
+          "title": "Van Location Tracking / Map View V2",
+          "text": "The van map view has live tracking, details for all vans, better customer markers and a responsive layout."
+        }
+      ],
+      "enhancements": [
+        {
+          "title": "Record Workflow Button Uploader Field",
+          "text": "Record Workflow Button temporary fields now support the uploader custom field type, for document-based workflows."
+        },
+        {
+          "title": "Default Period for Widgets",
+          "text": "Fixed the default period for widgets that default to the last 30 days."
+        },
+        {
+          "title": "Default Tax Registration Type",
+          "text": "New sales and purchase preferences set the default tax registration type, applied automatically when customers and suppliers are created."
+        }
+      ],
+      "fixes": 4
+    },
+    {
+      "date": "2026-10-17",
+      "features": [
+        {
+          "title": "Day Book Document / Reference No. Column",
+          "text": "A new optional column in the Day Book shows document and cheque reference numbers."
+        },
+        {
+          "title": "Workflow Logs JSON Export",
+          "text": "Workflow logs can now be exported as JSON."
+        }
+      ],
+      "enhancements": [
+        {
+          "title": "Batch Allocation Tool",
+          "text": "Unassociated batches can now be allocated from a chosen date, in FIFO order."
+        },
+        {
+          "title": "Security Improvements",
+          "text": "Security has been strengthened with internal changes."
+        }
+      ],
+      "fixes": 4
+    },
+    {
+      "date": "2026-10-03",
+      "features": [
+        {
+          "title": "Bill View Tabs",
+          "text": "Tables below the Terms section on bill view pages are now tabs, and actions in them no longer reload the whole page."
+        },
+        {
+          "title": "Advanced HRMS",
+          "text": "Advanced HRMS can now be enabled for your organisation, with guided confirmation during setup."
+        },
+        {
+          "title": "Thermal Print Custom Fields",
+          "text": "Bill and customer custom fields can now be shown on thermal prints."
+        }
+      ],
+      "enhancements": [
+        {
+          "title": "Improved Email Formatting",
+          "text": "Email message bodies are now better formatted."
+        },
+        {
+          "title": "Axle Builder Add-ons",
+          "text": "The Import App button has moved under app builder add-ons."
+        }
+      ],
+      "fixes": 4
+    },
+    {
+      "date": "2026-09-19",
+      "features": [
+        {
+          "title": "Default Quote Expiry Days",
+          "text": "Set a default expiry period for quotes in preferences, filled in automatically on new quotes."
+        }
+      ],
+      "enhancements": [
+        {
+          "title": "Remove User from Branch",
+          "text": "Removing a user from a branch now updates all related records correctly."
+        },
+        {
+          "title": "Opening Balance Inputs",
+          "text": "Opening balance fields in preferences now update on any input, including paste."
+        }
+      ],
+      "fixes": 4
+    }
+  ]
+}

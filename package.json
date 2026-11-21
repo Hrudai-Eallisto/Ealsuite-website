@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "prebuild": "node scripts/fetch-releases.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "node scripts/preview.mjs",

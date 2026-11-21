@@ -1,31 +1,23 @@
 import type { MetadataRoute } from "next";
+import { posts } from "@/data/blog";
+import { solutionPages } from "@/data/pages/solutions";
+import { SITE_URL, localePath } from "@/i18n/locales";
 
 export const dynamic = "force-static";
 
-// Same pages as the old Rank Math page sitemap. Update `lastModified` when a page changes.
-const pages = [
-  "/",
-  "/about/",
-  "/features/",
-  "/contact/",
-  "/support/",
-  "/privacy-policy/",
-  "/terms-of-service/",
-  "/confirmation/",
-  "/real-estate/",
-  "/erp-software-for-startups-in-uae/",
-  "/erp-software-for-smes-in-uae/",
-  "/erp-software-for-medium-businesses-in-uae/",
-  "/erp-software-for-large-businesses-in-uae/",
-  "/trading-and-wholesale-distribution-erp-uae/",
-  "/manufacturing-erp-uae/",
-  "/professional-services-erp-uae/",
-  "/construction-projects-erp-uae/",
-  "/erp-for-financial-services-uae/",
-  "/erp-for-retail-uae/",
-  "/saas-subscription-erp-uae/",
+// Every indexable page, in English and Arabic, each listing the other language as an alternate.
+// The confirmation page (noindex) is left out. Update SITE_UPDATED when the site's pages change.
+const SITE_UPDATED = "2026-11-21";
+
+const pages: { path: string; updated: string }[] = [
+  ...["/", "/features/", "/product-tour/", "/about/", "/contact/", "/support/", "/blog/", "/privacy-policy/", "/terms-of-service/"].map((path) => ({ path, updated: SITE_UPDATED })),
+  ...solutionPages.map((p) => ({ path: p.slug, updated: SITE_UPDATED })),
+  ...posts.map((p) => ({ path: `/blog/${p.slug}/`, updated: p.updated ?? p.date })),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return pages.map((path) => ({ url: `https://ealsuite.com${path}`, lastModified: "2026-11-03T12:51:02+00:00" }));
+  return pages.flatMap(({ path, updated }) => {
+    const languages = { en: SITE_URL + path, ar: SITE_URL + localePath("ar", path), "x-default": SITE_URL + path };
+    return (["en", "ar"] as const).map((l) => ({ url: SITE_URL + localePath(l, path), lastModified: updated, alternates: { languages } }));
+  });
 }

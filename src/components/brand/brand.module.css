@@ -1,0 +1,13 @@
+/* Same proportions as the intro lockup in src/components/intro/intro.module.css. */
+.lockup { display: inline-flex; align-items: center; gap: calc(var(--m) * .25); line-height: 1; }
+.mark {
+  position: relative; flex: none; display: block;
+  width: calc(var(--m) * 2.016); height: calc(var(--m) * 2.016);
+  margin: calc(var(--m) * -.508) calc(var(--m) * -.693);
+}
+.mark img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.text { flex: none; display: grid; gap: calc(var(--m) * .07); }
+.word { display: flex; font-size: calc(var(--m) * .88); line-height: 1.12; color: #0b0b0c; letter-spacing: -.005em; padding: 0 .02em .02em; white-space: nowrap; }
+.word span { display: inline-block; }
+/* Same height as the intro's rule, so the word sits at the same height beside the mark. */
+.spacer { display: block; height: calc(var(--m) * .022); }

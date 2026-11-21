@@ -1,0 +1,44 @@
+# EalSuite
+
+> EalSuite is a cloud ERP for businesses in the UAE and GCC. One system covers sales, purchase, inventory, accounting, manufacturing, projects, HR, leads, documents and reports on a single shared database, with UAE VAT returns, tax invoices with TRN and QR code, and Arabic or bilingual invoice printing. Releases ship roughly every two weeks. The website is in English (https://ealsuite.com/) and Arabic (https://ealsuite.com/ar/).
+
+Pricing is quoted per company, based on users and modules, after a short call. Demos are booked at https://ealsuite.com/contact/.
+
+## Product
+
+- [Features](https://ealsuite.com/features/): every module and what it does
+- [Product tour](https://ealsuite.com/product-tour/): the main screens, explained with sample data
+- [Documentation](https://docs.ealsuite.com/docs/intro): module guides and reference
+- [Release notes](https://docs.ealsuite.com/docs/release-notes): what changed in each release
+
+## ERP by business size
+
+- [Startups](https://ealsuite.com/erp-software-for-startups-in-uae/)
+- [SMEs](https://ealsuite.com/erp-software-for-smes-in-uae/)
+- [Medium businesses](https://ealsuite.com/erp-software-for-medium-businesses-in-uae/)
+- [Large businesses](https://ealsuite.com/erp-software-for-large-businesses-in-uae/)
+
+## ERP by industry
+
+- [Trading and wholesale distribution](https://ealsuite.com/trading-and-wholesale-distribution-erp-uae/)
+- [Manufacturing](https://ealsuite.com/manufacturing-erp-uae/)
+- [Professional services](https://ealsuite.com/professional-services-erp-uae/)
+- [Construction and projects](https://ealsuite.com/construction-projects-erp-uae/)
+- [Financial services](https://ealsuite.com/erp-for-financial-services-uae/)
+- [Retail](https://ealsuite.com/erp-for-retail-uae/)
+- [SaaS and subscription](https://ealsuite.com/saas-subscription-erp-uae/)
+- [Real estate](https://ealsuite.com/real-estate/)
+
+## Guides
+
+- [UAE e-invoicing: what businesses need to know](https://ealsuite.com/blog/uae-e-invoicing-guide/)
+- [UAE VAT return guide](https://ealsuite.com/blog/uae-vat-return-guide/)
+- [Tally to cloud ERP migration checklist](https://ealsuite.com/blog/tally-to-cloud-erp-migration-checklist/)
+- [How to choose an ERP in the UAE](https://ealsuite.com/blog/how-to-choose-erp-uae/)
+
+## Company
+
+- [About](https://ealsuite.com/about/)
+- [Contact and demo booking](https://ealsuite.com/contact/)
+- [Support](https://ealsuite.com/support/)
+- [Arabic site](https://ealsuite.com/ar/): every page above is also available in Arabic under /ar/

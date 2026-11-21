@@ -4,13 +4,18 @@
     {
       "name": "ealsuite-next-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 3000
     },
     {
       "name": "ealsuite-static-preview",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["scripts/preview.mjs"],
+      "runtimeArgs": [
+        "scripts/preview.mjs"
+      ],
       "port": 3000
     }
   ]

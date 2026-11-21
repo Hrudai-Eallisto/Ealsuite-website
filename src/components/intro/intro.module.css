@@ -1,0 +1,52 @@
+/* Home page logo intro. --m is the on-screen height of the logo mark; everything scales from it
+   using the proportions of the official lockup (mark : cap height = 1.6, gap = 0.25 of the mark).
+   Sequence: the mark swirls in (Blender video), the wordmark rises, then after a 1.5 s hold the
+   lockup glides in a straight line into the header logo while the white cover clears.
+   Proportions must match src/components/brand/brand.module.css (the header logo). */
+.intro {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: #fff;
+  transition: background-color .9s cubic-bezier(.45, 0, .25, 1);
+}
+:global(html[data-intro="skip"]) .intro, :global(html[data-intro="done"]) .intro { display: none; }
+/* Safety net: if the page script never runs (blocked, slow network, error), the white cover still
+   fades away on its own instead of leaving a blank page. A normal intro is gone well before this. */
+.intro { animation: introSafety .5s 9s forwards; }
+@keyframes introSafety { to { opacity: 0; visibility: hidden; } }
+/* Once the intro script is running it controls the timing itself. */
+.intro.alive { animation: none; }
+
+/* The real header logo waits hidden under the intro and appears the moment the intro lands on it. */
+:global(html[data-intro="on"] [data-brand-logo]) { opacity: 0; }
+
+/* Gliding: the white cover clears to reveal the page as the lockup heads for the header. */
+.glide { background-color: rgba(255, 255, 255, 0); pointer-events: none; }
+
+.lockup { --m: clamp(56px, 11vw, 140px); display: flex; align-items: center; gap: calc(var(--m) * .25); will-change: transform; }
+
+/* The video frame is ~2x the mark; negative margins make the layout box hug the visible mark.
+   White video + multiply = no visible frame on the white cover. */
+.mark {
+  position: relative; flex: none; pointer-events: none; mix-blend-mode: multiply;
+  width: calc(var(--m) * 2.016); height: calc(var(--m) * 2.016);
+  margin: calc(var(--m) * -.508) calc(var(--m) * -.693);
+}
+.mark video, .mark img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.mark img { opacity: 0; }
+/* Before gliding over the page, swap the white-background video for the same frame with transparency. */
+.glide .mark { mix-blend-mode: normal; }
+.glide .mark video { visibility: hidden; }
+.glide .mark img { opacity: 1; }
+.still .mark video { display: none; }
+.still.go .mark img { animation: markIn .7s var(--ease) forwards; }
+@keyframes markIn { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+/* flex: none, so the word block is never squeezed (its overflow: hidden would let it collapse). */
+.text { flex: none; display: grid; gap: calc(var(--m) * .07); position: relative; z-index: 1; }
+.word { display: flex; overflow: hidden; font-size: calc(var(--m) * .88); line-height: 1.12; color: #0b0b0c; letter-spacing: -.005em; padding: 0 .02em .02em; }
+.word span { display: inline-block; transform: translateY(112%); }
+.go .word span { animation: letterUp .7s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(.95s + var(--i) * 45ms); }   /* as the swirl settles */
+.still.go .word span { animation-delay: calc(.35s + var(--i) * 45ms); }
+@keyframes letterUp { to { transform: none; } }
+
+/* Invisible: matches the header logo's spacer so the word sits at exactly the same height. */
+.spacer { height: calc(var(--m) * .022); }

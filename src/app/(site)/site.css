@@ -1,0 +1,75 @@
+/* Design tokens and base styles for the redesigned pages.
+   Original EalSuite palette: white, black, charcoal, orange, peach, teal.
+   Layout: one 1200px column; full-bleed black bands for product moments, white for reading. */
+:root {
+  --c-white: #ffffff;
+  --c-black: #000000;
+  --c-ink: #0b0b0c;
+  --c-charcoal: #313131;
+  --c-muted: #5e5e5e;
+  --c-soft: #8a8580;
+  --c-line: #ebe5df;
+  --c-orange: #e4740a;
+  --c-orange-dark: #c25f05;
+  --c-peach: #ffefe4;
+  --c-teal: #0ea09e;
+  --c-teal-light: #5fd4d1;
+  --c-alt: #faf8f6;
+
+  --w-page: 1200px;
+  --gutter: max(20px, env(safe-area-inset-left, 0px));
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--c-white);
+  color: var(--c-charcoal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+/* Font tokens live on the wrapper because next/font defines its variables there. */
+.site {
+  --f-display: var(--font-body), "Segoe UI", system-ui, sans-serif;
+  --f-body: var(--font-body), "Segoe UI", system-ui, sans-serif;
+  --f-mono: var(--font-mono), ui-monospace, Consolas, monospace;
+  --f-arabic: var(--font-arabic), "Segoe UI", Tahoma, sans-serif;
+  font: 400 16px/1.6 var(--f-body);
+}
+img, svg, video, canvas { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+h1, h2, h3, h4 { font-family: var(--f-display); color: var(--c-ink); margin: 0; line-height: 1.08; letter-spacing: -.025em; text-wrap: balance; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--c-orange); outline-offset: 3px; }
+::selection { background: var(--c-peach); color: var(--c-ink); }
+
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--c-orange); color: #fff; padding: 10px 14px; border-radius: 8px; text-decoration: none; }
+.skip-link:focus { top: 12px; }
+
+/* Arabic pages: Arabic typeface first (it carries Latin too), natural letter spacing
+   (tracking breaks the joins between Arabic letters) and more line height for Arabic script. */
+.site[dir="rtl"] {
+  --f-display: var(--font-arabic), var(--font-body), "Segoe UI", Tahoma, sans-serif;
+  --f-body: var(--font-arabic), var(--font-body), "Segoe UI", Tahoma, sans-serif;
+  font-size: 17px;
+  line-height: 1.75;
+}
+.site[dir="rtl"] :is(h1, h2, h3, h4) { letter-spacing: 0; line-height: 1.3; }
+.site[dir="rtl"] :lang(ar) { letter-spacing: 0 !important; }
+.site[dir="rtl"] .skip-link { left: auto; right: 12px; }
+.site[dir="rtl"] .flip-rtl { display: inline-block; scale: -1 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+
+/* Bold wave page background: a fixed layer behind all page content. */
+.page-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+/* The static first frame (in the HTML) gives way to the live canvas once it has drawn the same frame. */
+.page-bg[data-live] .page-bg-still { display: none; }
+html[data-bg] .site > main, html[data-bg] .site > footer { position: relative; z-index: 1; }
