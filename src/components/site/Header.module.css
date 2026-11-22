@@ -57,6 +57,7 @@
   transition: opacity .2s ease, transform .25s var(--ease), visibility 0s .25s;
 }
 .panelWide { width: min(900px, calc(100vw - 32px)); grid-template-columns: 1fr 2fr; }
+.panel::before { content: ""; position: absolute; inset: -26px 0 100% 0; }
 .panelOpen { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .2s ease, transform .25s var(--ease); }
 .group { display: grid; gap: 10px; align-content: start; }
 .groupTitle { font: 500 12px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-soft); padding: 0 10px; }

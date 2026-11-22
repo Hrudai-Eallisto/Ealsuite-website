@@ -3,6 +3,7 @@
 // with real screenshots (Zoho, Katana), card grids, FAQ, and a closing call-to-action band.
 import type { ReactNode } from "react";
 import ShotImage from "./Shot";
+import { crops } from "@/data/crops";
 import { content } from "@/i18n/content";
 import { getLocale } from "@/i18n/server";
 import type { CropId, Faq as FaqItem, Item } from "@/data/pages/types";
@@ -62,7 +63,7 @@ export function PageHero({ eyebrow, title, lead, crop, crumbs, secondary }: {
               ))}
             </nav>
           )}
-          {eyebrow && <span className={s.eyebrow}>{eyebrow}</span>}
+          {eyebrow && eyebrow !== crumbs?.[crumbs.length - 1]?.label && <span className={s.eyebrow}>{eyebrow}</span>}
           <h1 className={s.h1}>{title}</h1>
           <p className={s.heroLead}>{lead}</p>
           <Buttons secondary={secondary ?? { label: t.exploreFeatures, href: L("/features/") }} />
@@ -78,7 +79,8 @@ export function FeatureRows({ items }: { items: (Item & { crop?: CropId; bullets
   return (
     <div className={s.rows}>
       {items.map((it, i) => (
-        <div key={it.title} className={`${s.row} ${i % 2 ? s.rowFlip : ""} ${it.crop ? "" : s.rowText}`}>
+        // Full-width screens (over 1000px) get their own line under the text so they show large enough to read.
+        <div key={it.title} className={`${s.row} ${i % 2 ? s.rowFlip : ""} ${it.crop ? "" : s.rowText} ${it.crop && crops[it.crop].box[2] > 1000 ? s.rowWide : ""}`}>
           <div className={s.rowCopy}>
             <h3>{it.title}</h3>
             <p>{it.text}</p>

@@ -6,6 +6,7 @@ const en = {
   skip: "Skip to content",
   nav: {
     main: "Main",
+    why: "Why EalSuite?",
     home: "EalSuite home",
     products: "Products",
     solutions: "Solutions",
@@ -15,7 +16,6 @@ const en = {
     platform: {
       features: { label: "All features", note: "Complete module overview" },
       tour: { label: "Product tour", note: "Key screens in detail" },
-      releases: { label: "Release notes", note: "Latest product updates" },
     },
     bookDemo: "Book a demo",
     openMenu: "Open menu",
@@ -70,6 +70,7 @@ const ar: UI = {
   skip: "انتقل إلى المحتوى",
   nav: {
     main: "القائمة الرئيسية",
+    why: "لماذا EalSuite؟",
     home: "الصفحة الرئيسية لـ EalSuite",
     products: "المنتجات",
     solutions: "الحلول",
@@ -79,7 +80,6 @@ const ar: UI = {
     platform: {
       features: { label: "جميع الميزات", note: "نظرة شاملة على الوحدات" },
       tour: { label: "جولة في المنتج", note: "أهم الشاشات بالتفصيل" },
-      releases: { label: "ملاحظات الإصدار", note: "أحدث تحديثات المنتج" },
     },
     bookDemo: "احجز عرضًا توضيحيًا",
     openMenu: "فتح القائمة",

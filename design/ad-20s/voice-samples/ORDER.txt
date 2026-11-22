@@ -1,0 +1,20 @@
+Voice samples (all-voices.mp3): start time, voice id, description
+
+0:00.0  am_michael   US male (current)
+0:06.1  am_adam      US male
+0:11.6  am_onyx      US male, deep
+0:17.3  am_fenrir    US male
+0:23.0  am_eric      US male
+0:28.2  am_liam      US male
+0:33.5  am_puck      US male, lively
+0:39.2  bm_george    British male
+0:45.4  bm_daniel    British male
+0:50.8  bm_lewis     British male
+0:57.0  bm_fable     British male
+1:03.1  af_heart     US female
+1:08.8  af_bella     US female
+1:14.6  af_nova      US female
+1:20.3  af_sarah     US female
+1:26.1  bf_emma      British female
+1:31.5  bf_isabella  British female
+1:37.0  bf_alice     British female

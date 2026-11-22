@@ -1,0 +1,76 @@
+<template>
+  <style>
+    @font-face { font-family: "IBM Plex Sans"; font-weight: 100 700; src: url("assets/fonts/plex-sans.woff2") format("woff2"); }
+    #root { position: absolute; left: 0; right: 0; top: -240px; height: 1920px; overflow: hidden; background: #eef1f4; font-family: "IBM Plex Sans", sans-serif; }
+    #da-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #da-shot { position: absolute; left: 156px; top: 584px; width: 768px; height: 373px; border-radius: 12px; box-shadow: 0 24px 60px rgba(16,24,40,.16); }
+    .kpi { position: absolute; left: 156px; top: 325px; width: 768px; height: 290px; background: #fff; border: 1px solid #e3e6eb; border-radius: 16px; box-shadow: 0 24px 60px rgba(16,24,40,.14); padding: 26px 30px 0 44px; opacity: 0; overflow: hidden; }
+    .kpi::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--bar); }
+    .k-top { display: flex; justify-content: space-between; font-size: 28px; font-weight: 700; color: #3a3f4b; letter-spacing: .02em; }
+    .k-top span:last-child { color: #7a8190; font-weight: 600; }
+    .k-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--bar); margin-right: 12px; vertical-align: middle; }
+    .k-val { font-size: 86px; font-weight: 700; color: #1d2433; letter-spacing: -.02em; line-height: 1.12; margin-top: 4px; font-variant-numeric: tabular-nums; }
+    .k-chip { display: inline-block; font-size: 28px; font-weight: 700; padding: 6px 18px; border-radius: 10px; opacity: 0; }
+    .up { background: #e2f6ec; color: #11845a; }
+    .dn { background: #fde8ea; color: #c8303b; }
+    .k-tabs { position: absolute; left: 44px; bottom: 20px; display: flex; gap: 22px; font-size: 28px; font-weight: 600; color: #6b7280; }
+    .k-tabs .on { background: #1a73e8; color: #fff; padding: 0 14px; border-radius: 6px; }
+    #da-cin { --bar: #19b38b; }
+    #da-cout { --bar: #e5484d; }
+    #da-line { position: absolute; left: 156px; top: 700px; font-size: 124px; font-weight: 700; color: #0b0b0c; letter-spacing: -.02em; line-height: 1.05; }
+    #da-line span { display: inline-block; opacity: 0; }
+    #da-line .acc { color: #0EA09E; }
+  </style>
+  <div id="root" data-composition-id="dash" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="da-cam">
+      <img id="da-shot" src="assets/img/01-dashboard-overview.webp" alt="EalSuite dashboard" />
+    </div>
+    <div class="kpi" id="da-cin">
+      <div class="k-top"><span><i class="k-dot"></i>CASH IN</span><span>MTD</span></div>
+      <div class="k-val" id="da-cin-v">AED 0.00M</div>
+      <div class="k-chip up" id="da-cin-c">▲ +312.5K · +33.7%</div>
+      <div class="k-tabs"><span>TODAY</span><span>WTD</span><span class="on">MTD</span><span>L30D</span><span>QTD</span><span>FYTD</span></div>
+    </div>
+    <div class="kpi" id="da-cout">
+      <div class="k-top"><span><i class="k-dot"></i>CASH OUT</span><span>MTD</span></div>
+      <div class="k-val" id="da-cout-v">AED 0.0K</div>
+      <div class="k-chip dn" id="da-cout-c">▼ −186.3K · −17.3%</div>
+      <div class="k-tabs"><span>TODAY</span><span>WTD</span><span class="on">MTD</span><span>L30D</span><span>QTD</span><span>FYTD</span></div>
+    </div>
+    <div id="da-line"><span>Cash</span> <span>flow,</span><br /><span class="acc">live.</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const cinV = document.getElementById("da-cin-v");
+      const coutV = document.getElementById("da-cout-v");
+
+      // The real dashboard settles in: establish the workspace.
+      tl.fromTo("#da-cam", { scale: 1.22, opacity: 0.55, filter: "blur(14px)", x: 0, y: 0 },
+        { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out", transformOrigin: "50% 50%" }, 0);
+      // Push into the Cash In card (card centre 359,674 → 540,470, 3.813x).
+      tl.fromTo("#da-cam", { x: 0, y: 0, scale: 1 },
+        { x: -829, y: -2100, scale: 3.813, duration: 0.5, ease: "power2.inOut", transformOrigin: "0% 0%", immediateRender: false }, 1.1);
+      // Match cut to the rebuilt card at the same size and place.
+      tl.set("#da-cam", { opacity: 0 }, 1.6);
+      tl.set("#da-cin", { opacity: 1 }, 1.6);
+      const a = { v: 0 };
+      tl.fromTo(a, { v: 0 }, { v: 1.24, duration: 0.8, ease: "power3.out", onUpdate: () => { cinV.textContent = "AED " + a.v.toFixed(2) + "M"; } }, 1.65);
+      
+      tl.fromTo("#da-line span", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.13, ease: "power4.out", stagger: 0.09 }, 2.05);
+      tl.fromTo("#da-cin-c", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", transformOrigin: "0% 50%" }, 2.45);
+
+      // Whip to Cash Out.
+      tl.to("#da-cin", { x: -2200, duration: 0.2, ease: "power3.in" }, 2.95);
+      tl.fromTo("#da-cout", { x: 1400, opacity: 0 }, { x: 0, opacity: 1, duration: 0.32, ease: "expo.out", immediateRender: false }, 3.08);
+      const b = { v: 0 };
+      tl.fromTo(b, { v: 0 }, { v: 892.4, duration: 0.5, ease: "power3.out", onUpdate: () => { coutV.textContent = "AED " + b.v.toFixed(1) + "K"; } }, 3.1);
+      tl.fromTo("#da-cout-c", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", transformOrigin: "0% 50%" }, 3.45);
+
+      // Exit left, same direction as the whip, into the chart.
+      tl.to(["#da-cout", "#da-line"], { x: "-=1900", duration: 0.18, ease: "power3.in" }, 3.8);
+
+      window.__timelines["dash"] = tl;
+    })();
+  </script>
+</template>

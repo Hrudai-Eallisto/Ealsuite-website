@@ -1,0 +1,101 @@
+{
+  "tts_provider": "heygen",
+  "voice_id": "05f19352e8f74b0392a8f411eba40de1",
+  "voice_credit": null,
+  "bgm": {
+    "path": "assets/bgm/track.mp3",
+    "volume": 0.9,
+    "query": "confident modern electronic, punchy drums, tension build then bright drop, 120 bpm, tech launch",
+    "mode": "retrieve",
+    "duration_s": 19
+  },
+  "bgm_pending": false,
+  "bgm_provider": "heygen",
+  "bgm_pid": null,
+  "bgm_log": null,
+  "bgm_mode": "retrieve",
+  "bgm_target_duration_s": null,
+  "bgm_seed_duration_s": null,
+  "bgm_loop_count": null,
+  "voices": [],
+  "sfx": [
+    {
+      "id": "vo1",
+      "name": "riser",
+      "file": "assets/sfx/riser.mp3",
+      "source": "openverse",
+      "duration_s": 2,
+      "license": "cc0",
+      "credit": "\"Riser\" by Rizzard is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    },
+    {
+      "id": "vo1",
+      "name": "impact bass",
+      "file": "assets/sfx/impact-bass.mp3",
+      "source": "openverse",
+      "duration_s": 2.5,
+      "license": "by",
+      "credit": "\"Impact Bass Crunch\" by TannerSound is licensed under CC BY 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/3.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    },
+    {
+      "id": "vo2",
+      "name": "whoosh",
+      "file": "assets/sfx/whoosh.mp3",
+      "source": "openverse",
+      "duration_s": 3.155,
+      "license": "cc0",
+      "credit": "\"Deep Whoosh #1\" by Kinoton is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    },
+    {
+      "id": "vo2",
+      "name": "swoosh fast",
+      "file": "assets/sfx/swoosh-fast.mp3",
+      "source": "openverse",
+      "duration_s": 0.33,
+      "license": "cc0",
+      "credit": "\"swosh-08.flac - 'stick cutting air'\" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    },
+    {
+      "id": "vo3",
+      "name": "pop",
+      "file": "assets/sfx/pop.mp3",
+      "source": "openverse",
+      "duration_s": 0.489,
+      "license": "by",
+      "credit": "\"Pop, High, A (H1).wav\" by InspectorJ is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    },
+    {
+      "id": "vo3",
+      "name": "ui click",
+      "file": "assets/sfx/ui-click.mp3",
+      "source": "openverse",
+      "duration_s": 0.599,
+      "license": "cc0",
+      "credit": "\"UI click\" by Ranner is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    },
+    {
+      "id": "vo4",
+      "name": "paper slide",
+      "file": "assets/sfx/paper-slide.mp3",
+      "source": "openverse",
+      "duration_s": 1.181,
+      "license": "cc0",
+      "credit": "\"Paper slide\" by Kingofgamers_cz is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "offset_s": 0,
+      "volume": 0.35
+    }
+  ],
+  "total_duration_s": 0
+}

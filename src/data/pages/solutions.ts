@@ -283,7 +283,7 @@ export const solutionPages: SolutionPage[] = [
       { title: "Inefficient inventory management", text: "Keeping stock levels and orders accurate is difficult." },
       { title: "Complex finance and compliance", text: "Financial tracking and regulatory requirements consume time and introduce errors." },
       { title: "Manual processes", text: "Repetitive manual tasks slow teams down and increase the risk of error." },
-      { title: "Employee and payroll complexity", text: "Employee and payroll administration grows more complex with headcount." },
+      { title: "Employee and payroll complexity", text: "Records, leave and payroll take more effort with every new hire." },
       { title: "Limited real-time insight", text: "Decisions are made without up-to-date data." },
       { title: "Project resourcing", text: "Allocating people and resources across projects is difficult." },
     ],
@@ -434,14 +434,14 @@ export const solutionPages: SolutionPage[] = [
       { title: "Fragmented data", text: "Data is spread across tools, with no real-time view of the business." },
       { title: "Inventory and supply chain", text: "Stock and supply disruptions are difficult to detect early." },
       { title: "Scalability", text: "Existing systems struggle to keep pace with growth." },
-      { title: "Finance and compliance", text: "Financial management and compliance grow more complex." },
+      { title: "Finance and compliance", text: "Reporting and regulatory demands grow with every new branch and entity." },
       { title: "Workforce productivity", text: "A larger workforce demands greater management effort." },
     ],
     capabilities: [
       { title: "Connected workflows", text: "Connect finance, inventory and sales workflows, and integrate with your existing tools.", crop: "sidebar" },
       { title: "Cross-department automation", text: "Automate processes across departments to remove silos and improve collaboration.", crop: "dashboard" },
       { title: "Financial automation", text: "Automate accounting, invoicing and reporting with a clear view of cash flow.", crop: "cashFlow" },
-      { title: "Real-time analytics", text: "Real-time analytics that support faster decisions.", crop: "profitLoss" },
+      { title: "Real-time analytics", text: "Live reports and dashboards support faster, better-informed decisions.", crop: "profitLoss" },
       { title: "Built-in CRM", text: "Improve customer engagement with CRM on the same platform.", crop: "leadKpis" },
       { title: "Scales with you", text: "Add capabilities as you expand, without changing systems." },
     ],
@@ -577,7 +577,7 @@ export const solutionPages: SolutionPage[] = [
     challenges: [
       { title: "Multi-department coordination", text: "Coordinating operations across many departments is complex." },
       { title: "Data overload", text: "High data volumes without a unified system." },
-      { title: "Advanced finance and compliance", text: "Complex financial management and compliance across the group." },
+      { title: "Advanced finance and compliance", text: "Finance and compliance obligations span every entity in the group." },
       { title: "Global supply chain", text: "Inventory and supply chains span multiple regions." },
       { title: "Scaling across locations", text: "Maintaining consistent operations across locations is difficult." },
       { title: "Workforce across locations", text: "Managing distributed teams requires advanced tools." },
@@ -594,7 +594,7 @@ export const solutionPages: SolutionPage[] = [
     benefits: [
       { title: "A single view of the business", text: "Consolidated, real-time insights across every department." },
       { title: "Stronger coordination", text: "Enterprise-wide communication and coordination across teams and locations." },
-      { title: "Global scale", text: "Supports global scale with adaptable customization." },
+      { title: "Global scale", text: "Adapts as you add regions, entities and teams." },
     ],
     faqs: [
       {
@@ -1173,7 +1173,7 @@ export const solutionPages: SolutionPage[] = [
       { title: "Single source of project data", text: "Real-time updates keep every stakeholder aligned.", crop: "dashboard" },
       { title: "Budgeting and cost control", text: "Track costs, adjust budgets and maintain financial control.", crop: "profitLoss" },
       { title: "Resource management", text: "Manage labor, materials and machinery to avoid waste and shortages." },
-      { title: "Accurate estimates", text: "Generate accurate project estimates on the same platform." },
+      { title: "Accurate estimates", text: "Prepare project estimates on the same platform as costing and billing." },
       { title: "Procurement", text: "Control purchasing across every project.", crop: "payables" },
       { title: "Automated billing", text: "Bill clients automatically from project data.", crop: "receivables" },
     ],
@@ -1468,7 +1468,7 @@ export const solutionPages: SolutionPage[] = [
     ],
     capabilities: [
       { title: "Real-time inventory", text: "See stock levels and reorder points in one place.", crop: "topItems" },
-      { title: "Automatic reordering", text: "Reorder stock automatically and optimize reorder points." },
+      { title: "Automatic reordering", text: "Stock is reordered when it reaches the levels you set." },
       { title: "Vendor performance", text: "Monitor vendor performance alongside stock and sales trends.", crop: "topSuppliers" },
       { title: "Sales tracking", text: "Track sales trends, with automated order creation and invoicing.", crop: "salesPurchases" },
       { title: "Customer insights", text: "Analyze buying patterns and preferences to tailor products and campaigns.", crop: "topCustomers" },
@@ -1616,7 +1616,7 @@ export const solutionPages: SolutionPage[] = [
     ],
     capabilities: [
       { title: "Subscription management", text: "Track subscriptions, renewals and contracts in real time." },
-      { title: "Automated billing", text: "Automate billing cycles and payment collection.", crop: "receivables" },
+      { title: "Automated billing", text: "Recurring invoices and payment collection run on schedule.", crop: "receivables" },
       { title: "Flexible pricing", text: "Configure tiered pricing, manage upsells and create custom offers." },
       { title: "Automatic UAE tax", text: "Apply the correct UAE tax rates automatically." },
       { title: "Customer insights", text: "Monitor usage, behavior and interactions with integrated CRM.", crop: "topCustomers" },
@@ -1761,20 +1761,20 @@ export const solutionPages: SolutionPage[] = [
     challenges: [
       { title: "Complex accounting", text: "Accounting and business processes are spread across tools." },
       { title: "Time-consuming VAT filings", text: "Preparing VAT returns takes time away from the business." },
-      { title: "Data integrity", text: "Maintaining consistent data across projects and teams is difficult." },
+      { title: "Inconsistent records", text: "Keeping data consistent across projects and teams is difficult when each works in a separate tool." },
     ],
     capabilities: [
-      { title: "Streamlined accounting", text: "Streamline accounting and business processes on one platform.", crop: "balances" },
-      { title: "Project management", text: "Manage projects alongside your accounts." },
-      { title: "Inventory control", text: "Control inventory within the same system." },
-      { title: "Automated VAT returns", text: "Automate VAT returns and reduce time spent on filings." },
-      { title: "Data integrity", text: "A single platform keeps your data consistent.", crop: "dashboard" },
+      { title: "Accounting and operations together", text: "Run accounting and day-to-day business processes on one platform.", crop: "balances" },
+      { title: "Project management", text: "Run projects in the same system as your accounts." },
+      { title: "Inventory control", text: "Keep materials and stock in the same system as your projects and accounts." },
+      { title: "Automated VAT returns", text: "Returns are compiled from your transactions, so each filing takes less time." },
+      { title: "One set of records", text: "Every team works from the same data, so figures match across reports.", crop: "dashboard" },
     ],
     modules: ["Accounting", "Projects", "Inventory"],
     benefits: [
-      { title: "Faster VAT filing", text: "Automated VAT returns save time on every filing." },
+      { title: "Faster VAT filing", text: "Less time spent preparing each return." },
       { title: "One platform", text: "Accounting, projects and inventory in one place." },
-      { title: "Reliable data", text: "Data integrity across your operations." },
+      { title: "Reliable data", text: "The same figures in every report, for every team." },
     ],
     faqs: [
       {

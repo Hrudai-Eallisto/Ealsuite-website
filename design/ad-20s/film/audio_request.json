@@ -1,0 +1,11 @@
+{
+  "lang": "en",
+  "speed": 1.08,
+  "lines": [
+    { "id": "vo1", "text": "Five apps. Three spreadsheets. Zero clarity.", "sfx": ["riser", "impact bass"] },
+    { "id": "vo2", "text": "Meet EalSuite. One ledger for your entire business.", "sfx": ["whoosh", "swoosh fast"] },
+    { "id": "vo3", "text": "Sales, stock, accounts and VAT. Live, in English and Arabic.", "sfx": ["pop", "ui click"] },
+    { "id": "vo4", "text": "EalSuite. Run everything, from one place.", "sfx": ["paper slide"] }
+  ],
+  "bgm": { "mode": "retrieve", "query": "confident modern electronic, punchy drums, tension build then bright drop, 120 bpm, tech launch" }
+}

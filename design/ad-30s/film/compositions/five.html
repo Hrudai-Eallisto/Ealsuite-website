@@ -1,0 +1,81 @@
+<template>
+  <style>
+    @font-face { font-family: "IBM Plex Sans"; font-weight: 100 700; src: url("assets/fonts/plex-sans.woff2") format("woff2"); }
+    @font-face { font-family: "Raleway"; font-weight: 700; src: url("assets/fonts/raleway-700.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #ffffff; font-family: "IBM Plex Sans", sans-serif; }
+    /* the split, as the race left it */
+    #fv-left { position: absolute; left: 0; top: 0; width: 958px; height: 1080px; background: #ebe8e3; }
+    #fv-line { position: absolute; left: 958px; top: 0; width: 4px; height: 1080px; background: #0b0b0c; }
+    .lab { position: absolute; top: 44px; font-size: 28px; font-weight: 700; letter-spacing: .12em; }
+    .name { position: absolute; top: 80px; font-size: 46px; font-weight: 700; }
+    .clock { position: absolute; top: 38px; font-size: 64px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+    .done { position: absolute; top: 122px; font-size: 32px; font-weight: 700; }
+    #fv-l-lab { left: 60px; color: #6f6a62; } #fv-l-name { left: 60px; color: #313131; }
+    #fv-l-clock { right: 1020px; color: #313131; } #fv-l-done { right: 1020px; color: #6f6a62; }
+    #fv-l-msg { position: absolute; left: 60px; top: 470px; font-size: 60px; font-weight: 700; color: #6f6a62; line-height: 1.15; }
+    #fv-right { position: absolute; inset: 0; }
+    #fv-r-lab { left: 1022px; color: #0b7f7d; } #fv-r-name { left: 1022px; color: #0b0b0c; font-family: "Raleway", sans-serif; }
+    #fv-r-clock { right: 60px; color: #0b0b0c; transform-origin: 100% 50%; } #fv-r-done { right: 60px; color: #0b7f7d; }
+    #fv-r-list { position: absolute; left: 1022px; top: 300px; width: 838px; }
+    .fl { display: flex; align-items: center; gap: 20px; height: 92px; border-bottom: 1px solid #eef0f3; font-size: 38px; font-weight: 700; color: #1d2433; }
+    .fl i { width: 50px; height: 50px; border-radius: 50%; background: #0EA09E; color: #fff; font-style: normal; font-size: 30px; display: grid; place-items: center; flex: none; }
+    /* the slam */
+    #fv-mark { position: absolute; left: 510px; top: 90px; width: 900px; height: 900px; opacity: 0; }
+    /* after */
+    #fv-title { position: absolute; left: 130px; top: 190px; font-size: 140px; font-weight: 700; color: #0b0b0c; letter-spacing: -.02em; line-height: 1.02; }
+    #fv-title span { display: inline-block; opacity: 0; }
+    #fv-sub { position: absolute; left: 136px; top: 360px; font-size: 76px; font-weight: 700; color: #0b7f7d; opacity: 0; }
+    #fv-shot { position: absolute; left: 700px; top: 500px; width: 1180px; height: 573px; border-radius: 14px; box-shadow: 0 30px 70px rgba(16,24,40,.18); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="five" data-width="1920" data-height="1080" data-layout-allow-overlap data-layout-allow-overflow>
+    <img id="fv-shot" src="assets/img/01-dashboard-overview.webp" alt="EalSuite dashboard" />
+    <div id="fv-oldway">
+      <div id="fv-left">
+        <div class="lab" id="fv-l-lab">THE OLD WAY</div>
+        <div class="name" id="fv-l-name">Spreadsheets &amp; paper</div>
+        <div id="fv-l-msg">Still on task 1.<br />Home by midnight?</div>
+      </div>
+      <div class="clock" id="fv-l-clock">11:47 PM</div>
+      <div class="done" id="fv-l-done">Done 1 / 6</div>
+    </div>
+    <div id="fv-line"></div>
+    <div id="fv-right">
+      <div class="lab" id="fv-r-lab">THE EALSUITE WAY</div>
+      <div class="name" id="fv-r-name">EalSuite</div>
+      <div class="clock" id="fv-r-clock" data-motion-blur="off">4:59:58 PM</div>
+      <div class="done" id="fv-r-done">Done 6 / 6</div>
+      <div id="fv-r-list">
+        <div class="fl"><i>✓</i>Cheques reconciled</div><div class="fl"><i>✓</i>Invoice issued · EN &amp; AR</div><div class="fl"><i>✓</i>Stock updated</div>
+        <div class="fl"><i>✓</i>Purchases approved</div><div class="fl"><i>✓</i>Cash flow checked</div><div class="fl"><i>✓</i>VAT ready</div>
+      </div>
+    </div>
+    <img id="fv-mark" src="assets/media/intro-logo-end.webp" alt="EalSuite mark" />
+    <div id="fv-title"><span>Month</span> <span>closed.</span></div>
+    <div id="fv-sub">Before 5:00 PM.</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const rc = document.getElementById("fv-r-clock");
+      // The right-hand clock ticks to 5:00:00 PM.
+      const c = { t: 0 };
+      tl.fromTo(c, { t: 0 }, { t: 1, duration: 0.3, ease: "none", onUpdate: () => { rc.textContent = c.t < 1 ? "4:59:" + (58 + Math.floor(c.t * 2)) + " PM" : "5:00:00 PM"; } }, 0);
+      tl.fromTo("#fv-r-clock", { scale: 1 }, { scale: 1.18, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", immediateRender: false }, 0.3);
+      tl.fromTo(".fl", { opacity: 1 }, { opacity: 1, duration: 0.01 }, 0);
+      // The mark slams down onto the dividing line.
+      tl.fromTo("#fv-mark", { opacity: 0, scale: 4, rotation: -25, filter: "blur(16px)" }, { opacity: 1, scale: 1, rotation: 0, filter: "blur(0px)", duration: 0.28, ease: "expo.out", transformOrigin: "50% 50%" }, 0.5);
+      // The old way is pushed off; the line goes; the EalSuite side takes the frame.
+      tl.to("#fv-oldway", { x: -1100, filter: "blur(12px)", duration: 0.32, ease: "power3.in" }, 0.75);
+      tl.to("#fv-line", { opacity: 0, duration: 0.15 }, 0.8);
+      tl.to("#fv-right", { opacity: 0, duration: 0.18, ease: "power2.in" }, 0.85);
+      tl.to("#fv-mark", { scale: 7, opacity: 0, filter: "blur(14px)", duration: 0.26, ease: "power3.in" }, 0.88);
+      // Month closed, with the real dashboard.
+      tl.fromTo("#fv-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.1 }, 1.08);
+      tl.fromTo("#fv-sub", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out" }, 1.3);
+      tl.fromTo("#fv-shot", { opacity: 0, y: 160 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 1.2);
+      // Clear for the end card.
+      tl.to(["#fv-title", "#fv-sub", "#fv-shot"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 2.98);
+      window.__timelines["five"] = tl;
+    })();
+  </script>
+</template>

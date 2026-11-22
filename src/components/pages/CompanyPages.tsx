@@ -1,7 +1,6 @@
 // About, Contact, Support, Confirmation and Product tour pages, in English or Arabic.
 import Seo from "@/components/Seo";
 import CalEmbed from "@/components/CalEmbed";
-import LogoStrip from "@/components/site/LogoStrip";
 import { Cards, CtaBand, Head, PageHero, Section } from "@/components/site/ui";
 import { Duotone, IsoMap } from "@/components/art/Art";
 import { DOCS_URL, RELEASE_NOTES_URL } from "@/data/site";
@@ -33,7 +32,6 @@ export function AboutPage({ locale }: { locale: Locale }) {
       <Seo {...about.seo} />
       <main id="main">
         <PageHero title={c.hero.title} lead={c.hero.lead} secondary={{ label: labels.about.contactUs, href: L("/contact/") }} />
-        <LogoStrip label={t.customers.label} text={t.customers.trusted} />
 
         <Section tone="alt">
           <div className={s.split2} style={{ alignItems: "start" }}>

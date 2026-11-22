@@ -3,15 +3,16 @@ import Seo from "@/components/Seo";
 import CalEmbed from "@/components/CalEmbed";
 import OrderStory from "@/components/home/OrderStory";
 import HeroLoop from "@/components/home/HeroLoop";
+import HeroScreen from "@/components/home/HeroScreen";
 import IntroOverlay from "@/components/intro/IntroOverlay";
 import { BilingualInvoice, GrowthDial } from "@/components/home/Interactive";
 import ModuleTabs from "@/components/home/ModuleTabs";
-import MetricsBand from "@/components/home/MetricsBand";
+import NumbersGrid from "@/components/home/NumbersGrid";
 import LogoStrip from "@/components/site/LogoStrip";
 import { Faq } from "@/components/site/ui";
 import { DEMO_URL, RELEASE_NOTES_URL } from "@/data/site";
 import releases from "@/data/releases.json";
-import { DataDune, Duotone, InkTrail, IsoMap, Lattice } from "@/components/art/Art";
+import { Duotone, InkTrail, IsoMap, Lattice } from "@/components/art/Art";
 import { content } from "@/i18n/content";
 import type { Locale } from "@/i18n/locales";
 import { setLocale } from "@/i18n/server";
@@ -43,12 +44,13 @@ export default function HomePage({ locale }: { locale: Locale }) {
                 {DEMO_URL
                   ? <a className={s.btnSecondary} href={DEMO_URL} target="_blank" rel="noopener">{h.hero.launchDemo}</a>
                   : <a className={s.btnSecondary} href={L("/features/")}>{h.hero.explore}</a>}
+                <a className={s.tourLink} href={L("/product-tour/")}>{h.hero.tour} <span aria-hidden="true" className="flip-rtl">→</span></a>
               </div>
               {trustItems.length > 0 && <ul className={s.trust}>{trustItems.map((x) => <li key={x}>{x}</li>)}</ul>}
             </div>
           </div>
           <div className={s.heroShowcase}>
-            <figure className={s.heroScreen}>
+            <HeroScreen>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={`${dashboardShot.src}.webp`}
@@ -56,21 +58,13 @@ export default function HomePage({ locale }: { locale: Locale }) {
                 sizes="(max-width: 1240px) 100vw, 1200px"
                 width={dashboardShot.width} height={dashboardShot.height} alt={dashboardShot.alt} fetchPriority="high"
               />
-            </figure>
-            <p className={s.tourLink}><a href={L("/product-tour/")}>{h.hero.tour} <span aria-hidden="true" className="flip-rtl">→</span></a></p>
+            </HeroScreen>
           </div>
         </section>
 
-        <LogoStrip count={13} label={t.customers.label} text={t.customers.trusted} />
-
-        <section className={`${s.metricsSection} ${s.alt}`} aria-label={h.numbersLabel}>
+        <section className={`${s.metricsSection} ${s.alt}`}>
           <div className={s.wrap}>
-            <div className={s.numbers}>
-              <DataDune>
-                <p className={s.duneKey}><b dir="ltr">{metrics[0].value}</b><span>{metrics[0].label}</span></p>
-              </DataDune>
-              <MetricsBand metrics={metrics} label={h.numbersLabel} skipFirst />
-            </div>
+            <NumbersGrid metrics={metrics} title={h.numbersLabel} />
           </div>
         </section>
 
@@ -217,6 +211,8 @@ export default function HomePage({ locale }: { locale: Locale }) {
             <Faq items={h.faq} />
           </div>
         </section>
+
+        <LogoStrip count={13} label={t.customers.label} text={t.customers.trusted} />
 
         <section className={`${s.section} ${s.bookSection}`} id="book">
           <Lattice className={s.bookLattice} />

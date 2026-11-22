@@ -1,0 +1,112 @@
+<template>
+  <style>
+    @font-face { font-family: "IBM Plex Sans"; font-weight: 100 700; src: url("assets/fonts/plex-sans.woff2") format("woff2"); }
+    @font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 700; src: url("assets/fonts/plex-arabic-700.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #ffffff; font-family: "IBM Plex Sans", sans-serif; }
+    #jo-title { position: absolute; left: 100px; top: 170px; font-size: 76px; font-weight: 700; color: #0b0b0c; letter-spacing: -.02em; }
+    #jo-title .acc { color: #C25F05; }
+    .doc { position: absolute; top: 360px; width: 400px; height: 300px; background: #fff; border: 2px solid #e3e6eb; border-radius: 16px; box-shadow: 0 18px 40px rgba(16,24,40,.10); padding: 30px 30px; }
+    .doc .ic { width: 64px; height: 76px; border-radius: 8px; background: #f2f4f7; border: 2px solid #d5d9e0; position: relative; }
+    .doc .ic::after { content: ""; position: absolute; left: 12px; right: 12px; top: 20px; height: 30px; border-top: 4px solid #c3c9d2; border-bottom: 4px solid #c3c9d2; }
+    .doc .lb { margin-top: 22px; font-size: 38px; font-weight: 700; color: #0b0b0c; white-space: nowrap; }
+    .doc .no { font-size: 28px; color: #6b7280; margin-top: 2px; white-space: nowrap; }
+    .doc .st { position: absolute; left: 30px; bottom: 26px; font-size: 28px; font-weight: 600; padding: 4px 14px; border-radius: 8px; background: #f2f4f7; color: #8a8f99; }
+    .doc .ck { position: absolute; right: 26px; top: 26px; width: 64px; height: 64px; border-radius: 50%; background: #0EA09E; color: #fff; font-size: 36px; font-weight: 700; display: grid; place-items: center; opacity: 0; }
+    #d1 { left: 100px; } #d2 { left: 540px; } #d3 { left: 980px; } #d4 { left: 1420px; }
+    #jo-track { position: absolute; left: 300px; top: 742px; width: 1320px; height: 8px; border-radius: 4px; background: #e9ecf0; }
+    #jo-fill { position: absolute; left: 0; top: 0; width: 1320px; height: 8px; border-radius: 4px; background: #0EA09E; transform-origin: 0 50%; }
+    .node { position: absolute; top: 730px; width: 32px; height: 32px; margin-left: -16px; border-radius: 50%; background: #fff; border: 6px solid #d5d9e0; }
+    #n1 { left: 300px; } #n2 { left: 740px; } #n3 { left: 1180px; } #n4 { left: 1620px; }
+    /* invoice hero */
+    #jo-inv { position: absolute; left: 1020px; top: 90px; width: 760px; height: 900px; perspective: 2400px; opacity: 0; }
+    #jo-flip { position: absolute; inset: 0; transform-style: preserve-3d; }
+    .face { position: absolute; inset: 0; background: #fff; border: 1px solid #e3e6eb; border-radius: 18px; box-shadow: 0 30px 70px rgba(16,24,40,.18); padding: 48px 52px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    #jo-ar { transform: rotateY(180deg); direction: rtl; font-family: "IBM Plex Sans Arabic", "IBM Plex Sans", sans-serif; }
+    .iv-co { font-size: 29px; font-weight: 600; color: #6b7280; }
+    .iv-t { font-size: 60px; font-weight: 700; color: #0b0b0c; margin-top: 4px; }
+    .iv-meta { margin-top: 26px; display: grid; grid-template-columns: auto 1fr; gap: 8px 22px; font-size: 28px; color: #3a3f4b; }
+    .iv-meta b { color: #0b0b0c; font-weight: 700; }
+    .iv-tab { width: 100%; margin-top: 34px; border-collapse: collapse; font-size: 28px; }
+    .iv-tab th { text-align: start; color: #6b7280; font-weight: 600; border-bottom: 2px solid #e3e6eb; padding: 10px 0; }
+    .iv-tab td { padding: 14px 0; border-bottom: 1px solid #eef0f3; color: #1d2433; }
+    .iv-tab .n { text-align: end; font-variant-numeric: tabular-nums; }
+    .iv-sum { margin-top: 22px; font-size: 28px; color: #3a3f4b; }
+    .iv-sum div { display: flex; justify-content: space-between; padding: 8px 0; }
+    .iv-sum .tot { margin-top: 10px; background: #FFEFE4; border-radius: 10px; padding: 16px 20px; font-size: 36px; font-weight: 700; color: #0b0b0c; }
+    .ltr { direction: ltr; unicode-bidi: isolate; }
+    #jo-ar .iv-tab .n { text-align: left; }
+    #jo-ar .iv-tab td.n.ltr { padding-left: 0; }
+    #jo-vat { position: absolute; left: 100px; top: 360px; }
+    #jo-vat .v1 { font-size: 140px; font-weight: 700; color: #0b0b0c; letter-spacing: -.02em; line-height: 1.05; opacity: 0; }
+    #jo-vat .v2 { margin-top: 18px; font-size: 64px; font-weight: 700; color: #0EA09E; opacity: 0; }
+    #jo-vat .v2 .ar { font-family: "IBM Plex Sans Arabic", sans-serif; }
+  </style>
+  <div id="root" data-composition-id="journey" data-width="1920" data-height="1080" data-layout-allow-overlap>
+    <div id="jo-steps">
+      <div id="jo-title">From quote to cash, <span class="acc">in one flow.</span></div>
+      <div id="jo-track"><div id="jo-fill"></div></div>
+      <div class="node" id="n1"></div><div class="node" id="n2"></div><div class="node" id="n3"></div><div class="node" id="n4"></div>
+      <div class="doc" id="d1"><div class="ic"></div><div class="ck">✓</div><div class="lb">Quote</div><div class="no">QT-2026-0418</div><div class="st">Sent</div></div>
+      <div class="doc" id="d2"><div class="ic"></div><div class="ck">✓</div><div class="lb">Sales order</div><div class="no">SO-2026-0312</div><div class="st">Confirmed</div></div>
+      <div class="doc" id="d3"><div class="ic"></div><div class="ck">✓</div><div class="lb">Delivery note</div><div class="no">DN-2026-0577</div><div class="st">Delivered</div></div>
+      <div class="doc" id="d4"><div class="ic"></div><div class="ck">✓</div><div class="lb">Tax invoice</div><div class="no">INV-2026-04812</div><div class="st">Issued</div></div>
+    </div>
+    <div id="jo-vat"><div class="v1">VAT-ready.</div><div class="v2">English &amp; <span class="ar">عربي</span></div></div>
+    <div id="jo-inv">
+      <div id="jo-flip">
+        <div class="face" id="jo-en">
+          <div class="iv-co">Sunrise Trading LLC · Dubai</div>
+          <div class="iv-t">Tax Invoice</div>
+          <div class="iv-meta"><span>Invoice no.</span><b>INV-2026-04812</b><span>Bill to</span><b>Al Falah General Trading LLC</b><span>TRN</span><b>100XXXXXXXXX003</b></div>
+          <table class="iv-tab"><tr><th>Item</th><th class="n">Qty</th><th class="n">Amount (AED)</th></tr>
+            <tr><td>Energy Meter 3 Phase</td><td class="n">25</td><td class="n">12,250.00</td></tr>
+            <tr><td>PVC Cable 4 Sqmm</td><td class="n">50</td><td class="n">5,250.00</td></tr></table>
+          <div class="iv-sum"><div><span>Subtotal</span><span>17,500.00</span></div><div><span>VAT 5%</span><span>875.00</span></div><div class="tot"><span>Total (AED)</span><span>18,375.00</span></div></div>
+        </div>
+        <div class="face" id="jo-ar">
+          <div class="iv-co">صن رايز للتجارة ذ.م.م · دبي</div>
+          <div class="iv-t">فاتورة ضريبية</div>
+          <div class="iv-meta"><span>رقم الفاتورة</span><b class="ltr">INV-2026-04812</b><span>فاتورة إلى</span><b>الفلاح للتجارة العامة ذ.م.م</b><span>الرقم الضريبي</span><b class="ltr">100XXXXXXXXX003</b></div>
+          <table class="iv-tab"><tr><th>الصنف</th><th class="n">الكمية</th><th class="n">المبلغ (درهم)</th></tr>
+            <tr><td>عداد طاقة ثلاثي الطور</td><td class="n">25</td><td class="n ltr">12,250.00</td></tr>
+            <tr><td>كابل PVC مقاس 4 مم²</td><td class="n">50</td><td class="n ltr">5,250.00</td></tr></table>
+          <div class="iv-sum"><div><span>المجموع الفرعي</span><span class="ltr">17,500.00</span></div><div><span>ضريبة القيمة المضافة 5%</span><span class="ltr">875.00</span></div><div class="tot"><span>الإجمالي (درهم)</span><span class="ltr">18,375.00</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // Whip in from the right.
+      tl.fromTo("#jo-title", { x: 1500 }, { x: 0, duration: 0.32, ease: "expo.out" }, 0);
+      tl.fromTo(".doc", { x: 1500 }, { x: 0, duration: 0.34, ease: "expo.out", stagger: 0.05 }, 0.03);
+      tl.fromTo(["#jo-track", ".node"], { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0.2);
+      tl.fromTo(".doc", { opacity: 0.45 }, { opacity: 0.45, duration: 0.01 }, 0);
+      tl.fromTo("#jo-fill", { scaleX: 0 }, { scaleX: 0, duration: 0.01 }, 0);
+
+      // Each document lights up on the beat as the teal line reaches it.
+      [0.5, 1.0, 1.5, 2.0].forEach((t, i) => {
+        if (i > 0) tl.to("#jo-fill", { scaleX: i / 3, duration: 0.42, ease: "power2.inOut" }, t - 0.42);
+        const d = "#d" + (i + 1);
+        tl.to(d, { opacity: 1, borderColor: "#0EA09E", duration: 0.12, ease: "power2.out" }, t);
+        tl.to(d + " .st", { backgroundColor: "#e3f6f5", color: "#0b7f7d", duration: 0.12 }, t);
+        tl.to("#n" + (i + 1), { borderColor: "#0EA09E", duration: 0.1 }, t);
+        tl.fromTo(d + " .ck", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "expo.out" }, t);
+      });
+
+      // The tax invoice becomes the hero.
+      tl.to("#jo-steps", { opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, 2.18);
+      tl.fromTo("#jo-inv", { opacity: 0, scale: 0.5, x: 260, y: 120 }, { opacity: 1, scale: 1, x: 0, y: 0, duration: 0.36, ease: "expo.out", transformOrigin: "100% 50%" }, 2.2);
+      tl.fromTo("#jo-vat .v1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.38);
+      tl.fromTo("#jo-vat .v2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.5);
+      // Flip to Arabic.
+      tl.fromTo("#jo-flip", { rotationY: 0 }, { rotationY: 180, duration: 0.38, ease: "power2.inOut" }, 2.62);
+      // The paper becomes the white world of the end card.
+      tl.to("#jo-vat", { opacity: 0, duration: 0.12 }, 3.22);
+      tl.to("#jo-ar > *", { opacity: 0, duration: 0.12 }, 3.24);
+      tl.to("#jo-inv", { scale: 3.4, x: -500, duration: 0.26, ease: "power3.in", transformOrigin: "50% 50%" }, 3.22);
+      window.__timelines["journey"] = tl;
+    })();
+  </script>
+</template>

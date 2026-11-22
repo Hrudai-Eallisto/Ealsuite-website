@@ -48,10 +48,13 @@
 
 /* ---------- feature rows ---------- */
 .rows { display: grid; gap: clamp(28px, 3.5vw, 44px); }
-.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: clamp(24px, 4vw, 56px); align-items: center; }
-.rowFlip { grid-template-columns: minmax(0, 560px) minmax(0, 1fr); }
+.row { display: grid; grid-template-columns: minmax(240px, 2fr) minmax(0, 3fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.rowFlip { grid-template-columns: minmax(0, 3fr) minmax(240px, 2fr); }
 .rowFlip .rowCopy { order: 2; }
 .rowText { grid-template-columns: minmax(0, 1fr); max-width: 720px; }
+.rowWide, .rowWide.rowFlip { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.rowWide .rowCopy { order: 0; max-width: 720px; }
+.rowWide .shot { justify-self: start; }
 .rowCopy { display: grid; gap: 10px; align-content: center; }
 .rowCopy h3 { font: 650 clamp(1.3rem, 2vw, 1.6rem)/1.2 var(--f-display); color: var(--c-ink); letter-spacing: -.015em; }
 .rowCopy p { color: var(--c-muted); line-height: 1.6; }
@@ -129,8 +132,8 @@
 .siblings span { color: var(--c-orange); }
 /* Customer logos: a band of large logos that scrolls sideways non-stop (two copies of the row, the
    track moves by exactly one copy, so the loop is seamless). Edges fade out. */
-.logoStrip { padding: 8px 0 clamp(20px, 3vw, 36px); display: grid; gap: 16px; }
-.logoStrip p { font-size: 14px; color: var(--c-soft); text-align: center; padding: 0 var(--gutter); }
+.logoStrip { padding: clamp(24px, 3vw, 40px) 0 clamp(28px, 4vw, 48px); display: grid; gap: 24px; }
+.logoStrip p { font-size: 16px; font-weight: 500; color: var(--c-soft); text-align: center; padding: 0 var(--gutter); }
 .marquee {
   overflow: hidden;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
@@ -138,8 +141,8 @@
 }
 .track { display: flex; width: max-content; animation: logoScroll calc(var(--n) * 2.8s) linear infinite; }
 .marquee:hover .track { animation-play-state: paused; }
-.logoRow { list-style: none; margin: 0; padding: 0 64px 0 0; display: flex; align-items: center; gap: 64px; flex: none; }   /* end padding = gap, so the join between copies is even */
-.logoStrip img { display: block; width: 84px; height: 84px; object-fit: contain; filter: grayscale(1); opacity: .55; transition: opacity .2s, filter .2s; }
+.logoRow { list-style: none; margin: 0; padding: 0 80px 0 0; display: flex; align-items: center; gap: 80px; flex: none; }   /* end padding = gap, so the join between copies is even */
+.logoStrip img { display: block; width: 116px; height: 116px; object-fit: contain; filter: grayscale(1); opacity: .65; transition: opacity .2s, filter .2s; }
 .logoStrip li:hover img { opacity: .9; filter: none; }
 @keyframes logoScroll { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) {
@@ -149,18 +152,17 @@
   .marquee { -webkit-mask-image: none; mask-image: none; }
 }
 @media (max-width: 980px) { .split2, .quotes2 { grid-template-columns: minmax(0, 1fr); } .siblings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .siblings { grid-template-columns: minmax(0, 1fr); } .logoRow { gap: 40px; padding-inline-end: 40px; } .logoStrip img { width: 60px; height: 60px; } }
+@media (max-width: 560px) { .siblings { grid-template-columns: minmax(0, 1fr); } .logoRow { gap: 48px; padding-inline-end: 48px; } .logoStrip img { width: 84px; height: 84px; } }
 
 /* ---------- features page modules ---------- */
-.module { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: clamp(24px, 4vw, 56px); align-items: start; }
-.moduleNoShot { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+.module { display: grid; gap: clamp(24px, 3vw, 36px); }
+.moduleNoShot { max-width: 860px; }
 .moduleCopy { display: grid; gap: 16px; }
-.moduleList { list-style: none; margin: 6px 0 4px; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px; }
+.moduleList { list-style: none; margin: 6px 0 4px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 18px 28px; }
 .moduleList li { display: grid; gap: 4px; }
 .moduleList b { color: var(--c-ink); font-weight: 600; font-size: 15.5px; }
 .moduleList span { color: var(--c-muted); font-size: 14.5px; line-height: 1.5; }
-.moduleShot { position: sticky; top: 140px; }
-@media (max-width: 980px) { .module { grid-template-columns: minmax(0, 1fr); } .moduleShot { position: static; } }
+.moduleShot { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; }
 @media (max-width: 560px) { .moduleList { grid-template-columns: minmax(0, 1fr); } }
 
 /* ---------- company pages ---------- */
@@ -241,7 +243,7 @@
 
 /* Screens beside text stay compact so the copy keeps a comfortable width.
    Smaller than native size only makes them sharper. */
-.row .shot, .module .shot { justify-self: center; }
+.row .shot { justify-self: center; }
 
 /* ---------- sidebar layout (Features, size and industry pages) ---------- */
 .sideLayout {

@@ -198,10 +198,10 @@ export const featureModules: FeatureModule[] = [
   },
   {
     id: "integrations",
-    name: "Integrations",
-    summary: "Connect EalSuite to messaging channels and your existing software.",
+    name: "API & Integrations",
+    summary: "Connect EalSuite to your other software through the EalSuite API and built-in messaging.",
     features: [
-      { title: "API integration (Beta)", text: "Connect other business applications through the EalSuite API." },
+      { title: "EalSuite API (Beta)", text: "Connect other business applications to EalSuite. Developer documentation for the API is being prepared and will be published on docs.ealsuite.com." },
       { title: "SMS and WhatsApp", text: "Reach customers through built-in SMS and WhatsApp messaging." },
       { title: "Custom integrations", text: "Integrate EalSuite with the systems you already run." },
     ],

@@ -5,8 +5,8 @@ import { crops } from "@/data/crops";
 import type { CropId } from "@/data/pages/types";
 import s from "./ui.module.css";
 
-/** Screens never show wider than half their real pixels, so text stays sharp on Retina and 4K displays. */
-const SHARP_DENSITY = 2;
+/** Screens never show wider than their real pixels, so they are only ever scaled down and text stays sharp. */
+const SHARP_DENSITY = 1;
 
 export default function Shot({ id, alt, eager, className = "" }: { id: CropId; alt?: string; eager?: boolean; className?: string }) {
   const c = crops[id];

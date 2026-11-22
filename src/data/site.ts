@@ -27,7 +27,7 @@ export const startPoints: { title: string; text: string; href: string }[] = [
   { title: "Migrate from Tally or spreadsheets", text: "Import existing data and retain Tally-style shortcuts.", href: "/erp-software-for-smes-in-uae/" },
   { title: "Prepare for e-invoicing", text: "What UAE e-invoicing requires and when it applies.", href: "/blog/uae-e-invoicing-guide/" },
   { title: "Manage stock across branches", text: "Warehouses, transfers, batch and serial tracking.", href: "/trading-and-wholesale-distribution-erp-uae/" },
-  { title: "Bill projects and control costs", text: "Project costing, progress billing and timesheets.", href: "/professional-services-erp-uae/" },
+  { title: "Bill projects and control costs", text: "For contractors and service firms that work by project.", href: "/professional-services-erp-uae/" },
 ];
 
 export type Link = { label: string; href: string; note?: string; external?: boolean };
@@ -58,6 +58,7 @@ export const products: Link[] = [
   { label: "Accounting", href: "/features/#accounting", note: "Ledgers, banking and cheques" },
   { label: "Leads", href: "/features/#sales", note: "Pipeline and follow-up tracking" },
   { label: "Reports", href: "/features/#reports", note: "Real-time dashboards and reports" },
+  { label: "API & integrations", href: "/features/#integrations", note: "Connect your other software" },
 ];
 
 export const resources: Link[] = [

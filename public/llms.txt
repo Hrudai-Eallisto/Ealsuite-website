@@ -6,10 +6,12 @@ Pricing is quoted per company, based on users and modules, after a short call. D
 
 ## Product
 
+- [Why EalSuite?](https://ealsuite.com/why-ealsuite/): why UAE businesses choose EalSuite, and how setup and go-live work
 - [Features](https://ealsuite.com/features/): every module and what it does
 - [Product tour](https://ealsuite.com/product-tour/): the main screens, explained with sample data
 - [Documentation](https://docs.ealsuite.com/docs/intro): module guides and reference
 - [Release notes](https://docs.ealsuite.com/docs/release-notes): what changed in each release
+- EalSuite API (beta): connects EalSuite with other business applications; developer documentation will be published on docs.ealsuite.com
 
 ## ERP by business size
 

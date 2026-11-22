@@ -25,18 +25,18 @@
 .textLink:hover { text-decoration: underline; }
 
 /* ---------- hero ---------- */
-.hero { position: relative; overflow-x: clip; padding: calc(112px + env(safe-area-inset-top, 0px)) 0 clamp(24px, 3vw, 40px); background: transparent; }
+.hero { position: relative; overflow-x: clip; padding: calc(104px + env(safe-area-inset-top, 0px)) 0 clamp(24px, 3vw, 40px); background: transparent; }
 .hero > .wrap { position: relative; z-index: 1; }
 /* Blender logo loop, rendered with a transparent background: no blend modes or masks needed. */
-.heroLoop { position: absolute; z-index: 0; top: 24px; inset-inline-end: max(0px, calc((100vw - 1440px) / 2)); width: min(42vw, 588px); aspect-ratio: 4 / 3; pointer-events: none; }
+.heroLoop { position: absolute; z-index: 0; top: 14px; inset-inline-end: max(0px, calc((100vw - 1440px) / 2)); width: min(42vw, 588px); aspect-ratio: 4 / 3; pointer-events: none; }
 .heroLoop video, .heroLoop img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 899px) { .heroLoop { display: none; } }
-.heroCopy { display: grid; gap: 18px; justify-items: start; text-align: start; max-width: 760px; }
-.heroTitle { font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 700; line-height: 1.04; letter-spacing: -.02em; }
+.heroCopy { display: grid; gap: 12px; justify-items: start; text-align: start; max-width: 760px; }
+.heroTitle { font-size: clamp(2.3rem, 4.4vw, 3.6rem); font-weight: 700; line-height: 1.04; letter-spacing: -.02em; }
 .heroLead { font-size: clamp(1.05rem, 1.4vw, 1.2rem); line-height: 1.55; color: var(--c-muted); max-width: 56ch; }
-.heroCtas { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 10px; margin-top: 6px; }
+.heroCtas { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 10px; margin-top: 2px; }
 /* Wider than the page column so the handwritten notes fit beside the screenshot. */
-.heroShowcase { position: relative; z-index: 1; max-width: 1560px; margin: clamp(24px, 3vw, 36px) auto 0; padding-inline-start: var(--gutter); padding-inline-end: max(20px, env(safe-area-inset-right, 0px)); }
+.heroShowcase { position: relative; z-index: 1; max-width: 1560px; margin: clamp(12px, 1.6vw, 20px) auto 0; padding-inline-start: var(--gutter); perspective: 1800px; padding-inline-end: max(20px, env(safe-area-inset-right, 0px)); }
 /* One large dashboard screenshot; the full set lives on /product-tour/. */
 .heroScreen {
   max-width: 1320px; margin: 0 auto; border-radius: 14px; overflow: hidden; background: #fff;
@@ -44,10 +44,22 @@
   box-shadow: 0 40px 90px -40px rgba(49, 49, 49, .45), 0 10px 24px -12px rgba(0, 0, 0, .18);
 }
 .heroScreen img { display: block; width: 100%; height: auto; }
-.tourLink { max-width: 1320px; margin: 18px auto 0; text-align: center; }
-.tourLink a { font-weight: 600; color: var(--c-ink); text-decoration: none; border-bottom: 1.5px solid var(--c-orange); padding-bottom: 2px; }
-.tourLink a:hover span { margin-inline-start: 4px; }
-.tourLink span { display: inline-block; transition: margin .2s var(--ease); color: var(--c-orange); }
+/* Cursor-follow tilt (HeroScreen.tsx sets the variables). Kept on the GPU; no transition, the script eases it. */
+.heroScreen[data-tilt] {
+  position: relative; transform-style: preserve-3d; will-change: transform;
+  transform: translate3d(var(--tx, 0), var(--ty, 0), 0) rotateX(var(--rx, 0)) rotateY(var(--ry, 0));
+}
+/* A soft light that follows the cursor across the screen. */
+.heroScreen[data-tilt]::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background: radial-gradient(600px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 255, 255, .16), transparent 60%);
+  mix-blend-mode: soft-light;
+}
+/* Text link beside the hero buttons. */
+.tourLink { align-self: center; margin-inline-start: 8px; font-weight: 600; color: var(--c-ink); text-decoration: none; border-bottom: 1.5px solid var(--c-orange); padding-bottom: 2px; }
+.tourLink span { display: inline-block; transition: transform .2s var(--ease); color: var(--c-orange); }
+.tourLink:hover span { transform: translateX(3px); }
+:global(.site[dir="rtl"]) .tourLink:hover span { transform: translateX(-3px); }
 
 /* ---------- logos ---------- */
 .logos { padding-bottom: clamp(20px, 3vw, 32px); display: grid; gap: 14px; }
@@ -252,32 +264,8 @@
 
 /* ---------- key metrics ---------- */
 .metricsSection { padding-block: clamp(28px, 4vw, 48px); }   /* room above, now that it has its own background */
-.metrics {
-  list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
-  background: #fff;
-  border: 1px solid var(--c-line); border-radius: 8px; overflow: hidden;
-  box-shadow: 0 20px 50px -34px rgba(0, 0, 0, .3);
-}
-.metrics li { display: grid; gap: 4px; padding: 22px 20px; align-content: start; }
-.metrics li + li { border-inline-start: 1px solid var(--c-line); }
-.metrics b { font: 700 clamp(1.6rem, 2.6vw, 2.2rem)/1.05 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); font-variant-numeric: tabular-nums; }
-.metrics li:nth-child(1) b, .metrics li:nth-child(2) b { color: var(--c-orange); }
-.metrics span { font-size: 14px; color: var(--c-muted); }
-@media (max-width: 980px) { .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); } .metrics li:nth-child(4) { border-inline-start: 0; } .metrics li:nth-child(n+4) { border-top: 1px solid var(--c-line); } }
-@media (max-width: 560px) { .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } .metrics li { border-inline-start: 0 !important; border-top: 1px solid var(--c-line); } .metrics li:nth-child(-n+2) { border-top: 0; } .metrics li:nth-child(even) { border-inline-start: 1px solid var(--c-line) !important; } }
 
 /* ---------- Paper & Ink art ---------- */
-/* Key figures: the e-invoice count drawn as a dune, other figures beside it. */
-.numbers { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: end; }
-.numbers .dune, .numbers > div:first-child { display: grid; gap: 14px; }
-.duneKey { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0; }
-.duneKey b { font: 700 clamp(2.2rem, 4vw, 3.2rem)/1 var(--f-display); letter-spacing: -.03em; color: var(--c-orange); }
-.duneKey span { font-weight: 500; color: var(--c-ink); }
-.metricsSide { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; border: 0 !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; }
-.metricsSide li { border-inline-start: 0 !important; border-top: 1px solid var(--c-line); padding: 16px 0 !important; }
-.metricsSide li:nth-child(even) { padding-inline-start: 20px !important; }
-.metricsSide li:last-child { grid-column: 1 / -1; }
-.metricsSide b { color: var(--c-ink) !important; }
 
 /* Ink drawing above the order story. */
 .trailBox { max-width: 1040px; margin: 0 auto clamp(20px, 3vw, 36px); }
@@ -306,12 +294,9 @@
 .alt { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 
 @media (max-width: 980px) {
-  .numbers { grid-template-columns: minmax(0, 1fr); }
-  .metricsSide { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   .growPhoto { max-width: none; aspect-ratio: 16 / 9; }
 }
 @media (max-width: 560px) {
-  .metricsSide li { border-top: 1px solid var(--c-line) !important; }
 }
 /* Let a full-page background show through every section. */
 :global(html[data-bg]) .alt { background-color: rgba(250, 248, 246, .7); }
@@ -322,3 +307,25 @@
 :global(.site[dir="rtl"]) .flow span:not(:last-child)::after { content: "←"; }
 :global(.site[dir="rtl"]) .start:hover i { transform: translateX(-3px); }
 :global(.site[dir="rtl"]) .marqueeTrack { direction: ltr; }
+
+/* ---------- EalSuite in numbers (NumbersGrid.tsx) ---------- */
+.figures { display: grid; gap: clamp(20px, 3vw, 32px); }
+.figuresTitle { font: 700 clamp(1.6rem, 2.8vw, 2.2rem)/1.15 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
+.figureGrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.figure {
+  display: grid; align-content: start; gap: 8px; padding: 24px; border-radius: 12px;
+  border: 1px solid var(--c-line); background: rgba(255, 255, 255, .94);
+}
+.figure b { font: 700 clamp(1.8rem, 3vw, 2.4rem)/1.05 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); font-variant-numeric: tabular-nums; }
+.figureLabel { font-size: 15px; color: var(--c-muted); }
+.figureIcon { width: 40px; height: 40px; padding: 9px; border-radius: 10px; background: var(--c-peach); color: var(--c-orange-dark); margin-bottom: 6px; }
+/* The headline figure spans two rows on the left, in brand orange. */
+.figureLead { grid-row: span 2; align-content: end; background: linear-gradient(160deg, #fff 0%, var(--c-peach) 100%); border-color: rgba(228, 116, 10, .25); }
+.figureLead b { font-size: clamp(2.6rem, 5vw, 4rem); color: var(--c-orange-dark); }
+.figureLead .figureLabel { font-size: 17px; font-weight: 500; color: var(--c-ink); }
+.figureLead .figureIcon { width: 52px; height: 52px; padding: 12px; }
+@media (max-width: 980px) {
+  .figureGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .figureLead { grid-row: auto; grid-column: 1 / -1; }
+}
+@media (max-width: 420px) { .figure { padding: 18px; } }

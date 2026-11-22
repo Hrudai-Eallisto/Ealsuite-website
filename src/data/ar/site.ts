@@ -20,7 +20,7 @@ export const startPoints: { title: string; text: string; href: string }[] = [
   },
   {
     "title": "فوترة المشاريع وضبط التكاليف",
-    "text": "تكاليف المشاريع والفوترة المرحلية وسجلات الدوام.",
+    "text": "للمقاولين وشركات الخدمات التي تعمل بنظام المشاريع.",
     "href": "/professional-services-erp-uae/"
   }
 ];
@@ -169,6 +169,11 @@ export const products: Link[] = [
     "label": "التقارير",
     "href": "/features/#reports",
     "note": "لوحات معلومات وتقارير لحظية"
+  },
+  {
+    "label": "واجهة API والتكاملات",
+    "href": "/features/#integrations",
+    "note": "اربط برامجك الأخرى"
   }
 ];
 

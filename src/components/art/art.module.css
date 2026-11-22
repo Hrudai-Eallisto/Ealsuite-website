@@ -83,12 +83,6 @@
   .tr, .br { right: -8px; }
 }
 
-/* ---------- Data dune ---------- */
-.dune svg { width: 100%; height: auto; display: block; }
-.duneDot { fill: var(--c-charcoal); }
-.duneTop { fill: var(--c-orange); }
-.dune circle { transform: translateY(12px); transform-box: fill-box; fill-opacity: 0; transition: transform .7s var(--ease), fill-opacity .7s; }
-.dune.on circle { transform: none; fill-opacity: 1; }
 
 /* ---------- Duotone ---------- */
 .duo { position: relative; margin: 0; border-radius: 8px; overflow: hidden; background: var(--c-peach); isolation: isolate; }

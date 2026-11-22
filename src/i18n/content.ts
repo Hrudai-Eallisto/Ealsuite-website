@@ -17,6 +17,8 @@ import { crops } from "@/data/crops";
 import { cropAlts } from "@/data/ar/crops";
 import { posts as enPosts } from "@/data/blog";
 import { posts as arPosts } from "@/data/ar/blog";
+import { whyContent as enWhy, whySeo } from "@/data/why";
+import { whyContent as arWhy, whySeoText } from "@/data/ar/why";
 import type { CropId, SolutionPage } from "@/data/pages/types";
 import type { Link } from "@/data/site";
 import { localePath, type Locale } from "./locales";
@@ -106,6 +108,7 @@ function build(locale: Locale) {
     tour: { text: ar ? arShots.tourText : enShots.tourText, seo: localizeSeo(enShots.tourSeo, locale, ar ? arShots.tourSeoText : undefined) },
     cropAlt: (id: CropId) => (ar ? cropAlts[id] : crops[id].alt),
     posts: ar ? arPosts : enPosts,
+    why: { c: ar ? arWhy : enWhy, seo: localizeSeo(whySeo, locale, ar ? whySeoText : undefined) },
   };
 }
 

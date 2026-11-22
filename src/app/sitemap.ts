@@ -10,7 +10,7 @@ export const dynamic = "force-static";
 const SITE_UPDATED = "2026-11-21";
 
 const pages: { path: string; updated: string }[] = [
-  ...["/", "/features/", "/product-tour/", "/about/", "/contact/", "/support/", "/blog/", "/privacy-policy/", "/terms-of-service/"].map((path) => ({ path, updated: SITE_UPDATED })),
+  ...["/", "/why-ealsuite/", "/features/", "/product-tour/", "/about/", "/contact/", "/support/", "/blog/", "/privacy-policy/", "/terms-of-service/"].map((path) => ({ path, updated: SITE_UPDATED })),
   ...solutionPages.map((p) => ({ path: p.slug, updated: SITE_UPDATED })),
   ...posts.map((p) => ({ path: `/blog/${p.slug}/`, updated: p.updated ?? p.date })),
 ];

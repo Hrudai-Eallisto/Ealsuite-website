@@ -1,7 +1,7 @@
 "use client";
 
 // The site's art direction, "Paper & Ink": charcoal line work, paper and print details,
-// a Gulf lattice and real numbers drawn as art. Orange is the one accent. The only motion
+// a Gulf lattice and a few drawn illustrations. Orange is the one accent. The only motion
 // is a line that draws itself once when it scrolls into view.
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import s from "./art.module.css";
@@ -180,35 +180,6 @@ export function Drafted({ label, side, children }: { label: string; side?: strin
       {side && <div className={s.dimSide}><span>{side}</span></div>}
       {["tl", "tr", "bl", "br"].map((c) => <i key={c} className={`${s.crop} ${s[c]}`} aria-hidden="true" />)}
       <div className={s.bpShot}>{children}</div>
-    </div>
-  );
-}
-
-/* ---------- Data art ---------- */
-// 1,500 dots (one per 1,000 e-invoices) stacked into a dune.
-const DUNE = (() => {
-  const cols = 120, target = 1500;
-  const f = (i: number) => { const x = i / (cols - 1); return 0.3 + 0.6 * Math.exp(-((x - 0.64) ** 2) / 0.045) + 0.28 * Math.exp(-((x - 0.2) ** 2) / 0.02); };
-  const raw = Array.from({ length: cols }, (_, i) => f(i));
-  const k = target / raw.reduce((t, v) => t + v, 0);
-  const hs = raw.map((v) => Math.round(v * k));
-  let diff = target - hs.reduce((t, v) => t + v, 0);
-  for (let i = 0; diff !== 0; i = (i + 7) % cols) { hs[i] += Math.sign(diff); diff -= Math.sign(diff); }
-  return hs;
-})();
-export function DataDune({ children }: { children?: ReactNode }) {
-  const [ref, on] = useInView<HTMLDivElement>(0.2);
-  const max = Math.max(...DUNE), g = 8;
-  return (
-    <div ref={ref} className={`${s.dune} ${on ? s.on : ""}`}>
-      <svg viewBox={`0 0 ${DUNE.length * g} ${max * g + 18}`} role="img" aria-label="1,500 dots, one for every thousand e-invoices processed in EalSuite, stacked into the shape of a dune">
-        {DUNE.flatMap((h, i) => Array.from({ length: h }, (_, j) => {
-          const top = j === h - 1;
-          return <circle key={`${i}-${j}`} cx={i * g + g / 2} cy={max * g + 4 - j * g} r={top ? 2 : 1.7}
-            className={top ? s.duneTop : s.duneDot} style={{ opacity: top ? 1 : 0.14 + 0.46 * (1 - j / max), transitionDelay: `${(i * 5 + j * 4) % 900}ms` }} />;
-        }))}
-      </svg>
-      {children}
     </div>
   );
 }

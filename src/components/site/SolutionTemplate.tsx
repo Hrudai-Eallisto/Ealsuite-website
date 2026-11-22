@@ -1,7 +1,6 @@
 // Layout shared by the 4 size pages and 8 industry pages, in English or Arabic.
 import Seo from "@/components/Seo";
 import InPageNav from "@/components/site/InPageNav";
-import LogoStrip from "@/components/site/LogoStrip";
 import { Cards, Chips, CtaBand, Faq, FeatureRows, Flow, Head, PageHero, Quote, Section } from "@/components/site/ui";
 import { content } from "@/i18n/content";
 import type { Locale } from "@/i18n/locales";
@@ -41,7 +40,6 @@ export default function SolutionTemplate({ slug, locale = "en" }: { slug: string
           lead={page.hero.lead}
           crop={heroCrop}
         />
-        <LogoStrip label={t.customers.label} text={t.customers.trusted} />
         <div className={s.sideLayout}>
           <InPageNav links={links} title={t.onThisPage} cta={t.bookDemo} ctaHref={L("/contact/")} />
           <div className={s.sideMain}>

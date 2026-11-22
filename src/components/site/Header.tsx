@@ -47,6 +47,10 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
   const [sheet, setSheet] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const openTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const openRef = useRef<MenuId | null>(null);
+  const pointerType = useRef("keyboard");
+  useEffect(() => { openRef.current = open; }, [open]);
   const navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -61,19 +65,43 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
   }, []);
   useEffect(() => { document.body.style.overflow = sheet ? "hidden" : ""; }, [sheet]);
 
-  const enter = (id: MenuId) => { clearTimeout(closeTimer.current); setOpen(id); };
-  const leave = () => { clearTimeout(closeTimer.current); closeTimer.current = setTimeout(() => setOpen(null), 160); };
+  // Hover intent, so quick or diagonal cursor movement doesn't make menus flicker:
+  // - a short wait before opening, so sweeping across the bar doesn't open anything;
+  // - a longer wait before switching to another menu, so crossing a neighbouring trigger on the way
+  //   down to an open panel doesn't swap it (leaving that trigger cancels the switch);
+  // - a generous wait before closing, for cursors that slip briefly outside the menu.
+  const enter = (id: MenuId) => {
+    clearTimeout(closeTimer.current);
+    clearTimeout(openTimer.current);
+    const current = openRef.current;
+    if (current === id) return;
+    openTimer.current = setTimeout(() => setOpen(id), current === null ? 70 : 160);
+  };
+  const leave = () => {
+    clearTimeout(openTimer.current);
+    clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setOpen(null), 280);
+  };
+  // A mouse click always leaves the menu open (hover may already have opened it);
+  // touch and keyboard toggle it.
+  const press = (id: MenuId) => {
+    clearTimeout(openTimer.current);
+    clearTimeout(closeTimer.current);
+    if (pointerType.current === "mouse") setOpen(id);
+    else setOpen(openRef.current === id ? null : id);
+    pointerType.current = "keyboard";
+  };
 
   const trigger = (id: MenuId, label: string) => (
     <li onPointerEnter={(e) => e.pointerType === "mouse" && enter(id)} onPointerLeave={(e) => e.pointerType === "mouse" && leave()}>
-      <button type="button" className={`${s.navItem} ${open === id ? s.navOpen : ""}`} aria-expanded={open === id} aria-controls={`menu-${id}`} onClick={() => setOpen(open === id ? null : id)}>
+      <button type="button" className={`${s.navItem} ${open === id ? s.navOpen : ""}`} aria-expanded={open === id} aria-controls={`menu-${id}`} onPointerDown={(e) => { pointerType.current = e.pointerType; }} onClick={() => press(id)}>
         {label}
         <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5L5 6.5L8 3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
       </button>
       <div id={`menu-${id}`} className={`${s.panel} ${open === id ? s.panelOpen : ""} ${id === "solutions" || id === "products" ? s.panelWide : ""}`}>
         {panels[id].map((g) => (
           <div key={g.title} className={s.group}>
-            <span className={s.groupTitle}>{g.title}</span>
+            {panels[id].length > 1 && <span className={s.groupTitle}>{g.title}</span>}
             <div className={g.links.length > 4 ? s.grid2 : s.grid1}>{g.links.map((l) => <MenuLink key={l.label + l.href} l={l} />)}</div>
           </div>
         ))}
@@ -92,6 +120,7 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
           {trigger("solutions", t.solutions)}
           {trigger("resources", t.resources)}
           {trigger("company", t.company)}
+          <li><a className={s.navItem} href={localePath(locale, "/why-ealsuite/")}>{t.why}</a></li>
         </ul>
         <div className={s.actions}>
           <LanguageSwitch locale={locale} label={t.language} />
@@ -112,6 +141,7 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
               <div>{g.links.map((l) => <MenuLink key={l.label + l.href} l={l} />)}</div>
             </details>
           ))}
+          <a className={s.sheetTop} href={localePath(locale, "/why-ealsuite/")}>{t.why}</a>
           <div className={s.sheetFoot}>
             <LanguageSwitch locale={locale} label={t.language} />
             <a className={s.cta} href={contact}>{t.bookDemo}</a>

@@ -1,0 +1,192 @@
+<template>
+  <style>
+    @font-face { font-family: "IBM Plex Sans"; font-weight: 100 700; src: url("assets/fonts/plex-sans.woff2") format("woff2"); }
+    #root { position: absolute; left: 0; right: 0; top: -240px; height: 1920px; overflow: hidden; background: #313131; font-family: "IBM Plex Sans", sans-serif; }
+    #ch-vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.28) 100%); }
+    #ch-push, #ch-shake { position: absolute; inset: 0; }
+    .frag { position: absolute; background: #e6e6e6; color: #3a3a3a; border-radius: 10px; box-shadow: 0 22px 48px rgba(0,0,0,.45); overflow: hidden; }
+    /* notification */
+    #f-notif { left: 400px; top: 170px; width: 640px; height: 150px; display: flex; gap: 26px; align-items: center; padding: 0 30px; }
+    .bell { width: 74px; height: 74px; border-radius: 50%; background: #8a8a8a; flex: none; display: grid; place-items: center; color: #e6e6e6; font-size: 40px; font-weight: 700; }
+    .fn-t { font-size: 32px; font-weight: 700; color: #262626; }
+    .fn-s { font-size: 26px; color: #5a5a5a; margin-top: 4px; }
+    /* spreadsheet */
+    #f-sheet { left: -80px; top: 300px; width: 780px; height: 470px; background: #f0f0f0; }
+    .sh-bar { height: 54px; background: #6f6f6f; color: #f0f0f0; font-size: 26px; font-weight: 600; display: flex; align-items: center; padding: 0 22px; }
+    .sh-grid { display: grid; grid-template-columns: 60px repeat(5, 1fr); font-size: 26px; }
+    .sh-grid div { border-right: 1px solid #c9c9c9; border-bottom: 1px solid #c9c9c9; height: 52px; line-height: 52px; padding: 0 10px; color: #4a4a4a; white-space: nowrap; overflow: hidden; }
+    .sh-grid .hd { background: #d9d9d9; text-align: center; font-weight: 600; color: #6a6a6a; }
+    .sh-grid .err { color: #1f1f1f; font-weight: 700; }
+    /* cheque */
+    #f-cheque { left: 220px; top: 1290px; width: 760px; height: 310px; background: #dedbd4; padding: 26px 34px; }
+    .cq-top { display: flex; justify-content: space-between; font-size: 28px; font-weight: 700; color: #3b3b3b; letter-spacing: .04em; }
+    .cq-no { font-weight: 500; color: #666; letter-spacing: 0; }
+    .cq-line { margin-top: 26px; font-size: 28px; color: #444; border-bottom: 2px solid #9b9b9b; padding-bottom: 6px; }
+    .cq-row { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 26px; }
+    .cq-amt { border: 3px solid #6b6b6b; padding: 6px 18px; font-size: 34px; font-weight: 700; color: #2b2b2b; }
+    .cq-sig { width: 240px; border-top: 2px solid #8a8a8a; font-size: 22px; color: #777; padding-top: 6px; text-align: center; }
+    /* sticky */
+    #f-sticky { left: 700px; top: 930px; width: 340px; height: 340px; background: #d4d2c6; border-radius: 4px; padding: 40px 34px; font-size: 46px; font-weight: 700; line-height: 1.15; color: #333; }
+    /* chat */
+    #f-chat { left: -30px; top: 1010px; width: 600px; height: 170px; background: #d9d9d9; border-radius: 26px 26px 26px 6px; padding: 24px 30px; }
+    .ct-n { font-size: 26px; font-weight: 700; color: #555; }
+    .ct-m { font-size: 32px; font-weight: 600; color: #262626; margin-top: 6px; }
+    .ct-t { position: absolute; right: 26px; bottom: 16px; font-size: 22px; color: #777; }
+    /* stock clipboard */
+    #f-stock { left: 660px; top: 470px; width: 400px; height: 480px; background: #ececec; padding: 30px; }
+    .sk-h { font-size: 30px; font-weight: 700; letter-spacing: .06em; color: #333; border-bottom: 3px solid #8a8a8a; padding-bottom: 12px; }
+    .sk-r { display: flex; justify-content: space-between; font-size: 27px; color: #444; border-bottom: 1px dashed #aaa; padding: 16px 0; }
+    .sk-r b { color: #1f1f1f; }
+    /* small toasts */
+    .toast { width: 470px; height: 110px; padding: 0 26px; display: flex; align-items: center; gap: 18px; font-size: 28px; font-weight: 600; color: #2d2d2d; background: #d0d0d0; }
+    .toast i { width: 18px; height: 18px; border-radius: 50%; background: #555; flex: none; }
+    #f-t1 { left: 60px; top: 820px; }
+    #f-t2 { left: 520px; top: 1620px; }
+    #f-t3 { left: 40px; top: 1680px; }
+    /* kinetic words */
+    .kw { position: absolute; left: 150px; top: 560px; padding: 10px 36px 26px; background: #0b0b0c; color: #ffffff; font-weight: 700; letter-spacing: -.02em; white-space: nowrap; opacity: 0; }
+    .kw b { display: block; font-size: 260px; line-height: 1; }
+    .kw span { display: block; font-size: 92px; line-height: 1.05; }
+    #ch-breath { position: absolute; inset: 0; background: #ffffff; opacity: 0; }
+    /* slash */
+    /* The real EalSuite mark (Blender render, transparent), 1080 box centred on the frame. */
+    #ch-mark { position: absolute; left: 0; top: 228px; width: 1080px; height: 1080px; opacity: 0; }
+    #ch-white { position: absolute; inset: 0; background: #ffffff; clip-path: circle(0px at 540px 768px); }
+    /* ledger */
+    #ch-ledger { position: absolute; inset: 0; }
+    #ch-title { position: absolute; left: 156px; top: 300px; font-size: 124px; font-weight: 700; letter-spacing: -.02em; line-height: 1.02; color: #0b0b0c; }
+    #ch-title span { display: inline-block; opacity: 0; }
+    #ch-uline { position: absolute; left: 158px; top: 446px; width: 440px; height: 14px; background: #E4740A; transform-origin: 0 50%; }
+    .row { position: absolute; left: 156px; width: 768px; height: 100px; background: #ffffff; border: 1px solid #e3e6eb; border-radius: 14px; box-shadow: 0 18px 40px rgba(16,24,40,.10); display: flex; align-items: center; gap: 16px; padding: 0 18px; opacity: 0; }
+    .row .ic { width: 50px; height: 50px; border-radius: 12px; flex: none; display: grid; place-items: center; color: #fff; font-size: 28px; font-weight: 700; }
+    .row .tx { flex: 1; min-width: 0; }
+    .row .t1 { font-size: 29px; font-weight: 700; color: #0b0b0c; white-space: nowrap; }
+    .row .t2 { display: none; }
+    .row .am { font-size: 28px; font-weight: 700; color: #0b0b0c; white-space: nowrap; }
+    .row .st { font-size: 28px; font-weight: 600; padding: 6px 14px; border-radius: 8px; white-space: nowrap; }
+    .teal { background: #e3f6f5; color: #0b7f7d; }
+    .orng { background: #ffefe4; color: #b35a06; }
+  </style>
+  <div id="root" data-composition-id="chaos" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <div id="ch-push">
+      <div id="ch-shake">
+        <div class="frag" id="f-sheet">
+          <div class="sh-bar">Q3_final_v7 (2).xlsx</div>
+          <div class="sh-grid">
+            <div class="hd"></div><div class="hd">A</div><div class="hd">B</div><div class="hd">C</div><div class="hd">D</div><div class="hd">E</div>
+            <div class="hd">1</div><div>Customer</div><div>Inv #</div><div>Amount</div><div>VAT</div><div>Paid?</div>
+            <div class="hd">2</div><div>Al Falah</div><div>2981</div><div>17,500</div><div>875</div><div>??</div>
+            <div class="hd">3</div><div>Prime Sol.</div><div>2977</div><div>4,680</div><div class="err">#REF!</div><div>yes</div>
+            <div class="hd">4</div><div>Greenfield</div><div>2984</div><div>25,000</div><div>1,250</div><div>no</div>
+            <div class="hd">5</div><div>SVM Star</div><div>29??</div><div class="err">#VALUE!</div><div>366</div><div></div>
+            <div class="hd">6</div><div>Total</div><div></div><div class="err">#REF!</div><div></div><div></div>
+          </div>
+        </div>
+        <div class="frag" id="f-chat"><div class="ct-n">Ahmed · Purchasing</div><div class="ct-m">Can you approve PB-2981 before 5pm??</div><div class="ct-t">16:52 ✓✓</div></div>
+        <div class="frag" id="f-sticky">VAT return due Friday?!</div>
+        <div class="frag" id="f-cheque">
+          <div class="cq-top"><span>EMIRATES NBD</span><span class="cq-no">No. 10236</span></div>
+          <div class="cq-line">Pay &nbsp;Future Tech FZE</div>
+          <div class="cq-row"><div class="cq-amt">AED 12,500.00</div><div class="cq-sig">signature</div></div>
+        </div>
+        <div class="frag" id="f-stock">
+          <div class="sk-h">STOCK COUNT</div>
+          <div class="sk-r"><span>Energy Meter</span><b>140? 115?</b></div>
+          <div class="sk-r"><span>PVC Cable 4mm</span><b>320</b></div>
+          <div class="sk-r"><span>MCB 32A</span><b>—</b></div>
+          <div class="sk-r"><span>Conduit 25mm</span><b>??</b></div>
+        </div>
+        <div class="frag" id="f-notif"><div class="bell">!</div><div><div class="fn-t">Payment overdue</div><div class="fn-s">INV-2981 · AED 12,500.00</div></div></div>
+        <div class="frag toast" id="f-t1"><i></i>Low stock: PVC Cable</div>
+        <div class="frag toast" id="f-t2"><i></i>Bank reconciliation pending</div>
+        <div class="frag toast" id="f-t3"><i></i>3 approvals waiting</div>
+      </div>
+    </div>
+    <div id="ch-vignette"></div>
+    <div class="kw" id="kw1" data-motion-blur="off"><b>5</b><span>apps.</span></div>
+    <div class="kw" id="kw2" data-motion-blur="off"><b>3</b><span>spreadsheets.</span></div>
+    <div class="kw" id="kw3" data-motion-blur="off"><b>0</b><span>clarity.</span></div>
+    <div id="ch-breath"></div>
+    <div id="ch-white">
+      <div id="ch-ledger">
+        <div id="ch-title"><span>One</span> <span>ledger.</span></div>
+        <div id="ch-uline"></div>
+        <div class="row" id="r1"><div class="ic" style="background:#0EA09E">✓</div><div class="tx"><div class="t1">INV-2026-04812</div><div class="t2">Al Falah General Trading LLC</div></div><div class="am">AED 18,375.00</div><div class="st teal">Paid</div></div>
+        <div class="row" id="r2"><div class="ic" style="background:#0EA09E">✓</div><div class="tx"><div class="t1">Cheque 10236</div><div class="t2">Emirates NBD · Future Tech FZE</div></div><div class="am">AED 12,500.00</div><div class="st teal">Cleared</div></div>
+        <div class="row" id="r3"><div class="ic" style="background:#E4740A">✓</div><div class="tx"><div class="t1">PB-2981</div><div class="t2">Arabian Supply Co.</div></div><div class="am">AED 8,750.00</div><div class="st orng">Approved</div></div>
+        <div class="row" id="r4"><div class="ic" style="background:#313131">✓</div><div class="tx"><div class="t1">Energy Meter</div><div class="t2">Stock · Dubai warehouse</div></div><div class="am">140 → 115</div><div class="st teal">Updated</div></div>
+        <div class="row" id="r5"><div class="ic" style="background:#E4740A">✓</div><div class="tx"><div class="t1">VAT · Q4 2026</div><div class="t2">Output VAT 5%</div></div><div class="am">AED 875.00</div><div class="st orng">Ready</div></div>
+        <div class="row" id="r6"><div class="ic" style="background:#0EA09E">✓</div><div class="tx"><div class="t1">Cash flow</div><div class="t2">Last 30 days</div></div><div class="am">AED 1.24M in</div><div class="st teal">Live</div></div>
+      </div>
+    </div>
+    <img id="ch-mark" src="assets/media/intro-logo-end.webp" alt="EalSuite mark" />
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      const B = 0.5; // one beat at 120 BPM
+
+      // Fragments slam in on half-beats from off-screen.
+      const frags = [
+        ["#f-notif", -0.4, 900, -300, 4],
+        ["#f-sheet", 0.30, -1000, -200, -5],
+        ["#f-cheque", 0.55, 1000, 300, -3],
+        ["#f-chat", 0.80, -900, 300, 3],
+        ["#f-sticky", 1.05, 0, 900, 8],
+        ["#f-stock", 1.30, 800, 0, -7],
+        ["#f-t1", 1.55, 0, -500, -2],
+        ["#f-t2", 1.80, -800, 0, 3],
+        ["#f-t3", 2.05, 800, 0, -4],
+      ];
+      frags.forEach(([sel, t, dx, dy, r], i) => {
+        // The first fragment is already on screen at frame 0 (the social thumbnail is never empty).
+        if (t < 0) { tl.fromTo(sel, { x: 0, y: 0, rotation: r, scale: 1, opacity: 1 }, { x: 0, y: 0, rotation: r, scale: 1, opacity: 1, duration: 0.01 }, 0); return; }
+        tl.fromTo(sel, { x: dx, y: dy, rotation: r * 3, scale: 1.15, opacity: 0 },
+          { x: 0, y: 0, rotation: r, scale: 1, opacity: 1, duration: 0.32, ease: "expo.out" }, t);
+        const sx = (i % 2 ? 1 : -1) * 7, sy = (i % 3 ? -1 : 1) * 5;
+        tl.fromTo("#ch-shake", { x: 0, y: 0 }, { x: sx, y: sy, duration: 0.04, yoyo: true, repeat: 1, ease: "power1.inOut", immediateRender: false }, t + 0.06);
+      });
+
+      // Kinetic words: each wipes in left to right, then wipes up and out before the next arrives (no overlap, no ghost).
+      [["#kw1", 0.30, 0.85], ["#kw2", 0.85, 1.70], ["#kw3", 1.70, 2.80]].forEach(([sel, a, b]) => {
+        tl.fromTo(sel, { opacity: 1, clipPath: "inset(0% 100% 0% 0%)", y: 16 }, { clipPath: "inset(0% 0% 0% 0%)", y: 0, duration: 0.18, ease: "power3.out" }, a);
+        tl.to(sel, { clipPath: "inset(0% 0% 100% 0%)", y: -12, duration: 0.1, ease: "power3.in" }, b - 0.1);
+      });
+
+      // The squeeze: push in, fragments drift tighter, then freeze and a white breath.
+      tl.fromTo("#ch-push", { scale: 1 }, { scale: 1.12, duration: 0.8, ease: "power2.in", transformOrigin: "50% 50%" }, 2.0);
+      tl.fromTo("#ch-breath", { opacity: 0 }, { opacity: 0.86, duration: 0.1, ease: "power2.out" }, 2.80);
+      tl.to("#ch-breath", { opacity: 0.55, duration: 0.05 }, 3.0);
+
+      // The drop: the real mark slams in from huge and spun, and lands centred over the frozen chaos.
+      tl.fromTo("#ch-mark", { opacity: 0, scale: 5, rotation: -30, filter: "blur(18px)" },
+        { opacity: 1, scale: 1.1, rotation: 0, filter: "blur(0px)", duration: 0.32, ease: "expo.out", transformOrigin: "50% 50%" }, 3.0);
+      // A hit: the chaos behind jolts back.
+      tl.fromTo("#ch-push", { scale: 1.12 }, { scale: 1.04, duration: 0.3, ease: "expo.out", immediateRender: false }, 3.02);
+      // White opens from inside the mark, then the mark flies through the camera.
+      tl.fromTo("#ch-white", { clipPath: "circle(0px at 540px 768px)" }, { clipPath: "circle(1400px at 540px 768px)", duration: 0.32, ease: "power3.in" }, 3.3);
+      tl.to("#ch-mark", { scale: 9, opacity: 0, filter: "blur(14px)", duration: 0.26, ease: "power3.in" }, 3.4);
+
+      // Each fragment lands as a ledger row.
+      const map = [["#r1", "#f-notif"], ["#r2", "#f-cheque"], ["#r3", "#f-chat"], ["#r4", "#f-stock"], ["#r5", "#f-sticky"], ["#r6", "#f-sheet"]];
+      const fragBox = { "#f-notif": [400, 170, 640, 150, 4], "#f-cheque": [220, 1290, 760, 310, -3], "#f-chat": [-30, 1010, 600, 170, 3], "#f-stock": [660, 470, 400, 480, -7], "#f-sticky": [700, 930, 340, 340, 8], "#f-sheet": [-80, 300, 780, 470, -5] };
+      map.forEach(([row, frag], i) => {
+        const top = 490 + i * 114;
+        document.querySelector(row).style.top = top + "px";
+        const [fl, ft, fw, fh, fr] = fragBox[frag];
+        const dx = fl + fw / 2 - 540, dy = ft + fh / 2 - (top + 50);
+        tl.fromTo(row, { x: dx, y: dy, rotation: fr, scale: 0.75, opacity: 0 },
+          { x: 0, y: 0, rotation: 0, scale: 1, opacity: 1, duration: 0.5, ease: "expo.out" }, 3.55 + i * 0.067);
+      });
+
+      // "One ledger."
+      tl.fromTo("#ch-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.1 }, 3.85);
+      tl.fromTo("#ch-uline", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "expo.out" }, 4.1);
+
+      // Carry into the dashboard.
+      tl.to("#ch-ledger", { scale: 0.8, opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power3.in", transformOrigin: "50% 50%" }, 4.8);
+
+      window.__timelines["chaos"] = tl;
+    })();
+  </script>
+</template>

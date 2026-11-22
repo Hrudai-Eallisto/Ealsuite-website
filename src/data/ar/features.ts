@@ -166,12 +166,12 @@ export const featureModules: FeatureModule[] = [
   },
   {
     "id": "integrations",
-    "name": "التكاملات",
-    "summary": "اربط EalSuite بقنوات المراسلة وبالبرامج التي تستخدمها حالياً.",
+    "name": "واجهة API والتكاملات",
+    "summary": "اربط EalSuite ببرامجك الأخرى عبر واجهة EalSuite API والمراسلة المدمجة.",
     "features": [
       {
-        "title": "التكامل عبر API (إصدار تجريبي)",
-        "text": "اربط تطبيقات الأعمال الأخرى عبر واجهة EalSuite API."
+        "title": "واجهة EalSuite API (إصدار تجريبي)",
+        "text": "اربط تطبيقات الأعمال الأخرى بنظام EalSuite. يجري حالياً إعداد التوثيق الخاص بالمطوّرين، وسيُنشر على docs.ealsuite.com."
       },
       {
         "title": "الرسائل النصية وواتساب",

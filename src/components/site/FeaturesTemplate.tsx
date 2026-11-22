@@ -1,8 +1,7 @@
 // Features page: one section per module, with an in-page sidebar (Business Central style)
-// and a real screenshot crop beside each module's feature list. English or Arabic.
+// and a real screenshot crop below each module's feature list, shown at up to its real pixel size. English or Arabic.
 import Seo from "@/components/Seo";
 import InPageNav from "@/components/site/InPageNav";
-import LogoStrip from "@/components/site/LogoStrip";
 import { CtaBand, Faq, Head, PageHero, Section, Shot } from "@/components/site/ui";
 import { content } from "@/i18n/content";
 import type { Locale } from "@/i18n/locales";
@@ -20,7 +19,6 @@ export default function FeaturesTemplate({ locale = "en" }: { locale?: Locale })
       <Seo {...seo} />
       <main id="main">
         <PageHero title={hero.title} lead={hero.lead} crop="dashboard" secondary={{ label: t.talkToSales, href: L("/contact/") }} />
-        <LogoStrip label={t.customers.label} text={t.customers.trusted} />
         <div className={s.sideLayout}>
           <InPageNav links={modules.map((m) => ({ id: m.id, label: m.name }))} title={t.onThisPage} cta={t.bookDemo} ctaHref={L("/contact/")} />
           <div className={s.sideMain}>

@@ -1,0 +1,81 @@
+/* "Why EalSuite?" page. Uses the tokens from site.css. */
+.wrap { max-width: var(--w-page); margin: 0 auto; padding-inline: var(--gutter); }
+.section { padding: clamp(56px, 7vw, 96px) 0; position: relative; }
+.alt { background: rgba(250, 248, 246, .78); }
+.head { display: grid; gap: 10px; max-width: 720px; margin-bottom: clamp(28px, 4vw, 44px); }
+.h2 { font: 700 clamp(1.8rem, 3.2vw, 2.6rem)/1.12 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
+.lead { font-size: 1.08rem; line-height: 1.65; color: var(--c-muted); max-width: 60ch; }
+.link { display: inline-flex; gap: 6px; width: fit-content; margin-top: 4px; font-weight: 600; color: var(--c-orange-dark); text-decoration: none; }
+.link:hover { text-decoration: underline; }
+
+/* Key figures band */
+.numbers { padding: 8px 0 clamp(36px, 5vw, 56px); }
+.numbers ul { list-style: none; margin-block: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0; }
+.numbers li { display: grid; gap: 4px; padding: 6px 20px; border-inline-start: 1px solid var(--c-line); }
+.numbers li:first-child { border-inline-start: 0; padding-inline-start: 0; }
+.numbers b { font: 700 clamp(1.6rem, 2.6vw, 2.2rem)/1.1 var(--f-display); color: var(--c-ink); }
+.numbers li:first-child b { color: var(--c-orange-dark); }
+.numbers span { font-size: 14px; color: var(--c-muted); }
+
+/* Reasons: first and last cards span two columns */
+.reasons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.reason {
+  display: grid; align-content: start; gap: 12px; padding: 28px; border-radius: 12px;
+  border: 1px solid var(--c-line); background: rgba(255, 255, 255, .94);
+  transition: border-color .2s var(--ease), box-shadow .2s var(--ease), transform .2s var(--ease);
+}
+.reason:hover { border-color: rgba(228, 116, 10, .45); box-shadow: 0 18px 40px -28px rgba(0, 0, 0, .35); transform: translateY(-2px); }
+.wide { grid-column: span 2; }
+.wide h3 { font-size: 1.45rem; }
+.wide p { max-width: 62ch; }
+.reasonTop { display: flex; justify-content: space-between; align-items: center; }
+.icon { width: 44px; height: 44px; padding: 10px; border-radius: 10px; background: var(--c-peach); color: var(--c-orange-dark); }
+.no { font: 500 12px/1 var(--f-mono); color: var(--c-soft); }
+.reason h3 { font: 650 1.2rem/1.3 var(--f-display); color: var(--c-ink); }
+.reason p { color: var(--c-muted); line-height: 1.6; }
+
+/* Release cadence */
+.releases { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+.releases .lead { margin-top: 12px; }
+.stats { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.stats div { padding: 24px; border: 1px solid var(--c-line); border-radius: 12px; background: rgba(255, 255, 255, .94); display: flex; flex-direction: column-reverse; gap: 6px; }
+.stats dt { font-size: 14px; color: var(--c-muted); }
+.stats dd { margin: 0; font: 700 clamp(2rem, 4vw, 2.8rem)/1 var(--f-display); color: var(--c-orange-dark); }
+
+/* Steps: a numbered line from demo to go-live */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; position: relative; }
+.steps::before { content: ""; position: absolute; top: 22px; inset-inline: 22px; height: 2px; background: linear-gradient(90deg, var(--c-orange), var(--c-teal)); opacity: .35; }
+.steps li { position: relative; display: grid; align-content: start; gap: 10px; }
+.stepNo { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: #fff; border: 2px solid var(--c-orange); color: var(--c-orange-dark); font: 700 17px/1 var(--f-display); }
+.steps h3 { font: 650 1.1rem/1.3 var(--f-display); color: var(--c-ink); margin-top: 6px; }
+.steps p { color: var(--c-muted); line-height: 1.6; }
+
+/* Customer quotes */
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.quote { margin: 0; display: grid; align-content: space-between; gap: 18px; padding: 28px; border-radius: 12px; border: 1px solid var(--c-line); background: rgba(255, 255, 255, .94); }
+.quote blockquote { margin: 0; color: var(--c-ink); line-height: 1.65; }
+.metric { font-size: 14px; color: var(--c-muted); }
+.metric b { font: 700 1.8rem/1 var(--f-display); color: var(--c-orange-dark); margin-inline-end: 6px; }
+.quote figcaption { display: grid; gap: 2px; font-size: 14px; color: var(--c-ink); }
+.quote figcaption span + span { color: var(--c-muted); }
+
+.faq { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 40px; align-items: start; }
+
+@media (max-width: 980px) {
+  .numbers ul { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 20px; }
+  .numbers li:nth-child(4) { border-inline-start: 0; padding-inline-start: 0; }
+  .reasons, .quotes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wide { grid-column: span 2; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+  .steps::before { display: none; }
+  .releases, .faq { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 600px) {
+  .numbers ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .numbers li:nth-child(odd) { border-inline-start: 0; padding-inline-start: 0; }
+  .numbers li:nth-child(4) { border-inline-start: 1px solid var(--c-line); padding-inline-start: 20px; }
+  .reasons, .quotes, .steps { grid-template-columns: minmax(0, 1fr); }
+  .wide { grid-column: auto; }
+  .reason, .quote { padding: 22px; }
+}
+:global(.site[dir="rtl"]) .steps::before { background: linear-gradient(270deg, var(--c-orange), var(--c-teal)); }
