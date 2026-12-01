@@ -1,0 +1,1027 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 40 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\tour\\compositions\\tour.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 9,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 4.433,
+        "selector": "#t-c0 > span:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 606,
+          "top": 405,
+          "right": 1009.89,
+          "bottom": 439,
+          "width": 403.89,
+          "height": 34
+        },
+        "containerSelector": "#t-i0",
+        "text": "Cash in and out vs the last period",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.56,
+        "lifetime": {
+          "start": 4.1,
+          "end": 8.3
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 606,
+          "y": 405,
+          "width": 403.89,
+          "height": 34
+        },
+        "firstSeen": 4.433,
+        "lastSeen": 4.433,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.433
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 4.433,
+        "selector": "#t-i0",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 157.91,
+          "top": 199.18,
+          "right": 1769.01,
+          "bottom": 1003.73,
+          "width": 1611.1,
+          "height": 804.54
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 2.09,
+          "right": 9.01,
+          "bottom": 3.73
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i0",
+          "data-start": "0.0",
+          "data-duration": "9.1",
+          "data-track-index": "2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 157.91,
+          "y": 199.18,
+          "width": 1611.1,
+          "height": 804.54
+        },
+        "firstSeen": 4.433,
+        "lastSeen": 4.433,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.433
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 13.3,
+        "selector": "#t-i1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 73.95,
+          "top": 186.35,
+          "right": 1790.84,
+          "bottom": 1043.72,
+          "width": 1716.89,
+          "height": 857.37
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 86.05,
+          "right": 30.84,
+          "top": 13.65,
+          "bottom": 43.72
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i1",
+          "data-start": "8.6",
+          "data-duration": "6.1",
+          "data-track-index": "3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 73.95,
+          "y": 186.35,
+          "width": 1716.89,
+          "height": 857.37
+        },
+        "firstSeen": 13.3,
+        "lastSeen": 13.3,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.3
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 22.167,
+        "selector": "#t-i3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 121.58,
+          "top": 194.19,
+          "right": 1761.77,
+          "bottom": 1013.26,
+          "width": 1640.19,
+          "height": 819.07
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 38.42,
+          "top": 5.81,
+          "bottom": 13.26
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i3",
+          "data-start": "19.8",
+          "data-duration": "6.1",
+          "data-track-index": "3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 121.58,
+          "y": 194.19,
+          "width": 1640.19,
+          "height": 819.07
+        },
+        "firstSeen": 22.167,
+        "lastSeen": 22.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.167
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 31.033,
+        "selector": "#t-i4",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 122.65,
+          "top": 175.04,
+          "right": 1848.49,
+          "bottom": 1036.88,
+          "width": 1725.84,
+          "height": 861.84
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 37.35,
+          "right": 88.49,
+          "top": 24.96,
+          "bottom": 36.88
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i4",
+          "data-start": "25.4",
+          "data-duration": "6.1",
+          "data-track-index": "2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 122.65,
+          "y": 175.04,
+          "width": 1725.84,
+          "height": 861.84
+        },
+        "firstSeen": 31.033,
+        "lastSeen": 31.033,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          31.033
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 39.9,
+        "selector": "#t-i6",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 90.35,
+          "top": 184.33,
+          "right": 1765.38,
+          "bottom": 1020.8,
+          "width": 1675.02,
+          "height": 836.46
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 69.65,
+          "right": 5.38,
+          "top": 15.67,
+          "bottom": 20.8
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i6",
+          "data-start": "36.6",
+          "data-duration": "6.1",
+          "data-track-index": "2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 90.35,
+          "y": 184.33,
+          "width": 1675.02,
+          "height": 836.46
+        },
+        "firstSeen": 39.9,
+        "lastSeen": 39.9,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.9
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 48.767,
+        "selector": "#t-i8",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 156.71,
+          "top": 199.96,
+          "right": 1759.67,
+          "bottom": 1000.43,
+          "width": 1602.95,
+          "height": 800.47
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 3.29
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i8",
+          "data-start": "47.8",
+          "data-duration": "6.1",
+          "data-track-index": "2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 156.71,
+          "y": 199.96,
+          "width": 1602.95,
+          "height": 800.47
+        },
+        "firstSeen": 48.767,
+        "lastSeen": 48.767,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          48.767
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 57.633,
+        "selector": "#t-i9",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 124.13,
+          "top": 167.73,
+          "right": 1829.19,
+          "bottom": 1019.2,
+          "width": 1705.07,
+          "height": 851.47
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 35.87,
+          "right": 69.19,
+          "top": 32.27,
+          "bottom": 19.2
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i9",
+          "data-start": "53.4",
+          "data-duration": "6.1",
+          "data-track-index": "3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 124.13,
+          "y": 167.73,
+          "width": 1705.07,
+          "height": 851.47
+        },
+        "firstSeen": 57.633,
+        "lastSeen": 57.633,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          57.633
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 66.5,
+        "selector": "#t-i11",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 151.81,
+          "top": 189.3,
+          "right": 1776.5,
+          "bottom": 1000.63,
+          "width": 1624.69,
+          "height": 811.33
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 8.19,
+          "right": 16.5,
+          "top": 10.7
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i11",
+          "data-start": "64.6",
+          "data-duration": "6.1",
+          "data-track-index": "3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 151.81,
+          "y": 189.3,
+          "width": 1624.69,
+          "height": 811.33
+        },
+        "firstSeen": 66.5,
+        "lastSeen": 66.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          66.5
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 75.367,
+        "selector": "#t-i12",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 98.12,
+          "top": 180.07,
+          "right": 1821.88,
+          "bottom": 1040.87,
+          "width": 1723.76,
+          "height": 860.8
+        },
+        "containerSelector": "div.frame",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 160,
+          "top": 200,
+          "right": 1760,
+          "bottom": 1000,
+          "width": 1600,
+          "height": 800
+        },
+        "overflow": {
+          "left": 61.88,
+          "right": 61.88,
+          "top": 19.93,
+          "bottom": 40.87
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "t-i12",
+          "data-start": "70.2",
+          "data-duration": "5.6",
+          "data-track-index": "2",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 98.12,
+          "y": 180.07,
+          "width": 1723.76,
+          "height": 860.8
+        },
+        "firstSeen": 75.367,
+        "lastSeen": 75.367,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          75.367
+        ]
+      }
+    ],
+    "duration": 79.8,
+    "samples": [
+      4.433,
+      13.3,
+      22.167,
+      31.033,
+      39.9,
+      48.767,
+      57.633,
+      66.5,
+      75.367
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 10,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.83:1; WCAG AA requires 3:1.",
+        "text": "Dashboard",
+        "fg": "rgb(228,116,10)",
+        "bg": "rgb(255,243,234)",
+        "ratio": 2.83,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(221,112,10)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 160,
+          "y": 63.5,
+          "width": 688.640625,
+          "height": 34
+        },
+        "time": 4.433,
+        "times": [
+          4.433
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.83:1; WCAG AA requires 3:1.",
+        "text": "Accounting",
+        "fg": "rgb(228,116,10)",
+        "bg": "rgb(255,243,235)",
+        "ratio": 2.83,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(221,112,10)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(6) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 160,
+          "y": 63.5,
+          "width": 787.703125,
+          "height": 34
+        },
+        "time": 22.167,
+        "times": [
+          22.167
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.83:1; WCAG AA requires 3:1.",
+        "text": "Purchase",
+        "fg": "rgb(228,116,10)",
+        "bg": "rgb(255,243,235)",
+        "ratio": 2.83,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(221,112,10)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(9) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 160,
+          "y": 63.5,
+          "width": 778.59375,
+          "height": 34
+        },
+        "time": 39.9,
+        "times": [
+          39.9
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.81:1; WCAG AA requires 3:1.",
+        "text": "Leads",
+        "fg": "rgb(228,116,10)",
+        "bg": "rgb(255,242,233)",
+        "ratio": 2.81,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(220,112,10)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(12) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 160,
+          "y": 63.5,
+          "width": 511.6875,
+          "height": 34
+        },
+        "time": 57.633,
+        "times": [
+          57.633
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.83:1; WCAG AA requires 3:1.",
+        "text": "Reports",
+        "fg": "rgb(228,116,10)",
+        "bg": "rgb(255,243,234)",
+        "ratio": 2.83,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(221,112,10)",
+        "large": true,
+        "selector": "div > div:nth-of-type(1) > div > div:nth-of-type(15) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 160,
+          "y": 63.5,
+          "width": 677.859375,
+          "height": 34
+        },
+        "time": 75.367,
+        "times": [
+          75.367
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      4.433,
+      22.167,
+      39.9,
+      57.633,
+      75.367
+    ],
+    "checked": 15,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 27 text elements stay under it for 0.5 s or more, the smallest \"Cloud ERP for UAE businesses\" at 26 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Cloud ERP for UAE businesses",
+        "selector": "#t-intro > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/tour.html",
+        "bbox": {
+          "x": 160,
+          "y": 60.5,
+          "width": 480.59,
+          "height": 34
+        },
+        "time": 0,
+        "times": [
+          0,
+          3.197,
+          4.53,
+          8.793,
+          10.125,
+          14.388,
+          15.72,
+          19.983,
+          21.316,
+          25.579,
+          26.911,
+          31.174,
+          32.506,
+          36.769,
+          38.102,
+          42.365,
+          43.697,
+          47.96,
+          49.292,
+          53.555,
+          54.887,
+          59.151,
+          60.483,
+          64.746,
+          66.078,
+          70.341,
+          71.673
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 3.064,
+        "elements": [
+          {
+            "selector": "#t-intro > span:nth-of-type(1)",
+            "text": "Cloud ERP for UAE businesses",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 3.064
+          },
+          {
+            "selector": "#t-h0 > span:nth-of-type(1)",
+            "text": "Dashboard",
+            "fontPx": 26,
+            "time": 3.197,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c0 > span:nth-of-type(2)",
+            "text": "Cash in and out vs the last period",
+            "fontPx": 26,
+            "time": 4.53,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h1 > span:nth-of-type(1)",
+            "text": "Sales",
+            "fontPx": 26,
+            "time": 8.793,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c1 > span:nth-of-type(2)",
+            "text": "To sales order, delivery note or invoice",
+            "fontPx": 26,
+            "time": 10.125,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h2 > span:nth-of-type(1)",
+            "text": "Sales",
+            "fontPx": 26,
+            "time": 14.388,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c2 > span:nth-of-type(2)",
+            "text": "5% VAT on every line",
+            "fontPx": 26,
+            "time": 15.72,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h3 > span:nth-of-type(1)",
+            "text": "Accounting",
+            "fontPx": 26,
+            "time": 19.983,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c3 > span:nth-of-type(2)",
+            "text": "Clear or bounce in one click",
+            "fontPx": 26,
+            "time": 21.316,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h4 > span:nth-of-type(1)",
+            "text": "Tax",
+            "fontPx": 26,
+            "time": 25.579,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c4 > span:nth-of-type(2)",
+            "text": "Supplies by emirate",
+            "fontPx": 26,
+            "time": 26.911,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h5 > span:nth-of-type(1)",
+            "text": "Accounting",
+            "fontPx": 26,
+            "time": 31.174,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c5 > span:nth-of-type(2)",
+            "text": "Overdue beyond 90 days",
+            "fontPx": 26,
+            "time": 32.506,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h6 > span:nth-of-type(1)",
+            "text": "Purchase",
+            "fontPx": 26,
+            "time": 36.769,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c6 > span:nth-of-type(2)",
+            "text": "Supplier payment terms",
+            "fontPx": 26,
+            "time": 38.102,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h7 > span:nth-of-type(1)",
+            "text": "Inventory",
+            "fontPx": 26,
+            "time": 42.365,
+            "seconds": 5.461
+          },
+          {
+            "selector": "#t-c7 > span:nth-of-type(2)",
+            "text": "Items below their alert level",
+            "fontPx": 26,
+            "time": 43.697,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h8 > span:nth-of-type(1)",
+            "text": "Projects",
+            "fontPx": 26,
+            "time": 47.96,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c8 > span:nth-of-type(2)",
+            "text": "Spent against budget",
+            "fontPx": 26,
+            "time": 49.292,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h9 > span:nth-of-type(1)",
+            "text": "Leads",
+            "fontPx": 26,
+            "time": 53.555,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c9 > span:nth-of-type(2)",
+            "text": "Pipeline by stage",
+            "fontPx": 26,
+            "time": 54.887,
+            "seconds": 3.864
+          },
+          {
+            "selector": "#t-h10 > span:nth-of-type(1)",
+            "text": "HR & payroll",
+            "fontPx": 26,
+            "time": 59.151,
+            "seconds": 5.461
+          },
+          {
+            "selector": "#t-c10 > span:nth-of-type(2)",
+            "text": "Earnings, deductions and net salary",
+            "fontPx": 26,
+            "time": 60.483,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h11 > span:nth-of-type(1)",
+            "text": "Banking",
+            "fontPx": 26,
+            "time": 64.746,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c11 > span:nth-of-type(2)",
+            "text": "Reconciliation by bank account",
+            "fontPx": 26,
+            "time": 66.078,
+            "seconds": 3.863
+          },
+          {
+            "selector": "#t-h12 > span:nth-of-type(1)",
+            "text": "Reports",
+            "fontPx": 26,
+            "time": 70.341,
+            "seconds": 5.462
+          },
+          {
+            "selector": "#t-c12 > span:nth-of-type(2)",
+            "text": "Accounts, tax, stock and projects",
+            "fontPx": 26,
+            "time": 71.673,
+            "seconds": 3.864
+          }
+        ]
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 80 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.13300000000000267,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "c0cb1e8a-627f-4538-aec7-1d13d3101acb",
+    "revision": null,
+    "report": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\tour\\.hyperframes\\artifacts\\checks\\c0cb1e8a-627f-4538-aec7-1d13d3101acb.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.9.72",
+    "updateAvailable": false
+  }
+}

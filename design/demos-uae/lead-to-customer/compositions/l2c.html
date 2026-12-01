@@ -1,0 +1,182 @@
+<template>
+  <style>
+    @font-face { font-family: 'Raleway'; src: url('assets/fonts/raleway-700.woff2') format('woff2'); font-weight: 700; }
+    @font-face { font-family: 'Plex'; src: url('assets/fonts/plex-sans.woff2') format('woff2'); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: linear-gradient(135deg, #FFEFE4 0%, #FFF8F2 45%, #FFFFFF 100%); overflow: hidden; }
+    .frame { position: absolute; left: 160px; top: 200px; width: 1600px; height: 800px; border-radius: 18px; overflow: hidden;
+      background: #fff; box-shadow: 0 30px 80px rgba(49,49,49,.16), 0 2px 6px rgba(49,49,49,.08); border: 1px solid #EADFD6; }
+    .frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .step { position: absolute; left: 160px; top: 70px; height: 96px; display: flex; align-items: center; gap: 26px; }
+    .step .num { width: 76px; height: 76px; border-radius: 50%; background: #E4740A; color: #fff; display: flex; align-items: center; justify-content: center;
+      font: 700 32px 'Raleway', sans-serif; }
+    .step .txt { font: 700 56px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.01em; white-space: nowrap; }
+    .step .of { font: 400 30px 'Plex', sans-serif; color: #6A625C; margin-left: 10px; align-self: flex-end; padding-bottom: 14px; }
+    .title { position: absolute; left: 160px; top: 64px; font: 700 76px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.015em; white-space: nowrap; }
+    .title b { color: #E4740A; }
+    .arrow { position: absolute; inset: 0; pointer-events: none; z-index: 60; }
+    .arrow svg { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: visible; }
+    .arrow .halo { fill: none; stroke: rgba(255,255,255,.9); stroke-width: 12; stroke-linecap: round; }
+    .arrow .line { fill: none; stroke: #E4740A; stroke-width: 5; stroke-linecap: round; }
+    .arrow .head { fill: #E4740A; stroke: rgba(255,255,255,.9); stroke-width: 3; paint-order: stroke; }
+    .arrow .lbl { position: absolute; transform: translateY(-50%); white-space: nowrap; font: 700 30px 'Raleway', sans-serif; color: #0B0B0C;
+      text-shadow: 0 0 2px #fff, 2px 0 3px #fff, -2px 0 3px #fff, 0 2px 3px #fff, 0 -2px 3px #fff, 0 0 10px #fff, 0 0 14px rgba(255,255,255,.95); }
+
+  </style>
+  <div id="root" data-composition-id="l2c" data-width="1920" data-height="1080" data-start="0" data-duration="83.5667">
+    <div id="l2c-frame" class="frame">
+      <video id="l2c-v1-0" class="clip" src="assets/media/seg10.mp4" muted data-start="0.0" data-duration="2.4" data-media-start="0.0" data-playback-rate="2.5" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-1" class="clip" src="assets/media/seg10.mp4" muted data-start="2.4" data-duration="2.8667" data-media-start="6.0" data-playback-rate="1.4" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-2" class="clip" src="assets/media/seg10.mp4" muted data-start="5.2667" data-duration="0.4333" data-media-start="10.0" data-playback-rate="2.5" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-3" class="clip" src="assets/media/seg10.mp4" muted data-start="5.7" data-duration="2.4" data-media-start="11.1" data-playback-rate="1.0" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-4" class="clip" src="assets/media/seg10.mp4" muted data-start="8.1" data-duration="4.7333" data-media-start="13.5" data-playback-rate="2.5" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-5" class="clip" src="assets/media/seg10.mp4" muted data-start="12.8333" data-duration="2.4" data-media-start="25.3" data-playback-rate="1.0" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-6" class="clip" src="assets/media/seg10.mp4" muted data-start="15.2333" data-duration="5.7333" data-media-start="27.7" data-playback-rate="2.5" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-7" class="clip" src="assets/media/seg10.mp4" muted data-start="20.9667" data-duration="2.8667" data-media-start="42.0" data-playback-rate="1.4" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-8" class="clip" src="assets/media/seg10.mp4" muted data-start="23.8333" data-duration="0.5667" data-media-start="46.0" data-playback-rate="2.5" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v1-9" class="clip" src="assets/media/seg10.mp4" muted data-start="24.4" data-duration="4.5" data-media-start="47.4333" data-playback-rate="1.0" data-track-index="3" style="z-index:1"></video>
+      <video id="l2c-v2-0" class="clip" src="assets/media/seg11.mp4" muted data-start="28.3" data-duration="0.1333" data-media-start="0.0" data-playback-rate="2.5" data-track-index="2" style="z-index:2"></video>
+      <video id="l2c-v2-1" class="clip" src="assets/media/seg11.mp4" muted data-start="28.4333" data-duration="2.4" data-media-start="0.3" data-playback-rate="1.0" data-track-index="2" style="z-index:2"></video>
+      <video id="l2c-v2-2" class="clip" src="assets/media/seg11.mp4" muted data-start="30.8333" data-duration="1.1667" data-media-start="2.7" data-playback-rate="2.5" data-track-index="2" style="z-index:2"></video>
+      <video id="l2c-v2-3" class="clip" src="assets/media/seg11.mp4" muted data-start="32.0" data-duration="2.4" data-media-start="5.6" data-playback-rate="1.0" data-track-index="2" style="z-index:2"></video>
+      <video id="l2c-v2-4" class="clip" src="assets/media/seg11.mp4" muted data-start="34.4" data-duration="1.2667" data-media-start="8.0" data-playback-rate="2.5" data-track-index="2" style="z-index:2"></video>
+      <video id="l2c-v2-5" class="clip" src="assets/media/seg11.mp4" muted data-start="35.6667" data-duration="4.5" data-media-start="11.1667" data-playback-rate="1.0" data-track-index="2" style="z-index:2"></video>
+      <video id="l2c-v3-0" class="clip" src="assets/media/seg12.mp4" muted data-start="39.5667" data-duration="0.3333" data-media-start="0.0" data-playback-rate="2.5" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-1" class="clip" src="assets/media/seg12.mp4" muted data-start="39.9" data-duration="2.4" data-media-start="0.8" data-playback-rate="1.0" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-2" class="clip" src="assets/media/seg12.mp4" muted data-start="42.3" data-duration="1.2333" data-media-start="3.2" data-playback-rate="2.5" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-3" class="clip" src="assets/media/seg12.mp4" muted data-start="43.5333" data-duration="2.4" data-media-start="6.3" data-playback-rate="1.0" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-4" class="clip" src="assets/media/seg12.mp4" muted data-start="45.9333" data-duration="6.4333" data-media-start="8.7" data-playback-rate="2.5" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-5" class="clip" src="assets/media/seg12.mp4" muted data-start="52.3667" data-duration="2.8667" data-media-start="24.8" data-playback-rate="1.4" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-6" class="clip" src="assets/media/seg12.mp4" muted data-start="55.2333" data-duration="5.5667" data-media-start="28.8" data-playback-rate="2.5" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-7" class="clip" src="assets/media/seg12.mp4" muted data-start="60.8" data-duration="2.8667" data-media-start="42.7" data-playback-rate="1.4" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-8" class="clip" src="assets/media/seg12.mp4" muted data-start="63.6667" data-duration="2.7333" data-media-start="46.7" data-playback-rate="2.5" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v3-9" class="clip" src="assets/media/seg12.mp4" muted data-start="66.4" data-duration="4.5" data-media-start="53.5" data-playback-rate="1.0" data-track-index="3" style="z-index:3"></video>
+      <video id="l2c-v4-0" class="clip" src="assets/media/seg13.mp4" muted data-start="70.3" data-duration="0.2667" data-media-start="0.0" data-playback-rate="2.5" data-track-index="2" style="z-index:4"></video>
+      <video id="l2c-v4-1" class="clip" src="assets/media/seg13.mp4" muted data-start="70.5667" data-duration="2.4" data-media-start="0.7" data-playback-rate="1.0" data-track-index="2" style="z-index:4"></video>
+      <video id="l2c-v4-2" class="clip" src="assets/media/seg13.mp4" muted data-start="72.9667" data-duration="0.1667" data-media-start="3.1" data-playback-rate="2.5" data-track-index="2" style="z-index:4"></video>
+      <video id="l2c-v4-3" class="clip" src="assets/media/seg13.mp4" muted data-start="73.1333" data-duration="2.4" data-media-start="3.5" data-playback-rate="1.0" data-track-index="2" style="z-index:4"></video>
+      <video id="l2c-v4-4" class="clip" src="assets/media/seg13.mp4" muted data-start="75.5333" data-duration="3.5333" data-media-start="5.9" data-playback-rate="2.5" data-track-index="2" style="z-index:4"></video>
+      <video id="l2c-v4-5" class="clip" src="assets/media/seg13.mp4" muted data-start="79.0667" data-duration="4.5" data-media-start="14.7" data-playback-rate="1.0" data-track-index="2" style="z-index:4"></video>
+    </div>
+    <div id="l2c-title" class="clip title" data-start="0" data-duration="3.0" data-track-index="4">Lead to customer <b>in EalSuite</b></div>
+    <div id="l2c-s1" class="clip step" data-start="3.0" data-duration="25.3" data-track-index="5"><span class="num">01</span><span class="txt">Capture the lead</span><span class="of">Step 1 of 4</span></div>
+    <div id="l2c-s2" class="clip step" data-start="28.3" data-duration="11.2667" data-track-index="5"><span class="num">02</span><span class="txt">Book a site visit</span><span class="of">Step 2 of 4</span></div>
+    <div id="l2c-s3" class="clip step" data-start="39.5667" data-duration="30.7333" data-track-index="5"><span class="num">03</span><span class="txt">Send the quote</span><span class="of">Step 3 of 4</span></div>
+    <div id="l2c-s4" class="clip step" data-start="70.3" data-duration="13.2667" data-track-index="5"><span class="num">04</span><span class="txt">Win it, convert to a customer</span><span class="of">Step 4 of 4</span></div>
+    <div id="l2c-a1-1" class="clip arrow" data-layout-allow-occlusion data-start="2.4333" data-duration="2.7667" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1036.4,480.0 Q969.7,380.1 850.2,368.2" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1036.4,480.0 Q969.7,380.1 850.2,368.2" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(850.2,368.2) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1050px; top:480px">Name, company and role</span></div>
+    <div id="l2c-a1-3" class="clip arrow" data-layout-allow-occlusion data-start="5.7333" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1031.1,545.8 Q964.4,445.9 844.8,434.0" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1031.1,545.8 Q964.4,445.9 844.8,434.0" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(844.8,434.0) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1045px; top:546px">Stage: Opportunity</span></div>
+    <div id="l2c-a1-5" class="clip arrow" data-layout-allow-occlusion data-start="12.8667" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1306.7,591.1 Q1373.4,491.2 1492.9,479.3" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1306.7,591.1 Q1373.4,491.2 1492.9,479.3" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1492.9,479.3) rotate(-5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:627px; top:591px">Source: Trade Show</span></div>
+    <div id="l2c-a1-7" class="clip arrow" data-layout-allow-occlusion data-start="21.0" data-duration="2.7667" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1036.4,508.4 Q969.7,608.3 850.2,620.2" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1036.4,508.4 Q969.7,608.3 850.2,620.2" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(850.2,620.2) rotate(174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1050px; top:508px">Notes from the meeting</span></div>
+    <div id="l2c-a1-9" class="clip arrow" data-layout-allow-occlusion data-start="26.3" data-duration="2.5" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M760.0,453.3 Q693.3,353.4 573.7,341.6" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M760.0,453.3 Q693.3,353.4 573.7,341.6" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(573.7,341.6) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:774px; top:453px">Lead saved</span></div>
+    <div id="l2c-a2-1" class="clip arrow" data-layout-allow-occlusion data-start="28.4667" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1472.9,608.0 Q1539.6,707.9 1659.2,719.8" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1472.9,608.0 Q1539.6,707.9 1659.2,719.8" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1659.2,719.8) rotate(5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:461px; top:608px">New appointment</span></div>
+    <div id="l2c-a2-3" class="clip arrow" data-layout-allow-occlusion data-start="32.0333" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1192.0,675.6 Q1125.3,775.4 1005.7,787.3" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1192.0,675.6 Q1125.3,775.4 1005.7,787.3" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1005.7,787.3) rotate(174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1206px; top:676px">Site visit on 30 Nov</span></div>
+    <div id="l2c-a2-5" class="clip arrow" data-layout-allow-occlusion data-start="37.5667" data-duration="2.5" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M952.0,688.0 Q885.3,787.9 765.7,799.8" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M952.0,688.0 Q885.3,787.9 765.7,799.8" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(765.7,799.8) rotate(174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:966px; top:688px">Visit booked for 10:30</span></div>
+    <div id="l2c-a3-1" class="clip arrow" data-layout-allow-occlusion data-start="39.9333" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1492.4,608.0 Q1559.2,707.9 1678.7,719.8" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1492.4,608.0 Q1559.2,707.9 1678.7,719.8" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1678.7,719.8) rotate(5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:442px; top:608px">New quote for the lead</span></div>
+    <div id="l2c-a3-3" class="clip arrow" data-layout-allow-occlusion data-start="43.5667" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1035.6,621.3 Q968.8,521.4 849.3,509.6" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1035.6,621.3 Q968.8,521.4 849.3,509.6" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(849.3,509.6) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1050px; top:621px">Status: Accepted</span></div>
+    <div id="l2c-a3-5" class="clip arrow" data-layout-allow-occlusion data-start="52.4" data-duration="2.7667" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M893.3,688.9 Q826.6,589.0 707.1,577.1" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M893.3,688.9 Q826.6,589.0 707.1,577.1" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(707.1,577.1) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:907px; top:689px">Add products</span></div>
+    <div id="l2c-a3-7" class="clip arrow" data-layout-allow-occlusion data-start="60.8333" data-duration="2.7667" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1098.7,714.7 Q1031.9,614.8 912.4,602.9" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1098.7,714.7 Q1031.9,614.8 912.4,602.9" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(912.4,602.9) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1113px; top:715px">Quantities and VAT</span></div>
+    <div id="l2c-a3-9" class="clip arrow" data-layout-allow-occlusion data-start="68.3" data-duration="2.5" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1426.7,695.1 Q1493.4,595.2 1612.9,583.3" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1426.7,695.1 Q1493.4,595.2 1612.9,583.3" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1612.9,583.3) rotate(-5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:507px; top:695px">Quote total: AED 51,660</span></div>
+    <div id="l2c-a4-1" class="clip arrow" data-layout-allow-occlusion data-start="70.6333" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1317.3,450.7 Q1384.1,350.8 1503.6,338.9" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1317.3,450.7 Q1384.1,350.8 1503.6,338.9" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1503.6,338.9) rotate(-5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:617px; top:451px">Convert to customer</span></div>
+    <div id="l2c-a4-3" class="clip arrow" data-layout-allow-occlusion data-start="73.2" data-duration="2.3" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1282.7,711.1 Q1215.9,611.2 1096.4,599.3" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1282.7,711.1 Q1215.9,611.2 1096.4,599.3" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1096.4,599.3) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1297px; top:711px">Carry over the last quote</span></div>
+    <div id="l2c-a4-5" class="clip arrow" data-layout-allow-occlusion data-start="80.9667" data-duration="2.5" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1113.8,629.3 Q1047.0,529.4 927.5,517.6" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1113.8,629.3 Q1047.0,529.4 927.5,517.6" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(927.5,517.6) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1128px; top:629px">Now customer CUS-00241</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l2c-title b", {color: "#0B0B0C"}, {color: "#E4740A", duration: 0.5, ease: "power2.out"}, 0.5);
+    tl.fromTo("#l2c-a1-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 2.4333);
+    tl.fromTo("#l2c-a1-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 2.5333);
+    tl.fromTo("#l2c-a1-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 2.9333);
+    tl.fromTo("#l2c-a1-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 4.98);
+    tl.fromTo("#l2c-a1-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 4.98);
+    tl.fromTo("#l2c-a1-3 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 5.7333);
+    tl.fromTo("#l2c-a1-3 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 5.8333);
+    tl.fromTo("#l2c-a1-3 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 6.2333);
+    tl.fromTo("#l2c-a1-3 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 7.8133);
+    tl.fromTo("#l2c-a1-3 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 7.8133);
+    tl.fromTo("#l2c-a1-5 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 12.8667);
+    tl.fromTo("#l2c-a1-5 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 12.9667);
+    tl.fromTo("#l2c-a1-5 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 13.3667);
+    tl.fromTo("#l2c-a1-5 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 14.9467);
+    tl.fromTo("#l2c-a1-5 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 14.9467);
+    tl.fromTo("#l2c-a1-7 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 21.0);
+    tl.fromTo("#l2c-a1-7 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 21.1);
+    tl.fromTo("#l2c-a1-7 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 21.5);
+    tl.fromTo("#l2c-a1-7 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 23.5467);
+    tl.fromTo("#l2c-a1-7 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 23.5467);
+    tl.fromTo("#l2c-a1-9 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 26.3);
+    tl.fromTo("#l2c-a1-9 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 26.4);
+    tl.fromTo("#l2c-a1-9 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 26.8);
+    tl.fromTo("#l2c-a1-9 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 28.58);
+    tl.fromTo("#l2c-a1-9 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 28.58);
+    tl.fromTo("#l2c-v2-0", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.6, ease: "power3.inOut"}, 28.3);
+    tl.fromTo("#l2c-a2-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 28.4667);
+    tl.fromTo("#l2c-a2-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 28.5667);
+    tl.fromTo("#l2c-a2-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 28.9667);
+    tl.fromTo("#l2c-a2-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 30.5467);
+    tl.fromTo("#l2c-a2-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 30.5467);
+    tl.fromTo("#l2c-a2-3 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 32.0333);
+    tl.fromTo("#l2c-a2-3 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 32.1333);
+    tl.fromTo("#l2c-a2-3 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 32.5333);
+    tl.fromTo("#l2c-a2-3 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 34.1133);
+    tl.fromTo("#l2c-a2-3 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 34.1133);
+    tl.fromTo("#l2c-a2-5 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 37.5667);
+    tl.fromTo("#l2c-a2-5 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 37.6667);
+    tl.fromTo("#l2c-a2-5 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 38.0667);
+    tl.fromTo("#l2c-a2-5 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 39.8467);
+    tl.fromTo("#l2c-a2-5 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 39.8467);
+    tl.fromTo("#l2c-v3-0", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.6, ease: "power3.inOut"}, 39.5667);
+    tl.fromTo("#l2c-a3-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 39.9333);
+    tl.fromTo("#l2c-a3-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 40.0333);
+    tl.fromTo("#l2c-a3-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 40.4333);
+    tl.fromTo("#l2c-a3-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 42.0133);
+    tl.fromTo("#l2c-a3-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 42.0133);
+    tl.fromTo("#l2c-a3-3 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 43.5667);
+    tl.fromTo("#l2c-a3-3 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 43.6667);
+    tl.fromTo("#l2c-a3-3 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 44.0667);
+    tl.fromTo("#l2c-a3-3 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 45.6467);
+    tl.fromTo("#l2c-a3-3 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 45.6467);
+    tl.fromTo("#l2c-a3-5 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 52.4);
+    tl.fromTo("#l2c-a3-5 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 52.5);
+    tl.fromTo("#l2c-a3-5 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 52.9);
+    tl.fromTo("#l2c-a3-5 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 54.9467);
+    tl.fromTo("#l2c-a3-5 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 54.9467);
+    tl.fromTo("#l2c-a3-7 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 60.8333);
+    tl.fromTo("#l2c-a3-7 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 60.9333);
+    tl.fromTo("#l2c-a3-7 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 61.3333);
+    tl.fromTo("#l2c-a3-7 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 63.38);
+    tl.fromTo("#l2c-a3-7 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 63.38);
+    tl.fromTo("#l2c-a3-9 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 68.3);
+    tl.fromTo("#l2c-a3-9 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 68.4);
+    tl.fromTo("#l2c-a3-9 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 68.8);
+    tl.fromTo("#l2c-a3-9 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 70.58);
+    tl.fromTo("#l2c-a3-9 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 70.58);
+    tl.fromTo("#l2c-v4-0", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.6, ease: "power3.inOut"}, 70.3);
+    tl.fromTo("#l2c-a4-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 70.6333);
+    tl.fromTo("#l2c-a4-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 70.7333);
+    tl.fromTo("#l2c-a4-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 71.1333);
+    tl.fromTo("#l2c-a4-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 72.7133);
+    tl.fromTo("#l2c-a4-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 72.7133);
+    tl.fromTo("#l2c-a4-3 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 73.2);
+    tl.fromTo("#l2c-a4-3 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 73.3);
+    tl.fromTo("#l2c-a4-3 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 73.7);
+    tl.fromTo("#l2c-a4-3 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 75.28);
+    tl.fromTo("#l2c-a4-3 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 75.28);
+    tl.fromTo("#l2c-a4-5 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 80.9667);
+    tl.fromTo("#l2c-a4-5 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 81.0667);
+    tl.fromTo("#l2c-a4-5 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 81.4667);
+    tl.fromTo("#l2c-a4-5 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 83.2467);
+    tl.fromTo("#l2c-a4-5 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 83.2467);
+    tl.fromTo("#l2c-s1 .num", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 3.0);
+    tl.fromTo("#l2c-s1 .txt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "power3.out"}, 3.0667);
+    tl.fromTo("#l2c-s1 .of", {opacity: 0}, {opacity: 1, duration: 0.3}, 3.3);
+    tl.fromTo("#l2c-s2 .num", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 28.3);
+    tl.fromTo("#l2c-s2 .txt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "power3.out"}, 28.3667);
+    tl.fromTo("#l2c-s2 .of", {opacity: 0}, {opacity: 1, duration: 0.3}, 28.6);
+    tl.fromTo("#l2c-s3 .num", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 39.5667);
+    tl.fromTo("#l2c-s3 .txt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "power3.out"}, 39.6333);
+    tl.fromTo("#l2c-s3 .of", {opacity: 0}, {opacity: 1, duration: 0.3}, 39.8667);
+    tl.fromTo("#l2c-s4 .num", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 70.3);
+    tl.fromTo("#l2c-s4 .txt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.45, ease: "power3.out"}, 70.3667);
+    tl.fromTo("#l2c-s4 .of", {opacity: 0}, {opacity: 1, duration: 0.3}, 70.6);
+    window.__timelines["l2c"] = tl;
+  </script>
+</template>

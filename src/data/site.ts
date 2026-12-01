@@ -4,6 +4,10 @@
 export const DOCS_URL = "https://docs.ealsuite.com/docs/intro";
 export const RELEASE_NOTES_URL = "https://docs.ealsuite.com/docs/release-notes";
 export const WHATSAPP_URL = "https://wa.me/917994331664";
+/** Phone for sales and enquiries: shown on Contact, in the footer and in the structured data. */
+export const PHONE = { display: "+91 79943 31664", tel: "+917994331664" };
+/** Developer documentation for the EalSuite API (v1). */
+export const API_DOCS_URL = "https://docs.ealsuite.com/docs/developer/api/overview";
 /** Read-only demo company visitors can open. A "Launch demo" button appears beside "Book a demo" once filled in. */
 export const DEMO_URL = "";
 
@@ -24,10 +28,10 @@ export const credentials: string[] = [];
 
 /** "Where do you want to start?" cards on the home page. */
 export const startPoints: { title: string; text: string; href: string }[] = [
-  { title: "Migrate from Tally or spreadsheets", text: "Import existing data and retain Tally-style shortcuts.", href: "/erp-software-for-smes-in-uae/" },
+  { title: "Migrate from Tally or spreadsheets", text: "Bring your data across and keep Tally-style shortcuts.", href: "/erp-software-for-smes-in-uae/" },
   { title: "Prepare for e-invoicing", text: "What UAE e-invoicing requires and when it applies.", href: "/blog/uae-e-invoicing-guide/" },
   { title: "Manage stock across branches", text: "Warehouses, transfers, batch and serial tracking.", href: "/trading-and-wholesale-distribution-erp-uae/" },
-  { title: "Bill projects and control costs", text: "For contractors and service firms that work by project.", href: "/professional-services-erp-uae/" },
+  { title: "Bill projects and control costs", text: "For contractors and project-based service firms.", href: "/professional-services-erp-uae/" },
 ];
 
 export type Link = { label: string; href: string; note?: string; external?: boolean };
@@ -56,8 +60,8 @@ export const products: Link[] = [
   { label: "Purchase", href: "/features/#purchase", note: "Orders, receipts and bills" },
   { label: "Inventory", href: "/features/#inventory", note: "Warehouses, batches and serials" },
   { label: "Accounting", href: "/features/#accounting", note: "Ledgers, banking and cheques" },
-  { label: "Leads", href: "/features/#sales", note: "Pipeline and follow-up tracking" },
-  { label: "Reports", href: "/features/#reports", note: "Real-time dashboards and reports" },
+  { label: "Leads", href: "/features/#sales", note: "Pipeline and follow-ups" },
+  { label: "Reports", href: "/features/#reports", note: "Live dashboards and reports" },
   { label: "API & integrations", href: "/features/#integrations", note: "Connect your other software" },
 ];
 
@@ -68,6 +72,7 @@ export const resources: Link[] = [
 export const forCustomers: Link[] = [
   { label: "Documentation", href: DOCS_URL, note: "Module guides and reference", external: true },
   { label: "Release notes", href: RELEASE_NOTES_URL, note: "Recent product updates", external: true },
+  { label: "API documentation", href: "https://docs.ealsuite.com/docs/developer/api/overview", note: "Connect your systems to EalSuite", external: true },
   { label: "Support", href: "/support/", note: "Contact our support team" },
 ];
 export const company: Link[] = [
@@ -101,7 +106,7 @@ export const customerLogos = [
   { src: "/images/13.webp", name: "Hastenway Shipping" },
 ];
 
-export type Testimonial = { quote: string; name: string; role: string; company: string; logo?: string; metric?: { value: string; label: string } };
+export type Testimonial = { quote: string; name: string; role: string; company: string; logo?: string; metric?: { value: string; label: string }; /** Verbatim English, when `quote` is a translation. */ original?: string };
 export const testimonials: Testimonial[] = [
   {
     quote: "It seems crazy to imagine the long list of jobs to complete we had before EalSuite. Thanks to the platform, we increased our efficiency by 70%. They became our partner for business expansion and quicker results.",

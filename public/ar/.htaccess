@@ -1,0 +1,2 @@
+# Missing Arabic pages show the Arabic "page not found" page (still with a 404 status).
+ErrorDocument 404 /ar/page-not-found/index.html

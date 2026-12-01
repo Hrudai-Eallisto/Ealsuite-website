@@ -1,19 +1,20 @@
-name: Deploy to cPanel
+name: Deploy website
 
-# Builds the Next.js site to static files (./out) and uploads them to public_html over FTPS.
-# Only changed files are uploaded; a normal deploy takes about a minute.
-# Also rebuilds once a day so the home page "Latest releases" section picks up new entries
-# from docs.ealsuite.com/docs/release-notes (fetched during the build) without a code change.
+# Builds the Next.js site to static files (./out) and uploads them over FTPS.
+# Read DEPLOYMENT.md before running it for the first time.
+#
+# For now this workflow only runs when started by hand (Actions → Deploy website → Run workflow),
+# and every run is a dry run unless you untick "Dry run". Automatic deploys (on push to main and
+# daily, for the release notes) are switched on in step 7 of DEPLOYMENT.md, after the cutover.
 
 on:
-  push:
-    branches: [ main ]
-  schedule:
-    # Daily at 00:17 UTC (04:17 in the UAE), a quiet time, off the busy top of the hour. Runs on main.
-    # Note: GitHub pauses scheduled runs if the repository has no activity for 60 days.
-    - cron: "17 0 * * *"
   workflow_dispatch:
     inputs:
+      target:
+        description: "Where to deploy"
+        type: choice
+        options: [staging, production]
+        default: staging
       dry_run:
         description: "Dry run (list what would change, upload nothing)"
         type: boolean
@@ -21,13 +22,14 @@ on:
 
 # Never run two FTP syncs at once; they would race on the server's sync-state file.
 concurrency:
-  group: deploy-production
+  group: deploy-${{ inputs.target }}
   cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    environment: ${{ inputs.target }}
     steps:
       - uses: actions/checkout@v4
 
@@ -43,8 +45,18 @@ jobs:
         run: npm run build
         env:
           NEXT_TELEMETRY_DISABLED: "1"
+          # Staging builds ask search engines not to index them (src/app/robots.ts).
+          SITE_STAGING: ${{ inputs.target == 'staging' && '1' || '0' }}
 
-      - name: Upload via FTP
+      - name: Check the build
+        run: |
+          test -f out/index.html
+          test -f out/ar/index.html
+          test -f out/404.html
+          test -f out/.htaccess
+          echo "Pages: $(find out -name index.html | wc -l)"
+
+      - name: Upload via FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -52,9 +64,11 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./out/
-          # The deploy@ealsuite.com FTP account already opens in public_html.
-          server-dir: ./
-          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          # The FTP account opens in public_html. Staging goes to the staging subdomain's folder.
+          server-dir: ${{ inputs.target == 'production' && './' || './staging.ealsuite.com/' }}
+          # A record of what this workflow uploaded, kept on the server next to the files. It is separate
+          # from the old WordPress workflow's record (.ftp-deploy-sync-state.json), so the first production
+          # run uploads the new site and deletes nothing. Old WordPress files are removed by hand (DEPLOYMENT.md, step 6).
+          state-name: .ftp-deploy-nextjs-state.json
+          dry-run: ${{ inputs.dry_run }}
           log-level: standard
-          # Only files this action uploaded before (tracked in .ftp-deploy-sync-state.json
-          # on the server) are ever deleted, so anything else in public_html is left alone.

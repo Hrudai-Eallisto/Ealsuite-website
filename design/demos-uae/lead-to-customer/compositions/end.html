@@ -1,0 +1,25 @@
+<template>
+  <style>
+    @font-face { font-family: 'Raleway'; src: url('assets/fonts/raleway-700.woff2') format('woff2'); font-weight: 700; }
+    @font-face { font-family: 'Plex'; src: url('assets/fonts/plex-sans.woff2') format('woff2'); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: linear-gradient(135deg, #FFEFE4 0%, #FFF8F2 45%, #FFFFFF 100%); overflow: hidden; }
+    #end-claim { position: absolute; left: 0; right: 0; top: 380px; text-align: center; font: 700 80px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.015em; }
+    #end-logo { position: absolute; left: 50%; top: 560px; width: 340px; margin-left: -170px; }
+    #end-url { position: absolute; left: 0; right: 0; top: 710px; text-align: center; font: 400 30px 'Plex', sans-serif; color: #313131; }
+    #end-bar { position: absolute; left: 50%; top: 520px; width: 120px; height: 6px; margin-left: -60px; background: #E4740A; border-radius: 3px; }
+  </style>
+  <div id="root" data-composition-id="end" data-width="1920" data-height="1080" data-start="0" data-duration="3.5">
+    <div id="end-claim" data-var-text="claim">Claim</div>
+    <div id="end-bar"></div>
+    <img id="end-logo" src="assets/img/ealsuite-logo.webp" alt="EalSuite" />
+    <div id="end-url">ealsuite.com</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#end-claim", {clipPath: "inset(0 50% 0 50%)"}, {clipPath: "inset(0 0% 0 0%)", duration: 0.7, ease: "power3.out"}, 0.1);
+    tl.fromTo("#end-bar", {scaleX: 0}, {scaleX: 1, duration: 0.45, ease: "power3.out"}, 0.6);
+    tl.fromTo("#end-logo", {scale: 0.9, opacity: 0}, {scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.6)"}, 0.85);
+    tl.fromTo("#end-url", {opacity: 0}, {opacity: 1, duration: 0.4}, 1.25);
+    window.__timelines["end"] = tl;
+  </script>
+</template>

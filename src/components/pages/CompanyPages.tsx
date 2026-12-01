@@ -9,14 +9,16 @@ import type { Locale } from "@/i18n/locales";
 import { setLocale } from "@/i18n/server";
 import s from "@/components/site/ui.module.css";
 import tour from "@/components/site/tour.module.css";
+import vid from "@/components/site/video.module.css";
+import ChapterVideo from "@/components/site/ChapterVideo";
 
 function Offices({ locale }: { locale: Locale }) {
   const { site } = content(locale);
   return (
     <ul className={s.offices}>
       {site.offices.map((o) => (
-        // Postal addresses stay as written (English).
-        <li key={o.address}><b>{o.name}</b><span>{o.city}, {o.country}</span><p lang="en" dir="ltr">{o.address}</p></li>
+        // Addresses are written in the page's language (src/data/site.ts, src/data/ar/site.ts).
+        <li key={o.address}><b><bdi>{o.name}</bdi></b><span>{o.city}{locale === "ar" ? "، " : ", "}{o.country}</span><p>{o.address}</p></li>
       ))}
     </ul>
   );
@@ -93,7 +95,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
                   <li key={e.email}><b>{e.label}</b><a href={`mailto:${e.email}`} dir="ltr">{e.email}</a></li>
                 ))}
                 {c.phones.map((p) => (
-                  <li key={p.phone}><b>{p.label}</b><a href={`tel:${p.phone}`} dir="ltr">{p.phone}</a></li>
+                  <li key={p.phone}><b>{p.label}</b><a href={`tel:${p.phone.replace(/\s/g, "")}`} dir="ltr">{p.phone}</a></li>
                 ))}
               </ul>
             </div>
@@ -210,22 +212,66 @@ export function ConfirmationPage({ locale }: { locale: Locale }) {
   );
 }
 
-// Every product screenshot, one per section, each with a short summary and the points worth noticing.
+function TourVideo({ video }: { video: { id: string; title: string } }) {
+  const src = `/media/demos/${video.id}`;
+  return (
+    <video className={vid.video} controls playsInline muted preload="metadata" poster={`${src}.jpg`} aria-label={video.title} width={1920} height={1080} dir="ltr">
+      <source src={`${src}.mp4`} type="video/mp4" />
+    </video>
+  );
+}
+
+// The product tour: an overview video, a chaptered walkthrough, three workflow videos, then every key screen.
 export function TourPage({ locale }: { locale: Locale }) {
   setLocale(locale);
   const { shots, tour: tt, t, L } = content(locale);
   const x = tt.text;
+  const { videoText: vt, videos } = tt;
+  const { overview, walkthrough, workflows } = videos;
   return (
     <>
       <Seo {...tt.seo} />
       <main id="main">
         <PageHero eyebrow={x.eyebrow} title={x.title} lead={x.lead} crumbs={[{ label: t.home, href: L("/") }, { label: x.eyebrow }]} />
 
-        <nav className={tour.jump} aria-label={x.jumpLabel}>
-          {shots.map((sh, i) => (
-            <a key={sh.id} href={`#${sh.id}`}><span>{String(i + 1).padStart(2, "0")}</span>{sh.label}</a>
-          ))}
-        </nav>
+        <Section id="overview" tone="white">
+          <div className={vid.overview}>
+            <TourVideo video={overview} />
+            <div>
+              <span className={vid.length} dir="ltr">{overview.length}</span>
+              <h2>{overview.title}</h2>
+              <p>{overview.text}</p>
+              {vt.langNote && <p className={vid.note}>{vt.langNote}</p>}
+            </div>
+          </div>
+        </Section>
+
+        <Section id="walkthrough" tone="alt">
+          <Head eyebrow={vt.walkthrough.eyebrow} title={vt.walkthrough.title} lead={walkthrough.text} />
+          <ChapterVideo id={walkthrough.id} title={walkthrough.title} chapters={walkthrough.chapters ?? []} label={vt.chapters} />
+        </Section>
+
+        <Section id="workflows" tone="white">
+          <Head eyebrow={vt.workflows.eyebrow} title={vt.workflows.title} />
+          <div className={vid.grid}>
+            {workflows.map((w) => (
+              <article key={w.id} className={vid.card}>
+                <TourVideo video={w} />
+                <div className={vid.cardTop}><h3>{w.title}</h3><span className={vid.length} dir="ltr">{w.length}</span></div>
+                <p>{w.text}</p>
+              </article>
+            ))}
+          </div>
+        </Section>
+
+        <Section id="screens" tone="alt">
+          <Head eyebrow={vt.screens.eyebrow} title={vt.screens.title} />
+          <nav className={tour.jump} aria-label={x.jumpLabel} style={{ marginTop: 24, paddingInline: 0 }}>
+            {shots.map((sh) => (
+              <a key={sh.id} href={`#${sh.id}`}>{sh.label}</a>
+            ))}
+          </nav>
+        </Section>
 
         {shots.map((sh, i) => (
           <Section key={sh.id} id={sh.id} tone={i % 2 ? "alt" : "white"}>

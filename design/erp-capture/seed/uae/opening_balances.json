@@ -1,0 +1,849 @@
+{
+ "migration_date": "01/01/2023",
+ "note": "Enter in Settings → Opening Balance. Stock opening comes from items.csv.",
+ "accounts": [
+  {
+   "account": "Emirates NBD - Current A/C",
+   "debit": 720000
+  },
+  {
+   "account": "Mashreq - Current A/C",
+   "debit": 140000
+  },
+  {
+   "account": "Petty Cash",
+   "debit": 3000
+  },
+  {
+   "account": "Furniture",
+   "debit": 68000
+  },
+  {
+   "account": "Capital",
+   "credit": 600000
+  },
+  {
+   "account": "Retained Earnings",
+   "credit": 3936450.0
+  }
+ ],
+ "stock_value_from_items": 3605450.0,
+ "summary_journals": [
+  {
+   "date": "28/01/2024",
+   "narration": "Monthly summary January 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 15652.72
+    },
+    {
+     "account": "Purchase",
+     "debit": 497519.13
+    },
+    {
+     "account": "Salary",
+     "debit": 100178.08
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30699.73
+    },
+    {
+     "account": "Electricity",
+     "debit": 11310.43
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19389.31
+    },
+    {
+     "account": "Sales",
+     "credit": 674749.4
+    }
+   ]
+  },
+  {
+   "date": "28/02/2024",
+   "narration": "Monthly summary February 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": -17330.41
+    },
+    {
+     "account": "Purchase",
+     "debit": 432321.13
+    },
+    {
+     "account": "Salary",
+     "debit": 108863.8
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 33361.49
+    },
+    {
+     "account": "Electricity",
+     "debit": 12291.07
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 21070.41
+    },
+    {
+     "account": "Sales",
+     "credit": 590577.49
+    }
+   ]
+  },
+  {
+   "date": "28/03/2024",
+   "narration": "Monthly summary March 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 4297.69
+    },
+    {
+     "account": "Purchase",
+     "debit": 414389.88
+    },
+    {
+     "account": "Salary",
+     "debit": 101827.12
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 31205.09
+    },
+    {
+     "account": "Electricity",
+     "debit": 11496.61
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19708.47
+    },
+    {
+     "account": "Sales",
+     "credit": 582924.86
+    }
+   ]
+  },
+  {
+   "date": "28/04/2024",
+   "narration": "Monthly summary April 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 3992.74
+    },
+    {
+     "account": "Purchase",
+     "debit": 491369.01
+    },
+    {
+     "account": "Salary",
+     "debit": 107016.01
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32795.23
+    },
+    {
+     "account": "Electricity",
+     "debit": 12082.45
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20712.77
+    },
+    {
+     "account": "Sales",
+     "credit": 667968.21
+    }
+   ]
+  },
+  {
+   "date": "28/05/2024",
+   "narration": "Monthly summary May 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 43334.57
+    },
+    {
+     "account": "Purchase",
+     "debit": 564038.25
+    },
+    {
+     "account": "Salary",
+     "debit": 104545.77
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32038.22
+    },
+    {
+     "account": "Electricity",
+     "debit": 11803.55
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20234.67
+    },
+    {
+     "account": "Sales",
+     "credit": 775995.03
+    }
+   ]
+  },
+  {
+   "date": "28/06/2024",
+   "narration": "Monthly summary June 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 7207.1
+    },
+    {
+     "account": "Purchase",
+     "debit": 420758.47
+    },
+    {
+     "account": "Salary",
+     "debit": 106624.29
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32675.19
+    },
+    {
+     "account": "Electricity",
+     "debit": 12038.23
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20636.95
+    },
+    {
+     "account": "Sales",
+     "credit": 599940.23
+    }
+   ]
+  },
+  {
+   "date": "28/07/2024",
+   "narration": "Monthly summary July 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": -19883.44
+    },
+    {
+     "account": "Purchase",
+     "debit": 362761.39
+    },
+    {
+     "account": "Salary",
+     "debit": 102855.79
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 31520.32
+    },
+    {
+     "account": "Electricity",
+     "debit": 11612.75
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19907.57
+    },
+    {
+     "account": "Sales",
+     "credit": 508774.38
+    }
+   ]
+  },
+  {
+   "date": "28/08/2024",
+   "narration": "Monthly summary August 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": -31520.87
+    },
+    {
+     "account": "Purchase",
+     "debit": 310377.78
+    },
+    {
+     "account": "Salary",
+     "debit": 99703.55
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30554.31
+    },
+    {
+     "account": "Electricity",
+     "debit": 11256.85
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19297.46
+    },
+    {
+     "account": "Sales",
+     "credit": 439669.08
+    }
+   ]
+  },
+  {
+   "date": "28/09/2024",
+   "narration": "Monthly summary September 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 30561.27
+    },
+    {
+     "account": "Purchase",
+     "debit": 503519.04
+    },
+    {
+     "account": "Salary",
+     "debit": 107889.59
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 33062.94
+    },
+    {
+     "account": "Electricity",
+     "debit": 12181.08
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20881.85
+    },
+    {
+     "account": "Sales",
+     "credit": 708095.77
+    }
+   ]
+  },
+  {
+   "date": "28/10/2024",
+   "narration": "Monthly summary October 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 41942.38
+    },
+    {
+     "account": "Purchase",
+     "debit": 546973.87
+    },
+    {
+     "account": "Salary",
+     "debit": 109000.73
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 33403.45
+    },
+    {
+     "account": "Electricity",
+     "debit": 12306.53
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 21096.92
+    },
+    {
+     "account": "Sales",
+     "credit": 764723.88
+    }
+   ]
+  },
+  {
+   "date": "28/11/2024",
+   "narration": "Monthly summary November 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 48288.07
+    },
+    {
+     "account": "Purchase",
+     "debit": 558004.04
+    },
+    {
+     "account": "Salary",
+     "debit": 102825.87
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 31511.15
+    },
+    {
+     "account": "Electricity",
+     "debit": 11609.37
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19901.78
+    },
+    {
+     "account": "Sales",
+     "credit": 772140.28
+    }
+   ]
+  },
+  {
+   "date": "28/12/2024",
+   "narration": "Monthly summary December 2024 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 59674.98
+    },
+    {
+     "account": "Purchase",
+     "debit": 587662.46
+    },
+    {
+     "account": "Salary",
+     "debit": 104667.63
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32075.56
+    },
+    {
+     "account": "Electricity",
+     "debit": 11817.31
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20258.26
+    },
+    {
+     "account": "Sales",
+     "credit": 816156.2
+    }
+   ]
+  },
+  {
+   "date": "28/01/2025",
+   "narration": "Monthly summary January 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 43533.18
+    },
+    {
+     "account": "Purchase",
+     "debit": 517477.71
+    },
+    {
+     "account": "Salary",
+     "debit": 98583.03
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30210.93
+    },
+    {
+     "account": "Electricity",
+     "debit": 11130.34
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19080.59
+    },
+    {
+     "account": "Sales",
+     "credit": 720015.78
+    }
+   ]
+  },
+  {
+   "date": "28/02/2025",
+   "narration": "Monthly summary February 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 25867.46
+    },
+    {
+     "account": "Purchase",
+     "debit": 485784.68
+    },
+    {
+     "account": "Salary",
+     "debit": 100509.99
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30801.45
+    },
+    {
+     "account": "Electricity",
+     "debit": 11347.9
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19453.54
+    },
+    {
+     "account": "Sales",
+     "credit": 673765.02
+    }
+   ]
+  },
+  {
+   "date": "28/03/2025",
+   "narration": "Monthly summary March 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 3156.62
+    },
+    {
+     "account": "Purchase",
+     "debit": 462344.88
+    },
+    {
+     "account": "Salary",
+     "debit": 105608.46
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32363.88
+    },
+    {
+     "account": "Electricity",
+     "debit": 11923.54
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20440.35
+    },
+    {
+     "account": "Sales",
+     "credit": 635837.73
+    }
+   ]
+  },
+  {
+   "date": "28/04/2025",
+   "narration": "Monthly summary April 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 73295.07
+    },
+    {
+     "account": "Purchase",
+     "debit": 597258.89
+    },
+    {
+     "account": "Salary",
+     "debit": 102110.71
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 31291.99
+    },
+    {
+     "account": "Electricity",
+     "debit": 11528.63
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19763.36
+    },
+    {
+     "account": "Sales",
+     "credit": 835248.65
+    }
+   ]
+  },
+  {
+   "date": "28/05/2025",
+   "narration": "Monthly summary May 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 95438.53
+    },
+    {
+     "account": "Purchase",
+     "debit": 637794.02
+    },
+    {
+     "account": "Salary",
+     "debit": 98390.19
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30151.83
+    },
+    {
+     "account": "Electricity",
+     "debit": 11108.57
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19043.27
+    },
+    {
+     "account": "Sales",
+     "credit": 891926.41
+    }
+   ]
+  },
+  {
+   "date": "28/06/2025",
+   "narration": "Monthly summary June 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 18455.98
+    },
+    {
+     "account": "Purchase",
+     "debit": 499805.36
+    },
+    {
+     "account": "Salary",
+     "debit": 101792.92
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 31194.6
+    },
+    {
+     "account": "Electricity",
+     "debit": 11492.75
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19701.86
+    },
+    {
+     "account": "Sales",
+     "credit": 682443.47
+    }
+   ]
+  },
+  {
+   "date": "28/07/2025",
+   "narration": "Monthly summary July 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 16584.47
+    },
+    {
+     "account": "Purchase",
+     "debit": 440770.38
+    },
+    {
+     "account": "Salary",
+     "debit": 100893.39
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30918.94
+    },
+    {
+     "account": "Electricity",
+     "debit": 11391.19
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19527.75
+    },
+    {
+     "account": "Sales",
+     "credit": 620086.12
+    }
+   ]
+  },
+  {
+   "date": "28/08/2025",
+   "narration": "Monthly summary August 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": -26710.01
+    },
+    {
+     "account": "Purchase",
+     "debit": 404584.76
+    },
+    {
+     "account": "Salary",
+     "debit": 108764.47
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 33331.05
+    },
+    {
+     "account": "Electricity",
+     "debit": 12279.86
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 21051.18
+    },
+    {
+     "account": "Sales",
+     "credit": 553301.31
+    }
+   ]
+  },
+  {
+   "date": "28/09/2025",
+   "narration": "Monthly summary September 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 54129.01
+    },
+    {
+     "account": "Purchase",
+     "debit": 601244.15
+    },
+    {
+     "account": "Salary",
+     "debit": 102091.25
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 31286.03
+    },
+    {
+     "account": "Electricity",
+     "debit": 11526.43
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19759.6
+    },
+    {
+     "account": "Sales",
+     "credit": 820036.47
+    }
+   ]
+  },
+  {
+   "date": "28/10/2025",
+   "narration": "Monthly summary October 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 94912.73
+    },
+    {
+     "account": "Purchase",
+     "debit": 685622.09
+    },
+    {
+     "account": "Salary",
+     "debit": 106137.55
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32526.02
+    },
+    {
+     "account": "Electricity",
+     "debit": 11983.27
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20542.75
+    },
+    {
+     "account": "Sales",
+     "credit": 951724.41
+    }
+   ]
+  },
+  {
+   "date": "28/11/2025",
+   "narration": "Monthly summary November 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 101883.05
+    },
+    {
+     "account": "Purchase",
+     "debit": 669150.72
+    },
+    {
+     "account": "Salary",
+     "debit": 106759.91
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 32716.75
+    },
+    {
+     "account": "Electricity",
+     "debit": 12053.54
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 20663.21
+    },
+    {
+     "account": "Sales",
+     "credit": 943227.18
+    }
+   ]
+  },
+  {
+   "date": "28/12/2025",
+   "narration": "Monthly summary December 2025 - migrated from previous accounting system",
+   "lines": [
+    {
+     "account": "Emirates NBD - Current A/C",
+     "debit": 80016.65
+    },
+    {
+     "account": "Purchase",
+     "debit": 675332.38
+    },
+    {
+     "account": "Salary",
+     "debit": 99050.88
+    },
+    {
+     "account": "Rent Expense",
+     "debit": 30354.3
+    },
+    {
+     "account": "Electricity",
+     "debit": 11183.16
+    },
+    {
+     "account": "Fuel Expenses",
+     "debit": 19171.15
+    },
+    {
+     "account": "Sales",
+     "credit": 915108.52
+    }
+   ]
+  }
+ ]
+}

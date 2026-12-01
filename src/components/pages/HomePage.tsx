@@ -9,7 +9,7 @@ import { BilingualInvoice, GrowthDial } from "@/components/home/Interactive";
 import ModuleTabs from "@/components/home/ModuleTabs";
 import NumbersGrid from "@/components/home/NumbersGrid";
 import LogoStrip from "@/components/site/LogoStrip";
-import { Faq } from "@/components/site/ui";
+import { Faq, QuoteOriginal } from "@/components/site/ui";
 import { DEMO_URL, RELEASE_NOTES_URL } from "@/data/site";
 import releases from "@/data/releases.json";
 import { Duotone, InkTrail, IsoMap, Lattice } from "@/components/art/Art";
@@ -182,12 +182,13 @@ export default function HomePage({ locale }: { locale: Locale }) {
             <div className={s.head}>
               <h2 className={s.h2}>{h.customersTitle}</h2>
             </div>
-            {/* Customer quotes are verbatim, in the language they were given. */}
-            <div className={s.quotes} lang="en" dir="ltr">
+            {/* Customer quotes are verbatim English; Arabic pages show a translation with the original beneath. */}
+            <div className={s.quotes}>
               {site.testimonials.map((q) => (
                 <figure key={q.company} className={s.quote}>
                   {q.metric && <p className={s.metric}><b>{q.metric.value}</b> {q.metric.label}</p>}
                   <blockquote>“{q.quote}”</blockquote>
+                  {q.original && <QuoteOriginal label={t.quoteOriginal} text={q.original} />}
                   <figcaption>
                     {q.logo ? (
                       // eslint-disable-next-line @next/next/no-img-element
@@ -195,7 +196,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
                     ) : (
                       <span className={s.initials} aria-hidden="true">{q.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
                     )}
-                    <span><b>{q.name}</b>{q.role ? `, ${q.role}` : ""}<br />{q.company}</span>
+                    <span><b>{q.name}</b>{q.role ? `${locale === "ar" ? "،" : ","} ${q.role}` : ""}<br /><bdi>{q.company}</bdi></span>
                   </figcaption>
                 </figure>
               ))}

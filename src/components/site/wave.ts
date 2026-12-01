@@ -1,24 +1,30 @@
-// "Bold wave" page background: the shared shape, used by both
-//  - PageBackground (server): a static SVG of the first frame, in the HTML, so the wave is there on
-//    the very first paint with no JavaScript, and
-//  - CanvasBackground (client): the live animation, which starts from exactly the same frame.
+// The page background's ribbon (folded paper, four logo colours): shape and colours, shared by
+//  - PageBackground (server): a static SVG of the first frame in the page HTML, so the ribbon is there
+//    on the very first paint, before any JavaScript, and
+//  - RibbonCanvas (client): the live WebGL animation, which starts from exactly the same frame.
 
 /** Drawn back to front. Each layer fills the area above its line, so later layers cover more of the
- *  top-right corner: teal sits at the back as a thin band, orange and peach take most of the sweep. */
+ *  top-right corner. The bands follow the four logo colours (teal, gold, red, orange), with peach on top. */
 export const WAVE_LAYERS = [
-  { c0: [14, 160, 158], c1: [90, 200, 196], a: 0.75, off: 0.2, amp: 0.045, f: 3.1, sp: 0.2 },
-  { c0: [194, 95, 5], c1: [228, 116, 10], a: 0.9, off: 0.14, amp: 0.05, f: 2.6, sp: 0.3 },
-  { c0: [228, 116, 10], c1: [255, 150, 70], a: 0.85, off: 0.06, amp: 0.06, f: 2.1, sp: 0.24 },
-  { c0: [255, 170, 100], c1: [255, 205, 160], a: 0.85, off: -0.02, amp: 0.05, f: 1.6, sp: 0.18 },
+  // Solid logo colours at full strength, moving together (same wave), so every band keeps its width and none disappears.
+  { c0: [72, 160, 158], c1: [72, 160, 158], a: 1, off: 0.24, amp: 0.045, f: 2.4, sp: 0.24 },    // logo teal   #48A09E
+  { c0: [174, 151, 50], c1: [174, 151, 50], a: 1, off: 0.18, amp: 0.045, f: 2.4, sp: 0.24 },   // logo gold   #AE9732
+  { c0: [210, 74, 79], c1: [210, 74, 79], a: 1, off: 0.115, amp: 0.045, f: 2.4, sp: 0.24 },    // logo red    #D24A4F
+  { c0: [215, 122, 41], c1: [215, 122, 41], a: 1, off: 0.05, amp: 0.045, f: 2.4, sp: 0.24 },   // logo orange #D77A29
   { c0: [255, 214, 180], c1: [255, 239, 228], a: 0.9, off: -0.1, amp: 0.04, f: 1.3, sp: 0.15 },
 ] as const;
 export type WaveLayer = (typeof WAVE_LAYERS)[number];
 
 /** The animation clock starts here, so the static frame and the first live frame are identical. */
 export const WAVE_T0 = 4;
-/** Fades the wave a little behind the central content column so text stays readable. */
-export const WAVE_EDGE_MASK = "linear-gradient(to right, #000 0%, rgba(0,0,0,.42) 26%, rgba(0,0,0,.42) 74%, #000 100%)";
-export const WAVE_OPACITY = 0.9;
+/** Lighter behind the central text column (60%), full strength towards both edges. */
+export const WAVE_EDGE_MASK = "linear-gradient(to right, #000 0%, rgba(0,0,0,.6) 26%, rgba(0,0,0,.6) 74%, #000 100%)";
+
+/** Paper colour behind everything, and how strongly each surface covers it. */
+export const PAPER = [251, 249, 246] as const;
+export const BAND_MIX = 0.92;       // the four logo bands
+export const PEACH_MIX = 0.75;      // the peach above and below the ribbon
+export const PEACH_LIGHTEN = 0.35;  // peach is the top layer's colour, lightened this much towards white
 
 export const rgba = (c: readonly number[], a: number) => `rgba(${c[0]},${c[1]},${c[2]},${a.toFixed(3)})`;
 

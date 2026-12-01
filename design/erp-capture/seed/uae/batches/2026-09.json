@@ -1,0 +1,1468 @@
+[
+ {
+  "id": "cheque_action-0654",
+  "kind": "cheque_action",
+  "date": "01/09/2026",
+  "cheque_of": "customer_payment-0653",
+  "action": "Mark as Cleared",
+  "clearing_date": "01/09/2026"
+ },
+ {
+  "id": "customer_payment-0663",
+  "kind": "customer_payment",
+  "date": "01/09/2026",
+  "customer": "Fujairah Seaview Contracting L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 147397.11,
+  "method": "Cheque",
+  "cheque_number": "115863",
+  "cheque_date": "02/10/2026",
+  "allocate": [
+   "invoice-0350"
+  ],
+  "narration": "PDC received against invoice-0350",
+  "bank_of_cheque": "RAKBANK"
+ },
+ {
+  "id": "payroll_cycle-0872",
+  "kind": "payroll_cycle",
+  "date": "01/09/2026",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "category": "A",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "payroll_cycle-0873",
+  "kind": "payroll_cycle",
+  "date": "01/09/2026",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "category": "B",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "payroll_cycle-0874",
+  "kind": "payroll_cycle",
+  "date": "01/09/2026",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "category": "C1",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "payroll_cycle-0875",
+  "kind": "payroll_cycle",
+  "date": "01/09/2026",
+  "start": "2026-09-01",
+  "end": "2026-09-30",
+  "category": "C2",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "supplier_payment-0757",
+  "kind": "supplier_payment",
+  "date": "01/09/2026",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 136628.1,
+  "method": "Cheque",
+  "cheque_date": "27/09/2026",
+  "allocate": [
+   "purchase_bill-0371"
+  ],
+  "narration": "PDC issued against purchase_bill-0371"
+ },
+ {
+  "id": "delivery_note-0397",
+  "kind": "delivery_note",
+  "date": "03/09/2026",
+  "customer": "Silver Palm Real Estate Maintenance L.L.C.",
+  "lines": [
+   {
+    "item": "Makita 4 inch Angle Grinder 9553NB",
+    "qty": 11,
+    "price": 225.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Jotun Jotashield Antifade Colours 18L",
+    "qty": 9,
+    "price": 525.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Fresh Air Grille 600x600 Aluminium",
+    "qty": 20,
+    "price": 125.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Bosch GSB 18V-55 Cordless Drill",
+    "qty": 7,
+    "price": 690.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Hi-Vis Safety Vest Class 2",
+    "qty": 520,
+    "price": 11.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "status": "Delivered",
+  "challan_type": "Others",
+  "sales_person": "Usman Tariq",
+  "project": null
+ },
+ {
+  "id": "expense-0434",
+  "kind": "expense",
+  "date": "03/09/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Electricity",
+  "amount": 1680.19,
+  "narration": "SEWA bill - Sharjah store",
+  "payee": "Sharjah Electricity, Water & Gas Authority (SEWA)",
+  "method": "Electronic Transfer",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Sharjah"
+ },
+ {
+  "id": "invoice-0398",
+  "kind": "invoice",
+  "date": "03/09/2026",
+  "convert_from": "delivery_note-0397",
+  "customer": "Silver Palm Real Estate Maintenance L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 15",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 20250.0,
+  "vat": 1012.5,
+  "total": 21262.5
+ },
+ {
+  "id": "warehouse_transfer-0443",
+  "kind": "warehouse_transfer",
+  "date": "04/09/2026",
+  "warehouse_out": "DIP Warehouse",
+  "warehouse_in": "Sharjah Store",
+  "lines": [
+   {
+    "item": "Armaflex Insulation Tube 3/8 inch x 2m",
+    "qty": 496
+   },
+   {
+    "item": "GI Cable Tray 300mm x 2.4m",
+    "qty": 63
+   },
+   {
+    "item": "Metal Stud 70mm x 3m",
+    "qty": 366
+   }
+  ],
+  "narration": "Weekly replenishment of showroom / branch stock"
+ },
+ {
+  "id": "expense-0433",
+  "kind": "expense",
+  "date": "05/09/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Electricity",
+  "amount": 7293.1,
+  "narration": "DEWA bill - Al Quoz showroom & store, September",
+  "payee": "Dubai Electricity & Water Authority (DEWA)",
+  "method": "Electronic Transfer",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "expense-0441",
+  "kind": "expense",
+  "date": "05/09/2026",
+  "account": "Mashreq - Current A/C",
+  "category": "Professional Charges",
+  "amount": 2856.4,
+  "narration": "Visa renewals, Emirates ID & medical",
+  "payee": "Amer Centre / ICP",
+  "method": "Credit Card",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "invoice-0409",
+  "kind": "invoice",
+  "date": "05/09/2026",
+  "convert_from": null,
+  "customer": "Lumen Grove Facility Services L.L.C.",
+  "lines": [
+   {
+    "item": "Jotun Jotashield Antifade Colours 18L",
+    "qty": 6,
+    "price": 525.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Safety Helmet with Chin Strap EN397",
+    "qty": 160,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Grohe Eurosmart Basin Mixer",
+    "qty": 8,
+    "price": 365.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [
+   {
+    "category": "Freight Charges Income",
+    "amount": 150.0
+   }
+  ],
+  "payment_terms": "Net 30",
+  "sales_person": "Anil Kumar Nair",
+  "project": null,
+  "reference": "",
+  "subtotal": 9645.5,
+  "vat": 482.28,
+  "total": 10127.78
+ },
+ {
+  "id": "purchase_order-0416",
+  "kind": "purchase_order",
+  "date": "05/09/2026",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "lines": [
+   {
+    "item": "Schneider Electric Acti9 Distribution Board 12-Way",
+    "qty": 380,
+    "price": 240.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 45"
+ },
+ {
+  "id": "purchase_order-0419",
+  "kind": "purchase_order",
+  "date": "05/09/2026",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "lines": [
+   {
+    "item": "Grohe Eurosmart Basin Mixer",
+    "qty": 135,
+    "price": 265.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "PPR Pipe PN20 25mm x 4m",
+    "qty": 4185,
+    "price": 9.5,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 30"
+ },
+ {
+  "id": "purchase_order-0422",
+  "kind": "purchase_order",
+  "date": "05/09/2026",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "lines": [
+   {
+    "item": "Jotun Interior Primer Sealer 18L",
+    "qty": 343,
+    "price": 160.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Fosroc Nitobond SBR 20L",
+    "qty": 178,
+    "price": 175.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Paint Roller 9 inch with Frame",
+    "qty": 4940,
+    "price": 8.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 30"
+ },
+ {
+  "id": "purchase_order-0425",
+  "kind": "purchase_order",
+  "date": "05/09/2026",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "lines": [
+   {
+    "item": "Bosch GSB 18V-55 Cordless Drill",
+    "qty": 75,
+    "price": 520.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Safety Helmet with Chin Strap EN397",
+    "qty": 6215,
+    "price": 14.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 30"
+ },
+ {
+  "id": "purchase_order-0428",
+  "kind": "purchase_order",
+  "date": "05/09/2026",
+  "supplier": "Crestline Tiles & Building Materials L.L.C.",
+  "lines": [
+   {
+    "item": "RAK Ceramics Wall Tile 30x60 White Gloss",
+    "qty": 5355,
+    "price": 24.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ordinary Portland Cement 50kg",
+    "qty": 2601,
+    "price": 15.5,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 45"
+ },
+ {
+  "id": "cheque_action-0649",
+  "kind": "cheque_action",
+  "date": "07/09/2026",
+  "cheque_of": "customer_payment-0648",
+  "action": "Mark as Cleared",
+  "clearing_date": "07/09/2026"
+ },
+ {
+  "id": "customer_payment-0660",
+  "kind": "customer_payment",
+  "date": "07/09/2026",
+  "customer": "Sandstone Interiors L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 25189.5,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "invoice-0364"
+  ],
+  "narration": "Payment invoice-0364",
+  "reference": "FT8783505249"
+ },
+ {
+  "id": "customer_payment-0667",
+  "kind": "customer_payment",
+  "date": "07/09/2026",
+  "customer": "Tamr Electromechanical Works L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 115060.0,
+  "method": "Cheque",
+  "cheque_number": "837034",
+  "cheque_date": "29/09/2026",
+  "allocate": [
+   "invoice-0344"
+  ],
+  "narration": "PDC received against invoice-0344",
+  "bank_of_cheque": "Dubai Islamic Bank"
+ },
+ {
+  "id": "customer_payment-0669",
+  "kind": "customer_payment",
+  "date": "07/09/2026",
+  "customer": "Northgate MEP Contracting L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 134205.75,
+  "method": "Cheque",
+  "cheque_number": "577646",
+  "cheque_date": "10/10/2026",
+  "allocate": [
+   "invoice-0346"
+  ],
+  "narration": "PDC received against invoice-0346",
+  "bank_of_cheque": "Dubai Islamic Bank"
+ },
+ {
+  "id": "customer_payment-0671",
+  "kind": "customer_payment",
+  "date": "07/09/2026",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 118161.75,
+  "method": "Cheque",
+  "cheque_number": "521677",
+  "cheque_date": "27/10/2026",
+  "allocate": [
+   "invoice-0363"
+  ],
+  "narration": "PDC received against invoice-0363",
+  "bank_of_cheque": "Emirates NBD"
+ },
+ {
+  "id": "invoice-0404",
+  "kind": "invoice",
+  "date": "07/09/2026",
+  "convert_from": null,
+  "customer": "Noor Al Madina Technical Services L.L.C.",
+  "lines": [
+   {
+    "item": "Ducab 4 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 3,
+    "price": 240.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Hilti HUS3-H 10x80 Screw Anchor (Box of 50)",
+    "qty": 12,
+    "price": 155.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Expansion Anchor Bolt M12x100 (Box of 50)",
+    "qty": 13,
+    "price": 70.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Philips LED Downlight 12W",
+    "qty": 20,
+    "price": 36.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Paint Roller 9 inch with Frame",
+    "qty": 60,
+    "price": 13.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [],
+  "payment_terms": "Net 15",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "reference": "",
+  "subtotal": 4968.4,
+  "vat": 248.42,
+  "total": 5216.82
+ },
+ {
+  "id": "project-0866",
+  "kind": "project",
+  "date": "07/09/2026",
+  "name": "Villa Renovation Package - Jumeirah Park Villa 42",
+  "customer": "Bayt Al Ward Villa Maintenance",
+  "due": "2026-12-20",
+  "manager": "Vishnu Prasad (user to be created) / Hrudai",
+  "milestones": [
+   {
+    "title": "Bathrooms & tiling",
+    "budget": 34000,
+    "expenditure": 23277.42
+   },
+   {
+    "title": "Painting & waterproofing",
+    "budget": 18000,
+    "expenditure": 6448.5
+   }
+  ]
+ },
+ {
+  "id": "quote-0399",
+  "kind": "quote",
+  "date": "08/09/2026",
+  "customer": "Al Fajer Bluewater Contracting L.L.C.",
+  "lines": [
+   {
+    "item": "RAK Ceramics Wall Tile 30x60 White Gloss",
+    "qty": 1080,
+    "price": 36.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Acti9 Distribution Board 12-Way",
+    "qty": 100,
+    "price": 335.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   },
+   {
+    "item": "PPR Pipe PN20 25mm x 4m",
+    "qty": 2760,
+    "price": 14.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   },
+   {
+    "item": "Safety Helmet with Chin Strap EN397",
+    "qty": 2230,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Bosch GSB 18V-55 Cordless Drill",
+    "qty": 50,
+    "price": 690.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Grohe Eurosmart Basin Mixer",
+    "qty": 130,
+    "price": 365.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Accepted",
+  "expiry": "08/10/2026",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "title": "Supply of RAK materials"
+ },
+ {
+  "id": "supplier_payment-0755",
+  "kind": "supplier_payment",
+  "date": "08/09/2026",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 82593.0,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "purchase_bill-0380"
+  ],
+  "narration": "Payment purchase_bill-0380",
+  "reference": "FT1679950976"
+ },
+ {
+  "id": "appointment-0847",
+  "kind": "appointment",
+  "date": "09/09/2026",
+  "lead": "Paolo Bianchi (Vela Hospitality Fitouts L.L.C.)",
+  "time": "10:00",
+  "status": "Completed",
+  "feedback": "Met at site, shared product samples"
+ },
+ {
+  "id": "delivery_note-0406",
+  "kind": "delivery_note",
+  "date": "09/09/2026",
+  "customer": "Mirage Fitout & Joinery L.L.C.",
+  "lines": [
+   {
+    "item": "Sikalastic-560 Roof Waterproofing 20kg",
+    "qty": 17,
+    "price": 499.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Fosroc Nitobond SBR 20L",
+    "qty": 80,
+    "price": 230.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "National Paints Emulsion White 18L",
+    "qty": 134,
+    "price": 155.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ducab 2.5 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 83,
+    "price": 155.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "status": "Delivered",
+  "challan_type": "Others",
+  "sales_person": "Faisal Rahman",
+  "project": null
+ },
+ {
+  "id": "invoice-0407",
+  "kind": "invoice",
+  "date": "09/09/2026",
+  "convert_from": "delivery_note-0406",
+  "customer": "Mirage Fitout & Joinery L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "reference": "",
+  "subtotal": 60518.0,
+  "vat": 3025.9,
+  "total": 63543.9
+ },
+ {
+  "id": "supplier_payment-0754",
+  "kind": "supplier_payment",
+  "date": "09/09/2026",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 85690.5,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "purchase_bill-0383"
+  ],
+  "narration": "Payment purchase_bill-0383",
+  "reference": "FT6343356600"
+ },
+ {
+  "id": "expense-0439",
+  "kind": "expense",
+  "date": "10/09/2026",
+  "account": "Petty Cash",
+  "category": "Stationary Expense",
+  "amount": 199.37,
+  "narration": "Stationery & printer toner",
+  "payee": "Office stationery",
+  "method": "Cash",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "purchase_bill-0421",
+  "kind": "purchase_bill",
+  "date": "10/09/2026",
+  "convert_from": "purchase_receipt-0420",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "bill_number": "SAH-INV-58458",
+  "payment_terms": "Net 30",
+  "subtotal": 75532.5,
+  "vat": 3776.63,
+  "total": 79309.13
+ },
+ {
+  "id": "purchase_bill-0424",
+  "kind": "purchase_bill",
+  "date": "10/09/2026",
+  "convert_from": "purchase_receipt-0423",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "bill_number": "BLU-INV-90551",
+  "payment_terms": "Net 30",
+  "subtotal": 125550.0,
+  "vat": 6277.5,
+  "total": 131827.5
+ },
+ {
+  "id": "purchase_bill-0427",
+  "kind": "purchase_bill",
+  "date": "10/09/2026",
+  "convert_from": "purchase_receipt-0426",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "bill_number": "FIX-INV-10834",
+  "payment_terms": "Net 30",
+  "subtotal": 126010.0,
+  "vat": 6300.5,
+  "total": 132310.5
+ },
+ {
+  "id": "purchase_bill-0430",
+  "kind": "purchase_bill",
+  "date": "10/09/2026",
+  "convert_from": "purchase_receipt-0429",
+  "supplier": "Crestline Tiles & Building Materials L.L.C.",
+  "bill_number": "CRE-INV-68082",
+  "payment_terms": "Net 45",
+  "subtotal": 168835.5,
+  "vat": 8441.78,
+  "total": 177277.28
+ },
+ {
+  "id": "purchase_receipt-0420",
+  "kind": "purchase_receipt",
+  "date": "10/09/2026",
+  "convert_from": "purchase_order-0419",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "purchase_receipt-0423",
+  "kind": "purchase_receipt",
+  "date": "10/09/2026",
+  "convert_from": "purchase_order-0422",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "purchase_receipt-0426",
+  "kind": "purchase_receipt",
+  "date": "10/09/2026",
+  "convert_from": "purchase_order-0425",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "purchase_receipt-0429",
+  "kind": "purchase_receipt",
+  "date": "10/09/2026",
+  "convert_from": "purchase_order-0428",
+  "supplier": "Crestline Tiles & Building Materials L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "expense-0435",
+  "kind": "expense",
+  "date": "11/09/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Printing Expense",
+  "amount": 1120.27,
+  "narration": "du business lines & internet",
+  "payee": "du (Emirates Integrated Telecommunications)",
+  "method": "Electronic Transfer",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "supplier_payment-0756",
+  "kind": "supplier_payment",
+  "date": "11/09/2026",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 156072.0,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "purchase_bill-0374"
+  ],
+  "narration": "Payment purchase_bill-0374",
+  "reference": "FT5407191967"
+ },
+ {
+  "id": "purchase_bill-0418",
+  "kind": "purchase_bill",
+  "date": "12/09/2026",
+  "convert_from": "purchase_receipt-0417",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "bill_number": "GUL-INV-41599",
+  "payment_terms": "Net 45",
+  "subtotal": 91200.0,
+  "vat": 4560.0,
+  "total": 95760.0
+ },
+ {
+  "id": "purchase_receipt-0417",
+  "kind": "purchase_receipt",
+  "date": "12/09/2026",
+  "convert_from": "purchase_order-0416",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "sales_order-0400",
+  "kind": "sales_order",
+  "date": "12/09/2026",
+  "convert_from": "quote-0399",
+  "customer": "Al Fajer Bluewater Contracting L.L.C.",
+  "shipment_date": "26/09/2026",
+  "sales_person": "Faisal Rahman",
+  "project": null
+ },
+ {
+  "id": "expense-0437",
+  "kind": "expense",
+  "date": "14/09/2026",
+  "account": "Mashreq - Current A/C",
+  "category": "Advertisement Expense",
+  "amount": 1500.0,
+  "narration": "Google Ads - building materials campaign",
+  "payee": "Google Ads",
+  "method": "Credit Card",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "inventory_adjustment-0784",
+  "kind": "inventory_adjustment",
+  "date": "14/09/2026",
+  "category": "Maintenance Expense",
+  "narration": "Breakage in transit - gypsum boards",
+  "lines": [
+   {
+    "item": "Gypsum Board 12.5mm 1200x2400",
+    "adjustment": -18
+   }
+  ]
+ },
+ {
+  "id": "invoice-0408",
+  "kind": "invoice",
+  "date": "14/09/2026",
+  "convert_from": null,
+  "customer": "Hadeel Facilities Management L.L.C.",
+  "lines": [
+   {
+    "item": "Fosroc Nitobond SBR 20L",
+    "qty": 23,
+    "price": 230.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "GI Cable Tray 300mm x 2.4m",
+    "qty": 50,
+    "price": 98.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 10031.3,
+  "vat": 501.57,
+  "total": 10532.87
+ },
+ {
+  "id": "lead-0850",
+  "kind": "lead",
+  "date": "14/09/2026",
+  "lead": "Abdulla Al Neyadi (Liwa Sands Contracting L.L.C.)",
+  "lead_details": {
+   "Name": "Abdulla Al Neyadi",
+   "Company": "Liwa Sands Contracting L.L.C.",
+   "Stage": "Opportunity",
+   "Designation": "Site Manager",
+   "Email": "abdulla@liwasands.ae",
+   "Phone": "+971 50 561 6834",
+   "Source": "Website",
+   "Industry": "Construction",
+   "City": "Abu Dhabi",
+   "State Region": "Abu Dhabi",
+   "Country": "United Arab Emirates",
+   "Notes": "Interested in AC supply for Q1",
+   "Created (enter on this date)": "2026-09-14",
+   "Final status (note only)": "Open"
+  }
+ },
+ {
+  "id": "purchase_bill-0431",
+  "kind": "purchase_bill",
+  "date": "14/09/2026",
+  "supplier": "Zhejiang Hengda Electrical Co., Ltd.",
+  "lines": [
+   {
+    "item": "Philips LED Downlight 12W",
+    "qty": 400,
+    "price": 19.5,
+    "tax": "VAT"
+   },
+   {
+    "item": "Philips CoreLine LED Panel 60x60 36W",
+    "qty": 150,
+    "price": 55.0,
+    "tax": "VAT"
+   }
+  ],
+  "apply_reverse_charge": true,
+  "bill_number": "HD202609747",
+  "payment_terms": "Net 60",
+  "subtotal": 16050.0,
+  "vat": 0,
+  "total": 16050.0,
+  "note": "Import, reverse charge VAT"
+ },
+ {
+  "id": "lead_quote-0848",
+  "kind": "lead_quote",
+  "date": "15/09/2026",
+  "lead": "Paolo Bianchi (Vela Hospitality Fitouts L.L.C.)",
+  "lines": [
+   {
+    "item": "Tile Adhesive C2TE 25kg",
+    "qty": 26,
+    "price": 30.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Easy9 MCB 3P 32A",
+    "qty": 17,
+    "price": 85.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ducab 4C x 16 sq.mm XLPE/SWA Armoured Cable",
+    "qty": 28,
+    "price": 52.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Paint Roller 9 inch with Frame",
+    "qty": 44,
+    "price": 13.0,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Lost"
+ },
+ {
+  "id": "delivery_note-0412",
+  "kind": "delivery_note",
+  "date": "16/09/2026",
+  "customer": "Mirage Fitout & Joinery L.L.C.",
+  "lines": [
+   {
+    "item": "Ducab 2.5 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 140,
+    "price": 155.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Wall Tile 30x60 White Gloss",
+    "qty": 760,
+    "price": 36.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Jotun Interior Primer Sealer 18L",
+    "qty": 39,
+    "price": 210.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Jotun Fenomastic My Home Rich Matt White 18L",
+    "qty": 52,
+    "price": 315.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Acti9 Distribution Board 12-Way",
+    "qty": 40,
+    "price": 335.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "status": "Delivered",
+  "challan_type": "Others",
+  "sales_person": "Usman Tariq",
+  "project": null
+ },
+ {
+  "id": "invoice-0413",
+  "kind": "invoice",
+  "date": "16/09/2026",
+  "convert_from": "delivery_note-0412",
+  "customer": "Mirage Fitout & Joinery L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 86538.6,
+  "vat": 4326.93,
+  "total": 90865.53
+ },
+ {
+  "id": "retail_invoice-0414",
+  "kind": "retail_invoice",
+  "date": "16/09/2026",
+  "customer_name": "Saleem Technical",
+  "phone": "+971 56 765 8769",
+  "lines": [
+   {
+    "item": "PVC Conduit 20mm x 3m Heavy Gauge",
+    "qty": 3,
+    "price": 5.25,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Hi-Vis Safety Vest Class 2",
+    "qty": 8,
+    "price": 11.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "total": 108.94,
+  "payment": {
+   "account": "Petty Cash",
+   "method": "Debit Card"
+  }
+ },
+ {
+  "id": "retail_invoice-0415",
+  "kind": "retail_invoice",
+  "date": "16/09/2026",
+  "customer_name": "Al Wasl villa",
+  "phone": "+971 50 541 1040",
+  "lines": [
+   {
+    "item": "Ducab 4 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 8,
+    "price": 240.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Jotun Fenomastic My Home Rich Matt White 18L",
+    "qty": 2,
+    "price": 315.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "total": 2677.5,
+  "payment": {
+   "account": "Petty Cash",
+   "method": "Debit Card"
+  }
+ },
+ {
+  "id": "cheque_action-0659",
+  "kind": "cheque_action",
+  "date": "18/09/2026",
+  "cheque_of": "customer_payment-0658",
+  "action": "Mark as Cleared",
+  "clearing_date": "18/09/2026"
+ },
+ {
+  "id": "customer_payment-0673",
+  "kind": "customer_payment",
+  "date": "18/09/2026",
+  "customer": "Silver Palm Real Estate Maintenance L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 21262.5,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "invoice-0398"
+  ],
+  "narration": "Payment invoice-0398",
+  "reference": "FT6830075420"
+ },
+ {
+  "id": "supplier_payment-0759",
+  "kind": "supplier_payment",
+  "date": "19/09/2026",
+  "supplier": "Swift Haul Transport L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 1356.08,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "purchase_bill-0384"
+  ],
+  "narration": "Payment purchase_bill-0384",
+  "reference": "FT1348035149"
+ },
+ {
+  "id": "cheque_action-0657",
+  "kind": "cheque_action",
+  "date": "21/09/2026",
+  "cheque_of": "customer_payment-0656",
+  "action": "Mark as Cleared",
+  "clearing_date": "21/09/2026"
+ },
+ {
+  "id": "expense-0438",
+  "kind": "expense",
+  "date": "21/09/2026",
+  "account": "Petty Cash",
+  "category": "Food & Beverages",
+  "amount": 479.18,
+  "narration": "Pantry supplies",
+  "payee": "Union Coop",
+  "method": "Cash",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "invoice-0405",
+  "kind": "invoice",
+  "date": "21/09/2026",
+  "convert_from": null,
+  "customer": "Sandstone Interiors L.L.C.",
+  "lines": [
+   {
+    "item": "Ducab 4C x 16 sq.mm XLPE/SWA Armoured Cable",
+    "qty": 460,
+    "price": 52.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Jotun Interior Primer Sealer 18L",
+    "qty": 85,
+    "price": 210.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ordinary Portland Cement 50kg",
+    "qty": 1050,
+    "price": 19.5,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Sikalastic-560 Roof Waterproofing 20kg",
+    "qty": 54,
+    "price": 499.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "MK Electric 1-Gang 2-Way Switch",
+    "qty": 1220,
+    "price": 16.5,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [
+   {
+    "category": "Freight Charges Income",
+    "amount": 150.0
+   }
+  ],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 108935.5,
+  "vat": 5446.78,
+  "total": 114382.28
+ },
+ {
+  "id": "lead-0851",
+  "kind": "lead",
+  "date": "21/09/2026",
+  "lead": "Shreya Nair (Bright Smile Dental Clinics)",
+  "lead_details": {
+   "Name": "Shreya Nair",
+   "Company": "Bright Smile Dental Clinics",
+   "Stage": "Demo",
+   "Designation": "Practice Manager",
+   "Email": "shreya@brightsmile.ae",
+   "Phone": "+971 50 626 4952",
+   "Source": "Google AdWords",
+   "Industry": "Construction",
+   "City": "Sharjah",
+   "State Region": "Sharjah",
+   "Country": "United Arab Emirates",
+   "Notes": "Waiting for BOQ from consultant",
+   "Created (enter on this date)": "2026-09-21",
+   "Final status (note only)": "Open"
+  }
+ },
+ {
+  "id": "customer_payment-0675",
+  "kind": "customer_payment",
+  "date": "22/09/2026",
+  "customer": "Noor Al Madina Technical Services L.L.C.",
+  "account": "Mashreq - Current A/C",
+  "amount": 5216.82,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "invoice-0404"
+  ],
+  "narration": "Payment invoice-0404",
+  "reference": "FT5177013608"
+ },
+ {
+  "id": "expense-0436",
+  "kind": "expense",
+  "date": "22/09/2026",
+  "account": "Mashreq - Current A/C",
+  "category": "Fuel Expenses",
+  "amount": 3013.08,
+  "narration": "Fuel - delivery trucks & pickups",
+  "payee": "ENOC",
+  "method": "Credit Card",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "appointment-0852",
+  "kind": "appointment",
+  "date": "23/09/2026",
+  "lead": "Shreya Nair (Bright Smile Dental Clinics)",
+  "time": "10:00",
+  "status": "Completed",
+  "feedback": "Met at site, shared product samples"
+ },
+ {
+  "id": "purchase_bill-0432",
+  "kind": "purchase_bill",
+  "date": "25/09/2026",
+  "supplier": "Swift Haul Transport L.L.C.",
+  "lines": [
+   {
+    "account_line": "Freight & Cartage",
+    "description": "Container and site deliveries September 2026",
+    "amount": 2525.87,
+    "tax": "VAT"
+   }
+  ],
+  "bill_number": "SHT/2026/5192",
+  "payment_terms": "Net 30",
+  "subtotal": 2525.87,
+  "vat": 126.29,
+  "total": 2652.16,
+  "note": "Service bill: put the amount on an expense-category line or extra charge 'Freight & Cartage'"
+ },
+ {
+  "id": "supplier_payment-0765",
+  "kind": "supplier_payment",
+  "date": "25/09/2026",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 95760.0,
+  "method": "Cheque",
+  "cheque_date": "27/10/2026",
+  "allocate": [
+   "purchase_bill-0418"
+  ],
+  "narration": "PDC issued against purchase_bill-0418"
+ },
+ {
+  "id": "delivery_note-0401",
+  "kind": "delivery_note",
+  "date": "26/09/2026",
+  "convert_from": "sales_order-0400",
+  "customer": "Al Fajer Bluewater Contracting L.L.C.",
+  "status": "Delivered",
+  "challan_type": "Others"
+ },
+ {
+  "id": "invoice-0402",
+  "kind": "invoice",
+  "date": "26/09/2026",
+  "convert_from": "delivery_note-0401",
+  "customer": "Al Fajer Bluewater Contracting L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 60",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "reference": "LPO-7057",
+  "subtotal": 236050.5,
+  "vat": 11802.53,
+  "total": 247853.03
+ },
+ {
+  "id": "cheque_action-0758",
+  "kind": "cheque_action",
+  "date": "28/09/2026",
+  "cheque_of": "supplier_payment-0757",
+  "action": "Mark as Cleared",
+  "clearing_date": "28/09/2026"
+ },
+ {
+  "id": "delivery_note-0410",
+  "kind": "delivery_note",
+  "date": "28/09/2026",
+  "customer": "Greenline Landscaping & Pools L.L.C.",
+  "lines": [
+   {
+    "item": "Hilti HUS3-H 10x80 Screw Anchor (Box of 50)",
+    "qty": 6,
+    "price": 155.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "PPR Pipe PN20 32mm x 4m",
+    "qty": 70,
+    "price": 22.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Bosch GSB 18V-55 Cordless Drill",
+    "qty": 3,
+    "price": 690.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "uPVC Drainage Pipe 110mm x 6m",
+    "qty": 40,
+    "price": 54.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   }
+  ],
+  "status": "Delivered",
+  "challan_type": "Others",
+  "sales_person": "Usman Tariq",
+  "project": null
+ },
+ {
+  "id": "expense-0440",
+  "kind": "expense",
+  "date": "28/09/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Bank charges",
+  "amount": 171.36,
+  "narration": "Bank charges & cheque book fees",
+  "payee": "Emirates NBD",
+  "method": "Electronic Transfer",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "expense-0442",
+  "kind": "expense",
+  "date": "28/09/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Salary",
+  "amount": 121750.0,
+  "narration": "WPS salary transfer - September 2026 (16 staff)",
+  "payee": "WPS salary transfer",
+  "method": "Electronic Transfer",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "invoice-0403",
+  "kind": "invoice",
+  "date": "28/09/2026",
+  "convert_from": null,
+  "customer": "Ras Al Khor Joinery Works L.L.C.",
+  "lines": [
+   {
+    "item": "Tile Adhesive C2TE 25kg",
+    "qty": 290,
+    "price": 30.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Paint Roller 9 inch with Frame",
+    "qty": 1840,
+    "price": 13.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Weber Tile Grout 5kg",
+    "qty": 400,
+    "price": 27.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Jotun Interior Primer Sealer 18L",
+    "qty": 85,
+    "price": 210.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "PPR Pipe PN20 32mm x 4m",
+    "qty": 470,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 71610.0,
+  "vat": 3580.5,
+  "total": 75190.5
+ },
+ {
+  "id": "invoice-0411",
+  "kind": "invoice",
+  "date": "28/09/2026",
+  "convert_from": "delivery_note-0410",
+  "customer": "Greenline Landscaping & Pools L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 6589.0,
+  "vat": 329.45,
+  "total": 6918.45
+ },
+ {
+  "id": "cheque_action-0668",
+  "kind": "cheque_action",
+  "date": "30/09/2026",
+  "cheque_of": "customer_payment-0667",
+  "action": "Mark as Cleared",
+  "clearing_date": "30/09/2026"
+ }
+]

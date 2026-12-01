@@ -3,7 +3,7 @@
 // The site's art direction, "Paper & Ink": charcoal line work, paper and print details,
 // a Gulf lattice and a few drawn illustrations. Orange is the one accent. The only motion
 // is a line that draws itself once when it scrolls into view.
-import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import s from "./art.module.css";
 
 /** True once the element has scrolled into view, so drawings play one time only. */
@@ -84,9 +84,9 @@ const iso = (x: number, y: number, z = 0) => [(x - y) * C, (x + y) * S - z * H] 
 const pts = (...p: [number, number, number][]) => p.map(([x, y, z]) => iso(x, y, z).map((n) => n.toFixed(1)).join(",")).join(" ");
 const onL = (yd: number, x0: number, x1: number, z0: number, z1: number) => pts([x0, yd, z0], [x1, yd, z0], [x1, yd, z1], [x0, yd, z1]);
 const onR = (xw: number, y0: number, y1: number, z0: number, z1: number) => pts([xw, y0, z0], [xw, y1, z0], [xw, y1, z1], [xw, y0, z1]);
-function Box({ x, y, w, d, h, children }: { x: number; y: number; w: number; d: number; h: number; children?: ReactNode }) {
+function Box({ x, y, w, d, h, tone, delay = 0, children }: { x: number; y: number; w: number; d: number; h: number; tone?: "orange" | "green" | "brand"; delay?: number; children?: ReactNode }) {
   return (
-    <g className={s.iso}>
+    <g className={`${s.iso} ${tone ? s[tone] : ""}`} style={tone ? ({ "--hum-delay": `${delay}s` } as CSSProperties) : undefined}>
       <polygon className={s.faceL} points={pts([x, y + d, 0], [x + w, y + d, 0], [x + w, y + d, h], [x, y + d, h])} />
       <polygon className={s.faceR} points={pts([x + w, y, 0], [x + w, y + d, 0], [x + w, y + d, h], [x + w, y, h])} />
       <polygon className={s.faceT} points={pts([x, y, h], [x + w, y, h], [x + w, y + d, h], [x, y + d, h])} />
@@ -102,36 +102,54 @@ export function IsoMap({ labels = ["Warehouse", "Office", "Shop", "Delivery"], a
   const thread = line([[6, 15], [8, 15], [8, 10], [15, 10], [15, 4]]);
   const branches = line([[8, 10], [4, 10], [4, 6]]) + " " + line([[8, 15], [10, 15]]);
   const spots: [number, number, number][] = [[4, 3, 5.6], [15, 2, 9], [3.5, 15, 3.6], [12.5, 15, 2.6]];
+  // Data from each orange site travels to the office; one dot leaves every 2 s.
+  const toOffice: [number, number][] = [[8, 10], [15, 10], [15, 4]];
+  const routes = [line([[4, 6], [4, 10], ...toOffice]), line([[6, 15], [8, 15], ...toOffice]), line([[10, 15], [8, 15], ...toOffice])];
+  const [lx, ly] = iso(15, 2, 8);   // centre of the office roof terrace: the logo stands here
   return (
     <div className={s.isoWrap}>
       <svg viewBox="-470 -80 940 570" role="img" aria-label={aria}>
         <path className={s.grid} d={ground.join(" ")} />
         <path id={`t${id}`} className={s.isoThread} d={thread} />
         <path className={s.isoThread} d={branches} />
-        <circle r="4" className={s.isoDot}><animateMotion dur="9s" repeatCount="indefinite"><mpath href={`#t${id}`} /></animateMotion></circle>
-        <Box x={0} y={0} w={8} d={6} h={3}>
+        <Box x={0} y={0} w={8} d={6} h={3} tone="orange">
           <polygon className={s.faceT} points={pts([0, 0, 3], [8, 0, 3], [8, 3, 4.4], [0, 3, 4.4])} />
           <polygon className={s.faceL} points={pts([0, 3, 4.4], [8, 3, 4.4], [8, 6, 3], [0, 6, 3])} />
           <polygon className={s.faceR} points={pts([8, 0, 3], [8, 6, 3], [8, 3, 4.4])} />
           {[1, 3.5, 6].map((x0) => <polygon key={x0} className={s.detail} points={onL(6, x0, x0 + 1.6, 0, 2.1)} />)}
           {[1, 3.5, 6].map((x0) => [0.5, 1, 1.5].map((z) => <path key={`${x0}${z}`} className={s.detail} d={`M${iso(x0, 6, z).join(",")} L${iso(x0 + 1.6, 6, z).join(",")}`} />))}
         </Box>
-        <Box x={13} y={0} w={4} d={4} h={8}>
-          {[1, 2.6, 4.2, 5.8].map((z) => [0.6, 2.2].map((a) => <polygon key={`${z}${a}`} className={s.detail} points={onL(4, 13 + a, 13 + a + 1.2, z, z + 0.9)} />))}
-          {[1, 2.6, 4.2, 5.8].map((z) => [0.6, 2.2].map((a) => <polygon key={`r${z}${a}`} className={s.detail} points={onR(17, a, a + 1.2, z, z + 0.9)} />))}
+        <Box x={13} y={0} w={4} d={4} h={8} tone="brand" delay={-1.6}>
+          {/* Windows in the four logo colours. */}
+          {[1, 2.6, 4.2, 5.8].map((z, zi) => [0.6, 2.2].map((a, ai) => <polygon key={`${z}${a}`} className={`${s.detail} ${s[`w${(zi + ai) % 4}`]}`} points={onL(4, 13 + a, 13 + a + 1.2, z, z + 0.9)} />))}
+          {[1, 2.6, 4.2, 5.8].map((z, zi) => [0.6, 2.2].map((a, ai) => <polygon key={`r${z}${a}`} className={`${s.detail} ${s[`w${(zi + ai + 2) % 4}`]}`} points={onR(17, a, a + 1.2, z, z + 0.9)} />))}
         </Box>
-        <Box x={1} y={13} w={5} d={4} h={2.6}>
+        <Box x={1} y={13} w={5} d={4} h={2.6} tone="orange" delay={-3.2}>
           <polygon className={s.awning} points={pts([1.4, 17, 2.1], [5.6, 17, 2.1], [5.6, 18.1, 1.5], [1.4, 18.1, 1.5])} />
           <polygon className={s.detail} points={onL(17, 1.8, 3.6, 0.3, 1.3)} />
           <polygon className={s.detail} points={onL(17, 4.1, 5.2, 0, 1.4)} />
         </Box>
-        <Box x={10} y={14} w={4} d={2} h={1.6} />
-        <Box x={14} y={14.2} w={1.3} d={1.6} h={1.1}>
+        <Box x={10} y={14} w={4} d={2} h={1.6} tone="orange" delay={-4.8} />
+        <Box x={14} y={14.2} w={1.3} d={1.6} h={1.1} tone="orange" delay={-4.8}>
           <polygon className={s.detail} points={onR(15.3, 14.5, 15.5, 0.6, 1)} />
         </Box>
         {[[11, 16], [14.4, 16]].map(([x, y]) => { const [a, b] = iso(x, y, 0); return <ellipse key={x} className={s.wheel} cx={a} cy={b} rx="7" ry="5" />; })}
-        {spots.map(([x, y, z], i) => { const [a, b] = iso(x, y, z); return <text key={i} className={s.isoLabel} x={a} y={b - 10} textAnchor="middle">{labels[i]}</text>; })}
+        {routes.map((d, i) => (
+          <g key={i}>
+            <path id={`r${id}${i}`} d={d} fill="none" />
+            <circle r="4.5" className={s.isoDot} opacity="0">
+              <animateMotion dur="6s" begin={`${2 * i}s`} repeatCount="indefinite"><mpath href={`#r${id}${i}`} /></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="6s" begin={`${2 * i}s`} repeatCount="indefinite" />
+            </circle>
+          </g>
+        ))}
+        {spots.map(([x, y, z], i) => { const [a, b] = iso(x, y, z); return <text key={i} className={s.isoLabel} x={a} y={i === 1 ? ly - 45 : b - 10} textAnchor="middle">{labels[i]}</text>; })}
       </svg>
+      {/* The EalSuite mark standing on the office roof, gently rising and settling. It sits over the drawing as its own
+          GPU layer (placed in the drawing's viewBox units) so the motion is sub-pixel smooth, not snapped to whole pixels. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className={s.logoFloat} src="/media/intro-logo-end.webp" alt="" aria-hidden="true" width={60} height={60}
+        style={{ left: `${((lx - 30 + 470) / 940) * 100}%`, top: `${((ly - 38 + 80) / 570) * 100}%`, width: `${(60 / 940) * 100}%` }} />
     </div>
   );
 }

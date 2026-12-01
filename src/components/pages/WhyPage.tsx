@@ -1,7 +1,7 @@
 // "Why EalSuite?" page, in English (/why-ealsuite/) or Arabic (/ar/why-ealsuite/).
 // Tells the reader why to choose EalSuite on its own merits. Words come from src/data/why.ts and src/data/ar/why.ts.
 import Seo from "@/components/Seo";
-import { CtaBand, Faq, PageHero } from "@/components/site/ui";
+import { CtaBand, Faq, PageHero, QuoteOriginal } from "@/components/site/ui";
 import { RELEASE_NOTES_URL } from "@/data/site";
 import type { ReasonIcon } from "@/data/why";
 import releases from "@/data/releases.json";
@@ -69,7 +69,9 @@ export default function WhyPage({ locale }: { locale: Locale }) {
                   <h3>{r.title}</h3>
                   <p>{r.text}</p>
                   {r.link && (
-                    <a className={s.link} href={L(r.link.href)}>{r.link.label} <span aria-hidden="true" className="flip-rtl">→</span></a>
+                    r.link.href.startsWith("http")
+                      ? <a className={s.link} href={r.link.href} target="_blank" rel="noopener">{r.link.label} <span aria-hidden="true">↗</span></a>
+                      : <a className={s.link} href={L(r.link.href)}>{r.link.label} <span aria-hidden="true" className="flip-rtl">→</span></a>
                   )}
                 </li>
               ))}
@@ -114,13 +116,14 @@ export default function WhyPage({ locale }: { locale: Locale }) {
             <header className={s.head}>
               <h2 className={s.h2}>{c.customersTitle}</h2>
             </header>
-            {/* Customer quotes are verbatim, in the language they were given. */}
-            <div className={s.quotes} lang="en" dir="ltr">
+            {/* Customer quotes are verbatim English; Arabic pages show a translation with the original beneath. */}
+            <div className={s.quotes}>
               {site.testimonials.map((q) => (
                 <figure key={q.company} className={s.quote}>
                   {q.metric && <p className={s.metric}><b>{q.metric.value}</b> {q.metric.label}</p>}
                   <blockquote>“{q.quote}”</blockquote>
-                  <figcaption><span><b>{q.name}</b>{q.role ? `, ${q.role}` : ""}</span><span>{q.company}</span></figcaption>
+                  {q.original && <QuoteOriginal label={t.quoteOriginal} text={q.original} />}
+                  <figcaption><span><b>{q.name}</b>{q.role ? `${locale === "ar" ? "،" : ","} ${q.role}` : ""}</span><span><bdi>{q.company}</bdi></span></figcaption>
                 </figure>
               ))}
             </div>

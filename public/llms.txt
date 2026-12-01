@@ -2,16 +2,16 @@
 
 > EalSuite is a cloud ERP for businesses in the UAE and GCC. One system covers sales, purchase, inventory, accounting, manufacturing, projects, HR, leads, documents and reports on a single shared database, with UAE VAT returns, tax invoices with TRN and QR code, and Arabic or bilingual invoice printing. Releases ship roughly every two weeks. The website is in English (https://ealsuite.com/) and Arabic (https://ealsuite.com/ar/).
 
-Pricing is quoted per company, based on users and modules, after a short call. Demos are booked at https://ealsuite.com/contact/.
+Pricing is quoted per company, based on users and modules, after a short call. Demos are booked at https://ealsuite.com/contact/. Phone: +91 79943 31664. Email: info@ealsuite.com.
 
 ## Product
 
 - [Why EalSuite?](https://ealsuite.com/why-ealsuite/): why UAE businesses choose EalSuite, and how setup and go-live work
 - [Features](https://ealsuite.com/features/): every module and what it does
-- [Product tour](https://ealsuite.com/product-tour/): the main screens, explained with sample data
+- [Product tour](https://ealsuite.com/product-tour/): product videos (overview, full walkthrough, quote to cash, purchase to pay, lead to customer) and the main screens
 - [Documentation](https://docs.ealsuite.com/docs/intro): module guides and reference
 - [Release notes](https://docs.ealsuite.com/docs/release-notes): what changed in each release
-- EalSuite API (beta): connects EalSuite with other business applications; developer documentation will be published on docs.ealsuite.com
+- [EalSuite API documentation](https://docs.ealsuite.com/docs/developer/api/overview): JSON API (v1) for sales and purchase documents, payments, journals, attachments and lookups, using personal access tokens
 
 ## ERP by business size
 

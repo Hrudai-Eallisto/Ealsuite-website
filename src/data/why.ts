@@ -10,57 +10,58 @@ export type Reason = { icon: ReasonIcon; title: string; text: string; link?: { l
 
 export const whyContent = {
   hero: {
-    eyebrow: "Why EalSuite?",
+    eyebrow: "Why EalSuite",
     title: "Why UAE businesses choose EalSuite",
-    lead: "A cloud ERP built around UAE and GCC tax, with every team working in one system, set up by the people who build it and improved every two weeks.",
+    lead: "Cloud ERP built around UAE and GCC tax, set up by our own team and updated every two weeks.",
   },
 
   numbersLabel: "EalSuite in numbers",
 
   reasonsTitle: "Seven reasons to choose EalSuite",
-  reasonsLead: "Built for how businesses in the UAE and the GCC actually work.",
+  reasonsLead: "Built for how UAE and GCC businesses work.",
   reasons: [
     {
       icon: "tax",
       title: "UAE and GCC tax built in",
-      text: "The UAE VAT 201 report, the Bahrain VAT return, GCC place-of-supply defaults and TRN checks are built and maintained by EalSuite as part of the product.",
+      text: "VAT 201, the Bahrain VAT return, GCC place-of-supply defaults and TRN checks are part of the product.",
     },
     {
       icon: "language",
       title: "Arabic and bilingual invoices",
-      text: "Print tax invoices in Arabic, English or both, with the dirham symbol shown correctly on screen, in print and in emails.",
+      text: "Tax invoices in Arabic, English or both, with the correct dirham symbol on screen, in print and in email.",
     },
     {
       icon: "layers",
       title: "One system for the whole business",
-      text: "Sales, purchase, inventory, accounting, manufacturing, projects, HR and leads share one database, so each transaction is entered once and every report is current.",
+      text: "Every module shares one database, so each transaction is entered once and reports stay current.",
       link: { label: "See every module", href: "/features/" },
     },
     {
       icon: "keyboard",
       title: "Familiar for teams moving from Tally",
-      text: "Tally-style keyboard shortcuts (in beta) keep your accountants fast, and migration tools in Settings bring across opening balances.",
+      text: "Tally-style keyboard shortcuts (beta) and migration tools for opening balances.",
     },
     {
       icon: "team",
       title: "Set up by the people who build it",
-      text: "Work directly with EalSuite's own team for setup, data migration and training, without arranging a separate implementation partner.",
+      text: "Our own team handles setup, data migration and training. No separate implementation partner needed.",
     },
     {
       icon: "sliders",
       title: "Tailor it without code",
-      text: "Build your own apps and registers with the Axle app builder, set conditions that control how form fields behave with Form Rules (beta), and lay out your own dashboard (beta).",
+      text: "Build apps and registers with Axle, control form fields with Form Rules (beta) and design your dashboard (beta).",
     },
     {
       icon: "plug",
       title: "Connect your other software",
-      text: "The EalSuite API (beta) connects EalSuite with your other business applications. Developer documentation is being prepared and will be published on docs.ealsuite.com.",
+      text: "Create and read invoices, bills and payments through the EalSuite API, and connect tools such as GitHub, Zoom and Slack.",
+      link: { label: "Read the API documentation", href: "https://docs.ealsuite.com/docs/developer/api/overview" },
     },
   ] as Reason[],
 
   releases: {
     title: "Improved every two weeks",
-    text: "Every release is documented in the public release notes, and you get each update automatically, with nothing to install.",
+    text: "Every release is documented publicly and applied automatically, with nothing to install.",
     /** {since} is filled in from the release notes at build time. */
     countLabel: "releases since {since}",
     cadenceLabel: "typical time between releases",
@@ -69,25 +70,25 @@ export const whyContent = {
   },
 
   stepsTitle: "From first demo to go-live",
-  stepsLead: "You work with the EalSuite team at every step.",
+  stepsLead: "Our team works with you at every step.",
   steps: [
-    { title: "See it with your processes", text: "Book a demo. We tailor it to how your business works and provide pricing for your team." },
-    { title: "Set up and migrate", text: "Our team sets up your company and brings across your data, including opening balances." },
-    { title: "Train your team", text: "Your staff learn EalSuite on the tasks they do every day." },
-    { title: "Keep improving", text: "Get support from the EalSuite team, with new releases about every two weeks." },
+    { title: "See it with your processes", text: "A demo tailored to your business, with pricing for your team." },
+    { title: "Set up and migrate", text: "We set up your company and migrate your data, including opening balances." },
+    { title: "Train your team", text: "Staff learn EalSuite on their everyday tasks." },
+    { title: "Keep improving", text: "Ongoing support from our team, with new releases about every two weeks." },
   ],
 
   customersTitle: "What our customers say",
 
   faqTitle: "Frequently asked questions",
   faqs: [
-    { q: "How does EalSuite handle UAE VAT?", a: "EalSuite produces the UAE VAT 201 report from your transactions, issues tax invoices with your TRN, and supports GCC place-of-supply rules and the Bahrain VAT return." },
-    { q: "Is EalSuite an alternative to Tally?", a: "Yes, for businesses that want accounting together with sales, purchase, inventory, projects and HR in the browser. EalSuite includes Tally-style keyboard shortcuts (in beta) and migration tools for opening balances." },
+    { q: "How does EalSuite handle UAE VAT?", a: "EalSuite produces the VAT 201 report from your transactions and issues tax invoices with your TRN. It also supports GCC place-of-supply rules and the Bahrain VAT return." },
+    { q: "Is EalSuite an alternative to Tally?", a: "Yes, for businesses that want accounting, sales, purchase, inventory, projects and HR in one browser-based system. It includes Tally-style shortcuts (beta) and opening-balance migration." },
     { q: "Who sets up EalSuite?", a: "EalSuite's own team can set up your company, migrate your data and train your staff." },
-    { q: "Does EalSuite have an API?", a: "Yes. The EalSuite API is in beta. Developer documentation is being prepared and will be published on docs.ealsuite.com." },
-    { q: "How is EalSuite priced?", a: "Pricing is based on your users and modules. We provide a quote after a short call to understand your requirements." },
+    { q: "Does EalSuite have an API?", a: "Yes. API v1 covers sales and purchase documents, payments, journals, attachments and lookups, secured by personal access tokens and user permissions. Documentation is at docs.ealsuite.com." },
+    { q: "How is EalSuite priced?", a: "Pricing depends on your users and modules. We quote after a short call about your requirements." },
   ] as Faq[],
-  cta: { title: "See how EalSuite fits your business", text: "Book a demo with your own processes in mind and receive pricing for your team." },
+  cta: { title: "See how EalSuite fits your business", text: "Book a demo built around your processes and get pricing for your team." },
 };
 
 export type WhyContent = typeof whyContent;

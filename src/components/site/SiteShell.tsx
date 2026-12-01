@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { IBM_Plex_Mono, Readex_Pro } from "next/font/google";
+import { Readex_Pro } from "next/font/google";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import PageBackground from "@/components/site/PageBackground";
@@ -12,7 +12,6 @@ import "@/app/(site)/site.css";
 // share a type system that sits well beside the Raleway logo. Variable font: one file covers every weight.
 // IBM Plex Mono stays for figures and document numbers (tabular digits).
 const body = Readex_Pro({ subsets: ["latin"], variable: "--font-body", display: "swap" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
 // The Arabic glyphs are only needed on Arabic text, so they are not preloaded on every page.
 const arabic = Readex_Pro({ subsets: ["arabic"], variable: "--font-arabic", display: "swap", preload: false });
 
@@ -39,7 +38,7 @@ export default function SiteShell({ children, locale = "en" }: { children: React
     company: [{ title: n.groups.company, links: site.company }],
   };
   return (
-    <div className={`site ${body.variable} ${mono.variable} ${arabic.variable}`} lang={htmlLang(locale)} dir={dir(locale)}>
+    <div className={`site ${body.variable} ${arabic.variable}`} lang={htmlLang(locale)} dir={dir(locale)}>
       <PageBackground />
       <a className="skip-link" href="#main">{t.skip}</a>
       <Header locale={locale} panels={panels} t={n} />

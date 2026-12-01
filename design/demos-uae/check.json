@@ -1,0 +1,384 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v1b\"> has data-start=\"14.1333\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v1b",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"14.1333\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v2a\"> has data-start=\"17.1333\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v2a",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"17.1333\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v2b\"> has data-start=\"27.0667\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v2b",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"27.0667\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v3a\"> has data-start=\"30.0667\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v3a",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"30.0667\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v3b\"> has data-start=\"37.9333\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v3b",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"37.9333\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v4a\"> has data-start=\"40.9333\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v4a",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"40.9333\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v4b\"> has data-start=\"46.9667\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v4b",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"46.9667\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v5a\"> has data-start=\"49.9667\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v5a",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"49.9667\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"q2c-v5b\"> has data-start=\"60.1\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#q2c-v5b",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"60.1\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "5 tl.fromTo() calls target \"#q2c-frame\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#q2c-frame",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 14.1333s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\compositions\\q2c.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 66.6,
+    "samples": [
+      3.7,
+      11.1,
+      18.5,
+      25.9,
+      33.3,
+      40.7,
+      48.1,
+      55.5,
+      62.9
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.7,
+      18.5,
+      33.3,
+      48.1,
+      62.9
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 67 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Step 1 of 5\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Step 1 of 5",
+        "selector": "#q2c-s1 > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/q2c.html",
+        "bbox": {
+          "x": 742.81,
+          "y": 120,
+          "width": 116.24,
+          "height": 32
+        },
+        "time": 2.874,
+        "times": [
+          2.874,
+          17.618,
+          30.489,
+          41.359,
+          50.481
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 14.37,
+        "elements": [
+          {
+            "selector": "#q2c-s1 > span:nth-of-type(3)",
+            "text": "Step 1 of 5",
+            "fontPx": 24,
+            "time": 2.874,
+            "seconds": 14.37
+          },
+          {
+            "selector": "#q2c-s2 > span:nth-of-type(3)",
+            "text": "Step 2 of 5",
+            "fontPx": 24,
+            "time": 17.618,
+            "seconds": 12.496
+          },
+          {
+            "selector": "#q2c-s3 > span:nth-of-type(3)",
+            "text": "Step 3 of 5",
+            "fontPx": 24,
+            "time": 30.489,
+            "seconds": 10.496
+          },
+          {
+            "selector": "#q2c-s4 > span:nth-of-type(3)",
+            "text": "Step 4 of 5",
+            "fontPx": 24,
+            "time": 41.359,
+            "seconds": 8.622
+          },
+          {
+            "selector": "#q2c-s5 > span:nth-of-type(3)",
+            "text": "Step 5 of 5",
+            "fontPx": 24,
+            "time": 50.481,
+            "seconds": 12.62
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 533
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "1d0a7512-71ce-43f0-a09c-24b3966fe946",
+    "revision": null,
+    "report": "C:\\Users\\hrudai_04\\Documents\\GitHub Repositories\\ealsuite-website\\design\\demos-uae\\quote-to-cash\\.hyperframes\\artifacts\\checks\\1d0a7512-71ce-43f0-a09c-24b3966fe946.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.9.72",
+    "updateAvailable": false
+  }
+}

@@ -1,0 +1,108 @@
+{
+ "organization": {
+  "Company name": "Waha Crest Building Materials Trading L.L.C.",
+  "Address": "Warehouse 14, Street 18, Al Quoz Industrial Area 3",
+  "City": "Dubai",
+  "State Region": "Dubai",
+  "ZIP": "128457 (PO Box)",
+  "Country": "United Arab Emirates",
+  "Phone": "+971 4 338 6150",
+  "Email": "accounts@wahacrest.ae",
+  "Website": "www.wahacrest.ae",
+  "TRN": "100482735900003 (already set)",
+  "Arabic name (secondary language)": "واحة كرست لتجارة مواد البناء ش.ذ.م.م"
+ },
+ "branch_name": "Waha Crest - Dubai HO",
+ "warehouses": [
+  {
+   "rename": "Default",
+   "to": "Al Quoz Main Store",
+   "address": "Warehouse 14, Street 18, Al Quoz Industrial Area 3, Dubai",
+   "default": true
+  },
+  {
+   "rename": "TEST Warehouse Jebel Ali",
+   "to": "DIP Warehouse",
+   "address": "Warehouse B-07, Dubai Investments Park 2, Dubai"
+  },
+  {
+   "new": "Sharjah Store",
+   "address": "Plot 118, Industrial Area 13, Sharjah"
+  }
+ ],
+ "bank_accounts": [
+  {
+   "rename": "TEST Bank - Emirates NBD Current",
+   "to": "Emirates NBD - Current A/C",
+   "account_number": "1015 482736 01",
+   "type": "Bank Accounts",
+   "contact_person": "Relationship Manager, Al Quoz branch"
+  },
+  {
+   "new": "Mashreq - Current A/C",
+   "account_number": "0190 2274 5512",
+   "type": "Bank Accounts"
+  }
+ ],
+ "cheque_books": [
+  {
+   "account": "Emirates NBD - Current A/C",
+   "book": "ENBD-CB-07",
+   "from": 100100,
+   "to": 100999
+  }
+ ],
+ "item_groups": [
+  "Electrical",
+  "HVAC",
+  "Paints",
+  "Plumbing",
+  "Services",
+  "Tiles",
+  "Tools"
+ ],
+ "units": [
+  "Bag",
+  "Box",
+  "Can",
+  "Cylinder",
+  "Day",
+  "Drum",
+  "Length",
+  "Mtr",
+  "Pail",
+  "Pair",
+  "Pcs",
+  "Roll",
+  "Set",
+  "Sheet",
+  "Sqm",
+  "Trip",
+  "Visit"
+ ],
+ "series_next_numbers": {
+  "Invoice INV-": 1184,
+  "Quote QUOTE-": 642,
+  "Sales Order SO-": 418,
+  "Delivery Note DC-": 905,
+  "Customer Payment REC-": 1361,
+  "Credit Note CN-": 57,
+  "Retail Invoice RINV-": 233,
+  "Purchase Order PO-": 512,
+  "Purchase Receipt PR-": 498,
+  "Purchase Bill PB-": 731,
+  "Debit Note DN-": 19,
+  "Supplier Payment PAY-": 688,
+  "Expense EXP-": 2214,
+  "Customer CUS-": 211,
+  "Supplier SUP-": 87,
+  "Lead LEAD-": 340,
+  "Project PRJ-": 46
+ },
+ "hr_organisation": {
+  "note": "Leave empty (WPS); never generate WPS files"
+ },
+ "employee_master_lists": "Nationality only offers India / Pakistan / Nepal; the employee list sticks to those.",
+ "logo": "design/erp-capture/seed/uae/logo.png (to be made)",
+ "cleanup_first": "Delete or cancel all TEST records from reports/uae-map.md §9 before entering data, so lists and reports only show Waha Crest data."
+}

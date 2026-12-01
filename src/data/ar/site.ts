@@ -5,7 +5,7 @@ import type { Link } from "../site";
 export const startPoints: { title: string; text: string; href: string }[] = [
   {
     "title": "الانتقال من Tally أو جداول البيانات",
-    "text": "استورد بياناتك الحالية واحتفظ باختصارات مشابهة لـ Tally.",
+    "text": "انقل بياناتك واحتفظ باختصارات مشابهة لـ Tally.",
     "href": "/erp-software-for-smes-in-uae/"
   },
   {
@@ -20,7 +20,7 @@ export const startPoints: { title: string; text: string; href: string }[] = [
   },
   {
     "title": "فوترة المشاريع وضبط التكاليف",
-    "text": "للمقاولين وشركات الخدمات التي تعمل بنظام المشاريع.",
+    "text": "للمقاولين وشركات الخدمات القائمة على المشاريع.",
     "href": "/professional-services-erp-uae/"
   }
 ];
@@ -66,7 +66,7 @@ export const industries: (Link & { flow: string[] })[] = [
     "note": "قوائم المواد والإنتاج",
     "flow": [
       "المواد الخام",
-      "BOM",
+      "قائمة المواد",
       "الإنتاج",
       "المنتجات التامة"
     ]
@@ -78,7 +78,7 @@ export const industries: (Link & { flow: string[] })[] = [
     "flow": [
       "المقترح",
       "المشروع",
-      "سجل الدوام",
+      "سجل ساعات العمل",
       "الفاتورة"
     ]
   },
@@ -107,7 +107,7 @@ export const industries: (Link & { flow: string[] })[] = [
   {
     "label": "التجزئة",
     "href": "/erp-for-retail-uae/",
-    "note": "مبيعات نقاط البيع والمخزون والضريبة",
+    "note": "مبيعات نقاط البيع والمخزون وضريبة القيمة المضافة",
     "flow": [
       "الشراء",
       "المخزون",
@@ -129,7 +129,7 @@ export const industries: (Link & { flow: string[] })[] = [
   {
     "label": "العقارات",
     "href": "/real-estate/",
-    "note": "الوحدات وعقود الإيجار والإيجارات",
+    "note": "الوحدات وعقود الإيجار وقيم الإيجار",
     "flow": [
       "الوحدة",
       "عقد الإيجار",
@@ -148,7 +148,7 @@ export const products: Link[] = [
   {
     "label": "المشتريات",
     "href": "/features/#purchase",
-    "note": "أوامر الشراء والاستلام والفواتير"
+    "note": "أوامر الشراء والاستلام وفواتير الموردين"
   },
   {
     "label": "المخزون",
@@ -163,12 +163,12 @@ export const products: Link[] = [
   {
     "label": "العملاء المحتملون",
     "href": "/features/#sales",
-    "note": "مسار المبيعات وتتبع المتابعات"
+    "note": "مسار المبيعات والمتابعات"
   },
   {
     "label": "التقارير",
     "href": "/features/#reports",
-    "note": "لوحات معلومات وتقارير لحظية"
+    "note": "لوحات معلومات وتقارير مباشرة"
   },
   {
     "label": "واجهة API والتكاملات",
@@ -204,6 +204,12 @@ export const forCustomers: Link[] = [
     "external": true
   },
   {
+    "label": "توثيق API",
+    "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+    "note": "اربط أنظمتك بـ EalSuite",
+    "external": true
+  },
+  {
     "label": "الدعم",
     "href": "/support/",
     "note": "تواصل مع فريق الدعم"
@@ -221,31 +227,31 @@ export const company: Link[] = [
   }
 ];
 
-/** Addresses stay in English (postal addresses). Translate city, country and name. */
+/** Office addresses in Arabic; building and company names stay in Latin script. */
 export const offices: { city: string; country: string; name: string; address: string }[] = [
   {
     "city": "دبي",
     "country": "الإمارات العربية المتحدة",
     "name": "Eallisto General Trading L.L.C",
-    "address": "YZ Building, Office B-307, Al Goze Third, Dubai"
+    "address": "مبنى YZ، مكتب B-307، القوز الثالثة، دبي"
   },
   {
     "city": "كوجيكود",
     "country": "الهند",
     "name": "المكتب الرئيسي",
-    "address": "Door No. 2610, 6th Floor, Tower 2, HiLITE Business Park, HiLITE City, NH 66 Bypass, Thondayad, Kozhikode, Kerala 673014"
+    "address": "باب رقم 2610، الطابق السادس، البرج 2، مجمّع HiLITE للأعمال، مدينة HiLITE، الطريق الالتفافي NH 66، ثوندايد، كوجيكود، ولاية كيرالا 673014"
   },
   {
     "city": "بنغالورو",
     "country": "الهند",
     "name": "المبيعات والعمليات",
-    "address": "WeWork Latitude, 9th Floor, RMZ Latitude Commercial, Bellary Road, Hebbal, Bengaluru, Karnataka 560024"
+    "address": "WeWork Latitude، الطابق التاسع، RMZ Latitude Commercial، طريق بيلاري، هيبال، بنغالورو، ولاية كارناتاكا 560024"
   },
   {
     "city": "بنغالورو",
     "country": "الهند",
     "name": "مكتب كارناتاكا",
-    "address": "No. 15B, Ground Floor, Mamdev Mansion, 18th Cross, Amruthahalli Main Road, Bengaluru, Karnataka 560092"
+    "address": "رقم 15B، الطابق الأرضي، Mamdev Mansion، الشارع الفرعي 18، طريق أمروثاهالي الرئيسي، بنغالورو، ولاية كارناتاكا 560092"
   }
 ];
 
@@ -275,3 +281,25 @@ export const metrics: { value: string; label: string }[] = [
     "label": "بيانات مُدارة"
   }
 ];
+
+/**
+ * Arabic translations of the customer quotes, shown on Arabic pages with the verbatim English original
+ * beneath. `match` is the opening of the English quote (the same quotes appear on several pages).
+ */
+export const quoteTranslations: { match: string; quote: string }[] = [
+  {
+    match: "It seems crazy to imagine",
+    quote: "يبدو من الغريب اليوم أن نتذكر قائمة المهام الطويلة التي كانت أمامنا قبل EalSuite. بفضل المنصة رفعنا كفاءتنا بنسبة 70%. أصبحوا شريكنا في توسيع أعمالنا وتحقيق نتائج أسرع.",
+  },
+  {
+    match: "Thanks to EalSuite, who helps us",
+    quote: "شكرًا لـ EalSuite الذي يساعدنا على التنفيذ وكسب العملاء دون إرسال مهندسين إلى الموقع. تتيح لنا ميزة المشاريع تقديم إدارة بمستوى المؤسسات الكبيرة، وهذا ما يميّزنا ويساعدنا على كسب المزيد من الأعمال.",
+  },
+  {
+    match: "I learned with EalSuite",
+    quote: "تعلّمت مع EalSuite كيف أحتضن النجاح في كل خطوة. يعمل المنتج دون أي أخطاء، والدعم ممتاز. نحصل منهم على خدمة جيدة جدًا.",
+  },
+];
+
+/** Labels around translated quotes. */
+export const quoteLabels = { original: "النص الأصلي بالإنجليزية", role: { "Managing Director": "المدير العام" } as Record<string, string>, metric: { "higher efficiency": "زيادة في الكفاءة" } as Record<string, string> };

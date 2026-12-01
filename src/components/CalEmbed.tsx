@@ -45,7 +45,9 @@ export default function CalEmbed() {
     // After a successful booking, take the visitor to our own confirmation page.
     // (cal.com fires the newer "bookingSuccessfulV2" and the older "bookingSuccessful"; handle both once.)
     let sent = false;
-    const toConfirmation = () => { if (sent) return; sent = true; window.location.assign("/confirmation/"); };
+    // Arabic pages go to the Arabic confirmation page.
+    const confirmation = location.pathname === "/ar" || location.pathname.startsWith("/ar/") ? "/ar/confirmation/" : "/confirmation/";
+    const toConfirmation = () => { if (sent) return; sent = true; window.location.assign(confirmation); };
     Cal.ns.enquiry("on", { action: "bookingSuccessfulV2", callback: toConfirmation });
     Cal.ns.enquiry("on", { action: "bookingSuccessful", callback: toConfirmation });
   }, []);

@@ -14,6 +14,8 @@
   --c-peach: #ffefe4;
   --c-teal: #0ea09e;
   --c-teal-light: #5fd4d1;
+  --c-green: #48a09e;        /* the logo teal-green: primary buttons */
+  --c-green-dark: #3a8886;
   --c-alt: #faf8f6;
 
   --w-page: 1200px;
@@ -34,11 +36,13 @@ body {
 .site {
   --f-display: var(--font-body), "Segoe UI", system-ui, sans-serif;
   --f-body: var(--font-body), "Segoe UI", system-ui, sans-serif;
-  --f-mono: var(--font-mono), ui-monospace, Consolas, monospace;
+  --f-mono: var(--font-body), "Segoe UI", system-ui, sans-serif;   /* figures: the body face, tabular digits (below) */
   --f-arabic: var(--font-arabic), "Segoe UI", Tahoma, sans-serif;
   font: 400 16px/1.6 var(--f-body);
 }
 img, svg, video, canvas { display: block; max-width: 100%; }
+/* Even-width digits wherever figures are set (numbers, amounts, document numbers). */
+.site :where(td, dd, time, [class*="No"], [class*="num"], [class*="length"], [class*="time"]) { font-variant-numeric: tabular-nums; }
 a { color: inherit; }
 button { font: inherit; color: inherit; }
 h1, h2, h3, h4 { font-family: var(--f-display); color: var(--c-ink); margin: 0; line-height: 1.08; letter-spacing: -.025em; text-wrap: balance; }

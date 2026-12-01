@@ -1,0 +1,1478 @@
+[
+ {
+  "id": "lead-0841",
+  "kind": "lead",
+  "date": "01/08/2026",
+  "lead": "Naveen Reddy (Granite Gate Contracting L.L.C.)",
+  "lead_details": {
+   "Name": "Naveen Reddy",
+   "Company": "Granite Gate Contracting L.L.C.",
+   "Stage": "Demo",
+   "Designation": "Purchase Manager",
+   "Email": "naveen@granitegate.ae",
+   "Phone": "+971 50 810 7995",
+   "Source": "Customer Event",
+   "Industry": "Construction",
+   "City": "Dubai",
+   "State Region": "Dubai",
+   "Country": "United Arab Emirates",
+   "Notes": "Requested catalogue and price list",
+   "Created (enter on this date)": "2026-08-01",
+   "Final status (note only)": "Open"
+  }
+ },
+ {
+  "id": "payroll_cycle-0868",
+  "kind": "payroll_cycle",
+  "date": "01/08/2026",
+  "start": "2026-08-01",
+  "end": "2026-08-31",
+  "category": "A",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "payroll_cycle-0869",
+  "kind": "payroll_cycle",
+  "date": "01/08/2026",
+  "start": "2026-08-01",
+  "end": "2026-08-31",
+  "category": "B",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "payroll_cycle-0870",
+  "kind": "payroll_cycle",
+  "date": "01/08/2026",
+  "start": "2026-08-01",
+  "end": "2026-08-31",
+  "category": "C1",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "payroll_cycle-0871",
+  "kind": "payroll_cycle",
+  "date": "01/08/2026",
+  "start": "2026-08-01",
+  "end": "2026-08-31",
+  "category": "C2",
+  "actions": [
+   "EARNING",
+   "DEDUCTION",
+   "NET SALARY"
+  ],
+  "note": "Never GENERATE WPS"
+ },
+ {
+  "id": "quote-0347",
+  "kind": "quote",
+  "date": "01/08/2026",
+  "customer": "Fujairah Seaview Contracting L.L.C.",
+  "lines": [
+   {
+    "item": "Hilti TE 30-A36 Cordless Rotary Hammer",
+    "qty": 4,
+    "price": 2950.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   },
+   {
+    "item": "National Paints Emulsion White 18L",
+    "qty": 103,
+    "price": 155.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ducab 4C x 16 sq.mm XLPE/SWA Armoured Cable",
+    "qty": 770,
+    "price": 52.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Compact Wall-Hung WC",
+    "qty": 83,
+    "price": 395.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Pegler Gate Valve 1 inch Bronze",
+    "qty": 620,
+    "price": 68.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Accepted",
+  "expiry": "31/08/2026",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "title": "Supply of Hilti materials"
+ },
+ {
+  "id": "appointment-0837",
+  "kind": "appointment",
+  "date": "03/08/2026",
+  "lead": "Javed Akhtar (Stonebridge MEP Contracting L.L.C.)",
+  "time": "10:00",
+  "status": "Completed",
+  "feedback": "Met at site, shared product samples"
+ },
+ {
+  "id": "delivery_note-0354",
+  "kind": "delivery_note",
+  "date": "03/08/2026",
+  "convert_from": "sales_order-0353",
+  "customer": "Qasr Al Nakhla Building Contracting L.L.C.",
+  "status": "Delivered",
+  "challan_type": "Others"
+ },
+ {
+  "id": "invoice-0355",
+  "kind": "invoice",
+  "date": "03/08/2026",
+  "convert_from": "delivery_note-0354",
+  "customer": "Qasr Al Nakhla Building Contracting L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 45",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "LPO-8724",
+  "subtotal": 97436.75,
+  "vat": 4871.84,
+  "total": 102308.59
+ },
+ {
+  "id": "quote-0356",
+  "kind": "quote",
+  "date": "03/08/2026",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "lines": [
+   {
+    "item": "Schneider Electric Acti9 Distribution Board 12-Way",
+    "qty": 90,
+    "price": 335.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   },
+   {
+    "item": "Paint Roller 9 inch with Frame",
+    "qty": 3570,
+    "price": 13.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Accepted",
+  "expiry": "02/09/2026",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "title": "Supply of Schneider materials"
+ },
+ {
+  "id": "retail_invoice-0366",
+  "kind": "retail_invoice",
+  "date": "03/08/2026",
+  "customer_name": "Karim Handyman Services",
+  "phone": "+971 55 718 5352",
+  "lines": [
+   {
+    "item": "PPR Pipe PN20 25mm x 4m",
+    "qty": 1,
+    "price": 14.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Compact Wall-Hung WC",
+    "qty": 8,
+    "price": 395.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "total": 3332.7,
+  "payment": {
+   "account": "Emirates NBD - Current A/C",
+   "method": "Cash"
+  }
+ },
+ {
+  "id": "cheque_action-0647",
+  "kind": "cheque_action",
+  "date": "04/08/2026",
+  "cheque_of": "customer_payment-0646",
+  "action": "Mark as Cleared",
+  "clearing_date": "04/08/2026"
+ },
+ {
+  "id": "customer_payment-0619",
+  "kind": "customer_payment",
+  "date": "04/08/2026",
+  "customer": "Orchid Line Technical Services L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 18073.86,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "invoice-0205"
+  ],
+  "narration": "Payment invoice-0205",
+  "reference": "FT2189202854"
+ },
+ {
+  "id": "supplier_payment-0746",
+  "kind": "supplier_payment",
+  "date": "04/08/2026",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 193011.0,
+  "method": "Cheque",
+  "cheque_date": "27/08/2026",
+  "allocate": [
+   "purchase_bill-0320"
+  ],
+  "narration": "PDC issued against purchase_bill-0320"
+ },
+ {
+  "id": "expense-0385",
+  "kind": "expense",
+  "date": "05/08/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Electricity",
+  "amount": 6991.42,
+  "narration": "DEWA bill - Al Quoz showroom & store, August",
+  "payee": "Dubai Electricity & Water Authority (DEWA)",
+  "method": "Electronic Transfer",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "lead-0843",
+  "kind": "lead",
+  "date": "05/08/2026",
+  "lead": "Huda Al Marri (Al Marri Residential Towers)",
+  "lead_details": {
+   "Name": "Huda Al Marri",
+   "Company": "Al Marri Residential Towers",
+   "Stage": "Quote",
+   "Designation": "Building Manager",
+   "Email": "huda@almarri.ae",
+   "Phone": "+971 56 712 6874",
+   "Source": "Advertisement",
+   "Industry": "Transportation",
+   "City": "Dubai",
+   "State Region": "Dubai",
+   "Country": "United Arab Emirates",
+   "Notes": "Follow up after site visit",
+   "Created (enter on this date)": "2026-08-05",
+   "Final status (note only)": "Open"
+  }
+ },
+ {
+  "id": "lead_quote-0838",
+  "kind": "lead_quote",
+  "date": "05/08/2026",
+  "lead": "Javed Akhtar (Stonebridge MEP Contracting L.L.C.)",
+  "lines": [
+   {
+    "item": "Armaflex Insulation Tube 3/8 inch x 2m",
+    "qty": 27,
+    "price": 11.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Floor Drain Stainless Steel 150mm",
+    "qty": 8,
+    "price": 35.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Easy9 RCCB 2P 40A 30mA",
+    "qty": 19,
+    "price": 110.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ariston Pro1 Eco Water Heater 80L",
+    "qty": 2,
+    "price": 795.0,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Accepted"
+ },
+ {
+  "id": "purchase_order-0369",
+  "kind": "purchase_order",
+  "date": "05/08/2026",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "lines": [
+   {
+    "item": "Ducab 2.5 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 739,
+    "price": 118.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ducab 4 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 232,
+    "price": 185.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 45"
+ },
+ {
+  "id": "purchase_order-0372",
+  "kind": "purchase_order",
+  "date": "05/08/2026",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "lines": [
+   {
+    "item": "PPR Pipe PN20 32mm x 4m",
+    "qty": 3580,
+    "price": 15.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Pegler Gate Valve 1 inch Bronze",
+    "qty": 1380,
+    "price": 46.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Floor Drain Stainless Steel 150mm",
+    "qty": 1430,
+    "price": 22.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 30"
+ },
+ {
+  "id": "purchase_order-0375",
+  "kind": "purchase_order",
+  "date": "05/08/2026",
+  "supplier": "Coolfront HVAC Supplies L.L.C.",
+  "lines": [
+   {
+    "item": "Armaflex Insulation Tube 3/8 inch x 2m",
+    "qty": 3560,
+    "price": 7.5,
+    "tax": "VAT"
+   },
+   {
+    "item": "R410A Refrigerant 11.3kg Cylinder",
+    "qty": 209,
+    "price": 310.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 60"
+ },
+ {
+  "id": "purchase_order-0378",
+  "kind": "purchase_order",
+  "date": "05/08/2026",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "lines": [
+   {
+    "item": "Fosroc Nitobond SBR 20L",
+    "qty": 164,
+    "price": 175.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Paint Roller 9 inch with Frame",
+    "qty": 6245,
+    "price": 8.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 30"
+ },
+ {
+  "id": "purchase_order-0381",
+  "kind": "purchase_order",
+  "date": "05/08/2026",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "lines": [
+   {
+    "item": "Expansion Anchor Bolt M12x100 (Box of 50)",
+    "qty": 780,
+    "price": 48.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Safety Helmet with Chin Strap EN397",
+    "qty": 3155,
+    "price": 14.0,
+    "tax": "VAT"
+   }
+  ],
+  "payment_terms": "Net 30"
+ },
+ {
+  "id": "quote-0341",
+  "kind": "quote",
+  "date": "05/08/2026",
+  "customer": "Tamr Electromechanical Works L.L.C.",
+  "lines": [
+   {
+    "item": "R410A Refrigerant 11.3kg Cylinder",
+    "qty": 23,
+    "price": 420.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Washbasin 55cm with Pedestal",
+    "qty": 123,
+    "price": 205.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Pegler Gate Valve 1 inch Bronze",
+    "qty": 220,
+    "price": 68.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Midea 2.0 Ton Split AC Unit",
+    "qty": 2,
+    "price": 2450.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Hilti HUS3-H 10x80 Screw Anchor (Box of 50)",
+    "qty": 217,
+    "price": 155.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "Armaflex Insulation Tube 3/8 inch x 2m",
+    "qty": 2020,
+    "price": 11.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Accepted",
+  "expiry": "04/09/2026",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "title": "Supply of R410A materials"
+ },
+ {
+  "id": "retail_invoice-0365",
+  "kind": "retail_invoice",
+  "date": "05/08/2026",
+  "customer_name": "Al Wasl villa",
+  "phone": "+971 52 755 9040",
+  "lines": [
+   {
+    "item": "Tile Adhesive C2TE 25kg",
+    "qty": 3,
+    "price": 30.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Wall Tile 30x60 White Gloss",
+    "qty": 1,
+    "price": 36.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "total": 132.3,
+  "payment": {
+   "account": "Petty Cash",
+   "method": "Debit Card"
+  }
+ },
+ {
+  "id": "appointment-0842",
+  "kind": "appointment",
+  "date": "06/08/2026",
+  "lead": "Naveen Reddy (Granite Gate Contracting L.L.C.)",
+  "time": "15:30",
+  "status": "Completed",
+  "feedback": "Met at site, shared product samples"
+ },
+ {
+  "id": "customer_payment-0656",
+  "kind": "customer_payment",
+  "date": "06/08/2026",
+  "customer": "Northgate MEP Contracting L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 47633.88,
+  "method": "Cheque",
+  "cheque_number": "190300",
+  "cheque_date": "19/09/2026",
+  "allocate": [
+   "invoice-0314"
+  ],
+  "narration": "PDC received against invoice-0314",
+  "bank_of_cheque": "CBD"
+ },
+ {
+  "id": "expense-0391",
+  "kind": "expense",
+  "date": "06/08/2026",
+  "account": "Petty Cash",
+  "category": "Stationary Expense",
+  "amount": 451.05,
+  "narration": "Stationery & printer toner",
+  "payee": "Office stationery",
+  "method": "Cash",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "expense-0386",
+  "kind": "expense",
+  "date": "07/08/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Electricity",
+  "amount": 1417.64,
+  "narration": "SEWA bill - Sharjah store",
+  "payee": "Sharjah Electricity, Water & Gas Authority (SEWA)",
+  "method": "Electronic Transfer",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Sharjah"
+ },
+ {
+  "id": "invoice-0364",
+  "kind": "invoice",
+  "date": "07/08/2026",
+  "convert_from": null,
+  "customer": "Sandstone Interiors L.L.C.",
+  "lines": [
+   {
+    "item": "MK Electric 13A Twin Switched Socket",
+    "qty": 290,
+    "price": 28.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Fosroc Nitobond SBR 20L",
+    "qty": 69,
+    "price": 230.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "",
+  "subtotal": 23990.0,
+  "vat": 1199.5,
+  "total": 25189.5
+ },
+ {
+  "id": "sales_order-0348",
+  "kind": "sales_order",
+  "date": "07/08/2026",
+  "convert_from": "quote-0347",
+  "customer": "Fujairah Seaview Contracting L.L.C.",
+  "shipment_date": "18/08/2026",
+  "sales_person": "Usman Tariq",
+  "project": null
+ },
+ {
+  "id": "customer_payment-0645",
+  "kind": "customer_payment",
+  "date": "08/08/2026",
+  "customer": "Coral Reef Hospitality Services L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 14815.5,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "invoice-0311"
+  ],
+  "narration": "Payment invoice-0311",
+  "reference": "FT2603599725"
+ },
+ {
+  "id": "cheque_action-0642",
+  "kind": "cheque_action",
+  "date": "10/08/2026",
+  "cheque_of": "customer_payment-0641",
+  "action": "Mark as Cleared",
+  "clearing_date": "10/08/2026"
+ },
+ {
+  "id": "expense-0387",
+  "kind": "expense",
+  "date": "10/08/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Printing Expense",
+  "amount": 1172.94,
+  "narration": "du business lines & internet",
+  "payee": "du (Emirates Integrated Telecommunications)",
+  "method": "Electronic Transfer",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "expense-0390",
+  "kind": "expense",
+  "date": "10/08/2026",
+  "account": "Petty Cash",
+  "category": "Food & Beverages",
+  "amount": 489.43,
+  "narration": "Pantry supplies",
+  "payee": "Union Coop",
+  "method": "Cash",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "invoice-0351",
+  "kind": "invoice",
+  "date": "10/08/2026",
+  "convert_from": null,
+  "customer": "Al Fajer Bluewater Contracting L.L.C.",
+  "lines": [
+   {
+    "item": "PPR Pipe PN20 32mm x 4m",
+    "qty": 1970,
+    "price": 22.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   },
+   {
+    "item": "Expansion Anchor Bolt M12x100 (Box of 50)",
+    "qty": 420,
+    "price": 70.0,
+    "discount_pct": 3,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Washbasin 55cm with Pedestal",
+    "qty": 178,
+    "price": 205.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "extra_charges": [
+   {
+    "category": "Freight Charges Income",
+    "amount": 350.0
+   }
+  ],
+  "payment_terms": "Net 60",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "LPO-3097",
+  "subtotal": 106531.0,
+  "vat": 5326.55,
+  "total": 111857.55
+ },
+ {
+  "id": "purchase_bill-0377",
+  "kind": "purchase_bill",
+  "date": "10/08/2026",
+  "convert_from": "purchase_receipt-0376",
+  "supplier": "Coolfront HVAC Supplies L.L.C.",
+  "bill_number": "COO-INV-58594",
+  "payment_terms": "Net 60",
+  "subtotal": 91490.0,
+  "vat": 4574.5,
+  "total": 96064.5
+ },
+ {
+  "id": "purchase_bill-0383",
+  "kind": "purchase_bill",
+  "date": "10/08/2026",
+  "convert_from": "purchase_receipt-0382",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "bill_number": "FIX-INV-29209",
+  "payment_terms": "Net 30",
+  "subtotal": 81610.0,
+  "vat": 4080.5,
+  "total": 85690.5
+ },
+ {
+  "id": "purchase_receipt-0376",
+  "kind": "purchase_receipt",
+  "date": "10/08/2026",
+  "convert_from": "purchase_order-0375",
+  "supplier": "Coolfront HVAC Supplies L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "purchase_receipt-0382",
+  "kind": "purchase_receipt",
+  "date": "10/08/2026",
+  "convert_from": "purchase_order-0381",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "sales_order-0357",
+  "kind": "sales_order",
+  "date": "10/08/2026",
+  "convert_from": "quote-0356",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "shipment_date": "19/08/2026",
+  "sales_person": "Faisal Rahman",
+  "project": null
+ },
+ {
+  "id": "warehouse_transfer-0396",
+  "kind": "warehouse_transfer",
+  "date": "10/08/2026",
+  "warehouse_out": "DIP Warehouse",
+  "warehouse_in": "Al Quoz Main Store",
+  "lines": [
+   {
+    "item": "Tile Adhesive C2TE 25kg",
+    "qty": 264
+   },
+   {
+    "item": "PVC Conduit 20mm x 3m Heavy Gauge",
+    "qty": 1485
+   },
+   {
+    "item": "Gree 1.5 Ton Split AC Unit",
+    "qty": 18
+   }
+  ],
+  "narration": "Weekly replenishment of showroom / branch stock"
+ },
+ {
+  "id": "purchase_bill-0380",
+  "kind": "purchase_bill",
+  "date": "11/08/2026",
+  "convert_from": "purchase_receipt-0379",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "bill_number": "BLU-INV-80437",
+  "payment_terms": "Net 30",
+  "subtotal": 78660.0,
+  "vat": 3933.0,
+  "total": 82593.0
+ },
+ {
+  "id": "purchase_receipt-0379",
+  "kind": "purchase_receipt",
+  "date": "11/08/2026",
+  "convert_from": "purchase_order-0378",
+  "supplier": "Bluecoast Paints Distribution L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "sales_order-0342",
+  "kind": "sales_order",
+  "date": "11/08/2026",
+  "convert_from": "quote-0341",
+  "customer": "Tamr Electromechanical Works L.L.C.",
+  "shipment_date": "24/08/2026",
+  "sales_person": "Usman Tariq",
+  "project": null
+ },
+ {
+  "id": "purchase_bill-0374",
+  "kind": "purchase_bill",
+  "date": "12/08/2026",
+  "convert_from": "purchase_receipt-0373",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "bill_number": "SAH-INV-16100",
+  "payment_terms": "Net 30",
+  "subtotal": 148640.0,
+  "vat": 7432.0,
+  "total": 156072.0
+ },
+ {
+  "id": "purchase_receipt-0373",
+  "kind": "purchase_receipt",
+  "date": "12/08/2026",
+  "convert_from": "purchase_order-0372",
+  "supplier": "Sahel Pipe & Fittings Trading L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "customer_payment-0652",
+  "kind": "customer_payment",
+  "date": "13/08/2026",
+  "customer": "Mirage Fitout & Joinery L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 98789.67,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "invoice-0305"
+  ],
+  "narration": "Payment invoice-0305",
+  "reference": "FT1934415732"
+ },
+ {
+  "id": "customer_payment-0658",
+  "kind": "customer_payment",
+  "date": "13/08/2026",
+  "customer": "Qasr Al Nakhla Building Contracting L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 102308.59,
+  "method": "Cheque",
+  "cheque_number": "546566",
+  "cheque_date": "17/09/2026",
+  "allocate": [
+   "invoice-0355"
+  ],
+  "narration": "PDC received against invoice-0355",
+  "bank_of_cheque": "RAKBANK"
+ },
+ {
+  "id": "expense-0393",
+  "kind": "expense",
+  "date": "13/08/2026",
+  "account": "Mashreq - Current A/C",
+  "category": "Maintenance Expense",
+  "amount": 2619.67,
+  "narration": "Vehicle service - delivery fleet",
+  "payee": "Al Tayer Motors service centre",
+  "method": "Credit Card",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "purchase_bill-0371",
+  "kind": "purchase_bill",
+  "date": "13/08/2026",
+  "convert_from": "purchase_receipt-0370",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "bill_number": "GUL-INV-24226",
+  "payment_terms": "Net 45",
+  "subtotal": 130122.0,
+  "vat": 6506.1,
+  "total": 136628.1
+ },
+ {
+  "id": "purchase_receipt-0370",
+  "kind": "purchase_receipt",
+  "date": "13/08/2026",
+  "convert_from": "purchase_order-0369",
+  "supplier": "Gulf Volt Electrical Distribution L.L.C.",
+  "status": "Received"
+ },
+ {
+  "id": "supplier_payment-0748",
+  "kind": "supplier_payment",
+  "date": "13/08/2026",
+  "supplier": "Fixline Tools & Fasteners Trading L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 69772.5,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "purchase_bill-0323"
+  ],
+  "narration": "Payment purchase_bill-0323",
+  "reference": "FT9644561969"
+ },
+ {
+  "id": "appointment-0844",
+  "kind": "appointment",
+  "date": "14/08/2026",
+  "lead": "Huda Al Marri (Al Marri Residential Towers)",
+  "time": "10:00",
+  "status": "Completed",
+  "feedback": "Met at site, shared product samples"
+ },
+ {
+  "id": "cheque_action-0629",
+  "kind": "cheque_action",
+  "date": "14/08/2026",
+  "cheque_of": "customer_payment-0628",
+  "action": "Mark as Cleared",
+  "clearing_date": "14/08/2026"
+ },
+ {
+  "id": "lead_convert-0839",
+  "kind": "lead_convert",
+  "date": "14/08/2026",
+  "lead": "Javed Akhtar (Stonebridge MEP Contracting L.L.C.)",
+  "quote_conversion": "Last Revised Quote",
+  "note": "Creates the customer + an accepted sales quote; then fill in customer TRN, Place of Supply, terms (see leads.csv)"
+ },
+ {
+  "id": "cheque_action-0636",
+  "kind": "cheque_action",
+  "date": "15/08/2026",
+  "cheque_of": "customer_payment-0635",
+  "action": "Mark as Cleared",
+  "clearing_date": "15/08/2026"
+ },
+ {
+  "id": "quote-0360",
+  "kind": "quote",
+  "date": "15/08/2026",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "lines": [
+   {
+    "item": "Safety Helmet with Chin Strap EN397",
+    "qty": 970,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Easy9 RCCB 2P 40A 30mA",
+    "qty": 170,
+    "price": 110.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Philips LED Downlight 12W",
+    "qty": 690,
+    "price": 36.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Floor Drain Stainless Steel 150mm",
+    "qty": 930,
+    "price": 35.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ariston Pro1 Eco Water Heater 80L",
+    "qty": 20,
+    "price": 795.0,
+    "discount_pct": 5,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Accepted",
+  "expiry": "14/09/2026",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "title": "Supply of Safety materials"
+ },
+ {
+  "id": "cheque_action-0651",
+  "kind": "cheque_action",
+  "date": "17/08/2026",
+  "cheque_of": "customer_payment-0650",
+  "action": "Mark as Cleared",
+  "clearing_date": "17/08/2026"
+ },
+ {
+  "id": "debit_note-0782",
+  "kind": "debit_note",
+  "date": "17/08/2026",
+  "supplier": "Coolfront HVAC Supplies L.L.C.",
+  "reference_bill": "purchase_bill-0377",
+  "lines": [
+   {
+    "item": "Gree 1.5 Ton Split AC Unit",
+    "qty": 2,
+    "price": 1480.0,
+    "tax": "VAT"
+   }
+  ],
+  "title": "Faulty compressors returned to supplier"
+ },
+ {
+  "id": "retail_invoice-0367",
+  "kind": "retail_invoice",
+  "date": "17/08/2026",
+  "customer_name": "Al Wasl villa",
+  "phone": "+971 52 233 2466",
+  "lines": [
+   {
+    "item": "RAK Ceramics Wall Tile 30x60 White Gloss",
+    "qty": 3,
+    "price": 36.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Philips LED Downlight 12W",
+    "qty": 2,
+    "price": 36.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "total": 189.0,
+  "payment": {
+   "account": "Emirates NBD - Current A/C",
+   "method": "Debit Card"
+  }
+ },
+ {
+  "id": "delivery_note-0349",
+  "kind": "delivery_note",
+  "date": "18/08/2026",
+  "convert_from": "sales_order-0348",
+  "customer": "Fujairah Seaview Contracting L.L.C.",
+  "status": "Delivered",
+  "challan_type": "Others"
+ },
+ {
+  "id": "expense-0389",
+  "kind": "expense",
+  "date": "18/08/2026",
+  "account": "Mashreq - Current A/C",
+  "category": "Advertisement Expense",
+  "amount": 1500.0,
+  "narration": "Google Ads - building materials campaign",
+  "payee": "Google Ads",
+  "method": "Credit Card",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "invoice-0350",
+  "kind": "invoice",
+  "date": "18/08/2026",
+  "convert_from": "delivery_note-0349",
+  "customer": "Fujairah Seaview Contracting L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 45",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "LPO-7701",
+  "subtotal": 140378.2,
+  "vat": 7018.91,
+  "total": 147397.11
+ },
+ {
+  "id": "delivery_note-0358",
+  "kind": "delivery_note",
+  "date": "19/08/2026",
+  "convert_from": "sales_order-0357",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "status": "Delivered",
+  "challan_type": "Others"
+ },
+ {
+  "id": "invoice-0359",
+  "kind": "invoice",
+  "date": "19/08/2026",
+  "convert_from": "delivery_note-0358",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 60",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "reference": "LPO-4693",
+  "subtotal": 72732.0,
+  "vat": 3636.6,
+  "total": 76368.6
+ },
+ {
+  "id": "lead_quote-0845",
+  "kind": "lead_quote",
+  "date": "21/08/2026",
+  "lead": "Huda Al Marri (Al Marri Residential Towers)",
+  "lines": [
+   {
+    "item": "Floor Drain Stainless Steel 150mm",
+    "qty": 15,
+    "price": 35.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Easy9 MCB 3P 32A",
+    "qty": 45,
+    "price": 85.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "RAK Ceramics Washbasin 55cm with Pedestal",
+    "qty": 23,
+    "price": 205.0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Schneider Electric Acti9 Distribution Board 12-Way",
+    "qty": 2,
+    "price": 335.0,
+    "tax": "VAT"
+   }
+  ],
+  "status_after": "Delivered"
+ },
+ {
+  "id": "sales_order-0361",
+  "kind": "sales_order",
+  "date": "21/08/2026",
+  "convert_from": "quote-0360",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "shipment_date": "28/08/2026",
+  "sales_person": "Faisal Rahman",
+  "project": null
+ },
+ {
+  "id": "expense-0388",
+  "kind": "expense",
+  "date": "22/08/2026",
+  "account": "Mashreq - Current A/C",
+  "category": "Fuel Expenses",
+  "amount": 2861.74,
+  "narration": "Fuel - delivery trucks & pickups",
+  "payee": "ENOC",
+  "method": "Credit Card",
+  "taxed": true,
+  "tax": "VAT",
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "customer_payment-0661",
+  "kind": "customer_payment",
+  "date": "24/08/2026",
+  "customer": "Al Fajer Bluewater Contracting L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 111857.55,
+  "method": "Cheque",
+  "cheque_number": "964735",
+  "cheque_date": "09/10/2026",
+  "allocate": [
+   "invoice-0351"
+  ],
+  "narration": "PDC received against invoice-0351",
+  "bank_of_cheque": "Mashreq"
+ },
+ {
+  "id": "delivery_note-0343",
+  "kind": "delivery_note",
+  "date": "24/08/2026",
+  "convert_from": "sales_order-0342",
+  "customer": "Tamr Electromechanical Works L.L.C.",
+  "status": "Delivered",
+  "challan_type": "Others"
+ },
+ {
+  "id": "delivery_note-0345",
+  "kind": "delivery_note",
+  "date": "24/08/2026",
+  "customer": "Northgate MEP Contracting L.L.C.",
+  "lines": [
+   {
+    "item": "PPR Pipe PN20 32mm x 4m",
+    "qty": 840,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "PVC Conduit 20mm x 3m Heavy Gauge",
+    "qty": 7180,
+    "price": 5.25,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Ducab 2.5 sq.mm Single Core PVC Cable (100 m)",
+    "qty": 70,
+    "price": 155.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "R410A Refrigerant 11.3kg Cylinder",
+    "qty": 81,
+    "price": 420.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Safety Helmet with Chin Strap EN397",
+    "qty": 1210,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "status": "Delivered",
+  "challan_type": "Others",
+  "sales_person": "Usman Tariq",
+  "project": null
+ },
+ {
+  "id": "invoice-0344",
+  "kind": "invoice",
+  "date": "24/08/2026",
+  "convert_from": "delivery_note-0343",
+  "customer": "Tamr Electromechanical Works L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 30",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "LPO-1331",
+  "subtotal": 109580.95,
+  "vat": 5479.05,
+  "total": 115060.0
+ },
+ {
+  "id": "invoice-0346",
+  "kind": "invoice",
+  "date": "24/08/2026",
+  "convert_from": "delivery_note-0345",
+  "customer": "Northgate MEP Contracting L.L.C.",
+  "lines": null,
+  "extra_charges": [
+   {
+    "category": "Freight Charges Income",
+    "amount": 150.0
+   }
+  ],
+  "payment_terms": "Net 45",
+  "sales_person": "Usman Tariq",
+  "project": null,
+  "reference": "LPO-4457",
+  "subtotal": 127815.0,
+  "vat": 6390.75,
+  "total": 134205.75
+ },
+ {
+  "id": "supplier_payment-0751",
+  "kind": "supplier_payment",
+  "date": "24/08/2026",
+  "supplier": "Swift Haul Transport L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 1761.76,
+  "method": "Electronic Transfer",
+  "allocate": [
+   "purchase_bill-0327"
+  ],
+  "narration": "Payment purchase_bill-0327",
+  "reference": "FT4477057779"
+ },
+ {
+  "id": "holiday-0884",
+  "kind": "holiday",
+  "date": "25/08/2026",
+  "name": "Prophet's Birthday",
+  "from_": "2026-08-25",
+  "to": "2026-08-25",
+  "days": 1
+ },
+ {
+  "id": "purchase_bill-0384",
+  "kind": "purchase_bill",
+  "date": "25/08/2026",
+  "supplier": "Swift Haul Transport L.L.C.",
+  "lines": [
+   {
+    "account_line": "Freight & Cartage",
+    "description": "Container and site deliveries August 2026",
+    "amount": 1291.5,
+    "tax": "VAT"
+   }
+  ],
+  "bill_number": "SHT/2026/5331",
+  "payment_terms": "Net 30",
+  "subtotal": 1291.5,
+  "vat": 64.58,
+  "total": 1356.08,
+  "note": "Service bill: put the amount on an expense-category line or extra charge 'Freight & Cartage'"
+ },
+ {
+  "id": "customer_payment-0665",
+  "kind": "customer_payment",
+  "date": "26/08/2026",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 76368.6,
+  "method": "Cheque",
+  "cheque_number": "105555",
+  "cheque_date": "18/10/2026",
+  "allocate": [
+   "invoice-0359"
+  ],
+  "narration": "PDC received against invoice-0359",
+  "bank_of_cheque": "ADCB"
+ },
+ {
+  "id": "expense-0392",
+  "kind": "expense",
+  "date": "26/08/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Bank charges",
+  "amount": 88.49,
+  "narration": "Bank charges & cheque book fees",
+  "payee": "Emirates NBD",
+  "method": "Electronic Transfer",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "expense-0394",
+  "kind": "expense",
+  "date": "27/08/2026",
+  "account": "Emirates NBD - Current A/C",
+  "category": "Salary",
+  "amount": 121750.0,
+  "narration": "WPS salary transfer - August 2026 (16 staff)",
+  "payee": "WPS salary transfer",
+  "method": "Electronic Transfer",
+  "taxed": false,
+  "tax": null,
+  "tax_method": "Tax Exclusive",
+  "source_of_supply": "Dubai"
+ },
+ {
+  "id": "transfer-0395",
+  "kind": "transfer",
+  "date": "27/08/2026",
+  "from_account": "Petty Cash",
+  "to_account": "Emirates NBD - Current A/C",
+  "amount": 3188.35,
+  "narration": "Cash sales deposited to bank",
+  "method": "Cash"
+ },
+ {
+  "id": "cheque_action-0747",
+  "kind": "cheque_action",
+  "date": "28/08/2026",
+  "cheque_of": "supplier_payment-0746",
+  "action": "Mark as Cleared",
+  "clearing_date": "28/08/2026"
+ },
+ {
+  "id": "delivery_note-0362",
+  "kind": "delivery_note",
+  "date": "28/08/2026",
+  "convert_from": "sales_order-0361",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "status": "Delivered",
+  "challan_type": "Others"
+ },
+ {
+  "id": "invoice-0363",
+  "kind": "invoice",
+  "date": "28/08/2026",
+  "convert_from": "delivery_note-0362",
+  "customer": "Falcon Ridge Contracting Co. L.L.C.",
+  "lines": null,
+  "extra_charges": [],
+  "payment_terms": "Net 60",
+  "sales_person": "Faisal Rahman",
+  "project": null,
+  "reference": "LPO-7745",
+  "subtotal": 112535.0,
+  "vat": 5626.75,
+  "total": 118161.75
+ },
+ {
+  "id": "retail_invoice-0368",
+  "kind": "retail_invoice",
+  "date": "28/08/2026",
+  "customer_name": "Ravi (villa owner)",
+  "phone": "+971 58 838 6329",
+  "lines": [
+   {
+    "item": "PPR Pipe PN20 32mm x 4m",
+    "qty": 1,
+    "price": 22.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   },
+   {
+    "item": "Safety Shoes S3 Steel Toe",
+    "qty": 5,
+    "price": 95.0,
+    "discount_pct": 0,
+    "tax": "VAT"
+   }
+  ],
+  "total": 521.85,
+  "payment": {
+   "account": "Petty Cash",
+   "method": "Cash"
+  }
+ },
+ {
+  "id": "cheque_action-0750",
+  "kind": "cheque_action",
+  "date": "29/08/2026",
+  "cheque_of": "supplier_payment-0749",
+  "action": "Mark as Cleared",
+  "clearing_date": "29/08/2026"
+ },
+ {
+  "id": "lead-0846",
+  "kind": "lead",
+  "date": "31/08/2026",
+  "lead": "Paolo Bianchi (Vela Hospitality Fitouts L.L.C.)",
+  "lead_details": {
+   "Name": "Paolo Bianchi",
+   "Company": "Vela Hospitality Fitouts L.L.C.",
+   "Stage": "Quote",
+   "Designation": "Project Manager",
+   "Email": "paolo@velahospitality.ae",
+   "Phone": "+971 55 882 9614",
+   "Source": "Website",
+   "Industry": "Construction",
+   "City": "Dubai",
+   "State Region": "Dubai",
+   "Country": "United Arab Emirates",
+   "Notes": "Project put on hold by client",
+   "Created (enter on this date)": "2026-08-31",
+   "Final status (note only)": "Lost"
+  }
+ },
+ {
+  "id": "supplier_payment-0752",
+  "kind": "supplier_payment",
+  "date": "31/08/2026",
+  "supplier": "Coolfront HVAC Supplies L.L.C.",
+  "account": "Emirates NBD - Current A/C",
+  "amount": 96064.5,
+  "method": "Cheque",
+  "cheque_date": "09/10/2026",
+  "allocate": [
+   "purchase_bill-0377"
+  ],
+  "narration": "PDC issued against purchase_bill-0377"
+ }
+]

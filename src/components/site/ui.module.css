@@ -1,13 +1,13 @@
 /* Shared page building blocks. White theme, one orange accent, clean sans-serif type. */
 
 .wrap { max-width: var(--w-page); margin: 0 auto; padding-inline-start: var(--gutter); padding-inline-end: max(20px, env(safe-area-inset-right, 0px)); }
-.section { padding-block: clamp(36px, 4.5vw, 60px); scroll-margin-top: 130px; }
-.tight { padding-block: clamp(28px, 3.5vw, 44px); }
+.section { padding-block: clamp(28px, 3.4vw, 48px); scroll-margin-top: 130px; }
+.tight { padding-block: clamp(24px, 3vw, 36px); }
 .white { background: #fff; }
 .alt { background: var(--c-alt); }
 .peach { background: var(--c-peach); }
 
-.head { display: grid; gap: 10px; max-width: 720px; margin-bottom: 28px; }
+.head { display: grid; gap: 8px; max-width: 720px; margin-bottom: 22px; }
 .center { margin-inline: auto; text-align: center; justify-items: center; }
 .eyebrow { font: 600 13px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; color: var(--c-orange-dark); }
 .h1 { font: 700 clamp(2.2rem, 4.4vw, 3.5rem)/1.06 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
@@ -18,13 +18,13 @@
 
 .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
 .btnPrimary, .btnSecondary { display: inline-flex; align-items: center; justify-content: center; height: 46px; padding: 0 22px; border-radius: 6px; font-size: 15px; font-weight: 600; text-decoration: none; transition: background .2s, border-color .2s; }
-.btnPrimary { background: var(--c-orange); color: #fff; }
-.btnPrimary:hover { background: var(--c-orange-dark); }
+.btnPrimary { background: var(--c-green); color: #fff; }
+.btnPrimary:hover { background: var(--c-green-dark); }
 .btnSecondary { background: #fff; color: var(--c-ink); border: 1px solid var(--c-line); }
 .btnSecondary:hover { border-color: var(--c-soft); }
 
 /* ---------- hero ---------- */
-.hero { padding: calc(108px + env(safe-area-inset-top, 0px)) 0 clamp(28px, 4vw, 48px); background: transparent; }
+.hero { padding: calc(104px + env(safe-area-inset-top, 0px)) 0 clamp(20px, 2.6vw, 32px); background: transparent; }
 .heroSplit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 620px); gap: clamp(28px, 4vw, 56px); align-items: center; }
 .heroVisual { max-width: 620px; }
 .heroCenter { display: grid; justify-items: center; text-align: center; }
@@ -102,7 +102,7 @@
 .quote figcaption b { color: var(--c-ink); }
 
 /* ---------- CTA band ---------- */
-.cta { padding-block: clamp(32px, 4vw, 48px); background: var(--c-peach); }
+.cta { padding-block: clamp(28px, 3.4vw, 40px); background: var(--c-peach); }
 .ctaInner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
 .ctaInner .lead { margin-top: 8px; }
 
@@ -274,8 +274,8 @@
 .sideList .sideOn .sideNo { color: var(--c-orange); }
 .sideProgress { height: 3px; border-radius: 3px; background: var(--c-line); margin: 10px 10px 4px; overflow: hidden; }
 .sideProgress i { display: block; height: 100%; background: var(--c-orange); border-radius: 3px; transition: width .4s var(--ease); }
-.sideCta { margin: 8px 4px 0; display: flex; justify-content: center; padding: 10px; border-radius: 6px; background: var(--c-orange); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .2s; }
-.sideCta:hover { background: var(--c-orange-dark); }
+.sideCta { margin: 8px 4px 0; display: flex; justify-content: center; padding: 10px; border-radius: 6px; background: var(--c-green); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .2s; }
+.sideCta:hover { background: var(--c-green-dark); }
 
 @media (max-width: 980px) {
   .sideLayout { grid-template-columns: minmax(0, 1fr); gap: 0; }
@@ -308,3 +308,9 @@
 :global(.site[dir="rtl"]) .flow li:not(:last-child)::after { content: "←"; }
 @media (max-width: 980px) { :global(.site[dir="rtl"]) .flow li:not(:last-child)::after { content: "↓"; } }
 :global(.site[dir="rtl"]) .marquee { direction: ltr; }
+
+/* The English original under a translated customer quote. */
+.quoteOriginal { font-size: 13px; color: var(--c-muted); }
+.quoteOriginal summary { cursor: pointer; width: fit-content; color: var(--c-soft); }
+.quoteOriginal summary:hover { color: var(--c-orange-dark); }
+.quoteOriginal p { margin-top: 6px; line-height: 1.55; }

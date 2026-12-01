@@ -35,6 +35,8 @@ createServer(async (req, res) => {
     res.end(body);
   } catch {
     res.writeHead(404, { "Content-Type": types[".html"] });
-    res.end(await readFile(join(root, "404.html")).catch(() => "Not found"));
+    // Same as the server: missing Arabic pages get the Arabic page (public/ar/.htaccess).
+    const notFound = url.pathname === "/ar" || url.pathname.startsWith("/ar/") ? join(root, "ar", "page-not-found", "index.html") : join(root, "404.html");
+    res.end(await readFile(notFound).catch(() => "Not found"));
   }
 }).listen(port, () => console.log(`Preview: http://localhost:${port}/`));

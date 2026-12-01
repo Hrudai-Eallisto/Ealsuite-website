@@ -137,12 +137,24 @@ export function Faq({ items }: { items: FaqItem[] }) {
   );
 }
 
-export function Quote({ quote, name, company }: { quote: string; name: string; company: string }) {
+export function Quote({ quote, name, company, original }: { quote: string; name: string; company: string; original?: string }) {
+  const { t } = content(getLocale());
   return (
     <figure className={s.quote}>
       <blockquote>“{quote}”</blockquote>
-      <figcaption><b>{name}</b> · {company}</figcaption>
+      {original && <QuoteOriginal label={t.quoteOriginal} text={original} />}
+      <figcaption><b>{name}</b> · <bdi>{company}</bdi></figcaption>
     </figure>
+  );
+}
+
+/** The verbatim English of a translated customer quote. */
+export function QuoteOriginal({ label, text }: { label: string; text: string }) {
+  return (
+    <details className={s.quoteOriginal}>
+      <summary>{label}</summary>
+      <p lang="en" dir="ltr">“{text}”</p>
+    </details>
   );
 }
 

@@ -1,0 +1,233 @@
+<template>
+  <style>
+    @font-face { font-family: 'Raleway'; src: url('assets/fonts/raleway-700.woff2') format('woff2'); font-weight: 700; }
+    @font-face { font-family: 'Plex'; src: url('assets/fonts/plex-sans.woff2') format('woff2'); font-weight: 400 700; }
+    #root { position: absolute; inset: 0; background: linear-gradient(135deg, #FFEFE4 0%, #FFF8F2 45%, #FFFFFF 100%); overflow: hidden; }
+    .frame { position: absolute; left: 160px; top: 200px; width: 1600px; height: 800px; border-radius: 18px; overflow: hidden; background: #fff;
+      box-shadow: 0 30px 80px rgba(49,49,49,.16), 0 2px 6px rgba(49,49,49,.08); border: 1px solid #EADFD6; }
+    .shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .pline { position: absolute; left: 220px; display: flex; align-items: center; gap: 34px; }
+    .pline .ic svg { width: 84px; height: 84px; fill: none; stroke: #E4740A; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+    .pline .tx { font: 700 84px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.02em; white-space: nowrap; }
+    .pq { position: absolute; left: 220px; top: 790px; font: 400 40px 'Plex', sans-serif; color: #6A625C; }
+    .alogo { position: absolute; left: 50%; top: 360px; width: 460px; margin-left: -230px; }
+    .aline { position: absolute; left: 0; right: 0; top: 560px; text-align: center; font: 700 72px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.015em; }
+    .aline b, .uline b { color: #C25F06; }
+    .head { position: absolute; left: 160px; top: 58px; height: 120px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+    .head .eb { font: 700 30px 'Plex', sans-serif; color: #C25F06; letter-spacing: .08em; text-transform: uppercase; }
+    .head .tt { font: 700 58px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.01em; white-space: nowrap; }
+    .card { position: absolute; inset: 0; z-index: 80; background: linear-gradient(135deg, #FFEFE4 0%, #FFF8F2 45%, #FFFFFF 100%);
+      display: flex; flex-direction: column; justify-content: center; padding-left: 220px; gap: 18px; }
+    .card .cn { font: 700 44px 'Raleway', sans-serif; color: #fff; background: #E4740A; width: 96px; height: 96px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; }
+    .card .ct { font: 700 96px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.02em; white-space: nowrap; }
+    .mlabel { position: absolute; right: 196px; top: 904px; z-index: 70; font: 700 44px 'Raleway', sans-serif; color: #0B0B0C;
+      text-shadow: 0 0 10px #fff, 0 0 18px #fff, 0 0 24px #fff; }
+    .uline { position: absolute; left: 160px; top: 300px; font: 700 110px 'Raleway', sans-serif; color: #0B0B0C; letter-spacing: -0.02em; }
+    .chip { position: absolute; height: 100px; width: 780px; display: flex; align-items: center; padding: 0 36px; border-radius: 50px;
+      border: 3px solid #E4740A; background: rgba(255,255,255,.7); font: 700 40px 'Plex', sans-serif; color: #0B0B0C; }
+    .arrow { position: absolute; inset: 0; pointer-events: none; z-index: 60; }
+    .arrow svg { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: visible; }
+    .arrow .halo { fill: none; stroke: rgba(255,255,255,.9); stroke-width: 12; stroke-linecap: round; }
+    .arrow .line { fill: none; stroke: #E4740A; stroke-width: 5; stroke-linecap: round; }
+    .arrow .head { fill: #E4740A; stroke: rgba(255,255,255,.9); stroke-width: 3; paint-order: stroke; }
+    .arrow .lbl { position: absolute; transform: translateY(-50%); white-space: nowrap; font: 700 30px 'Raleway', sans-serif; color: #0B0B0C;
+      text-shadow: 0 0 2px #fff, 2px 0 3px #fff, -2px 0 3px #fff, 0 2px 3px #fff, 0 -2px 3px #fff, 0 0 10px #fff, 0 0 14px rgba(255,255,255,.95); }
+
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1920" data-height="1080" data-start="0" data-duration="69.0">
+    <div id="frame-wrap" class="clip" data-start="8.5" data-duration="54.9" data-track-index="1" style="position:absolute; inset:0;">
+      <div class="frame">
+      <img id="fr-0" class="clip shot" src="assets/img/D1.webp" alt="" data-start="8.5" data-duration="2.8" data-track-index="2" style="z-index:1;" />
+      <img id="fr-1" class="clip shot" src="assets/img/M04.webp" alt="" data-start="11.8667" data-duration="4.7" data-track-index="3" style="z-index:2;transform-origin:80.56% 42.22%;" />
+      <img id="fr-2" class="clip shot" src="assets/img/M06.webp" alt="" data-start="16.2667" data-duration="4.7" data-track-index="2" style="z-index:3;transform-origin:48.89% 47.78%;" />
+      <img id="fr-3" class="clip shot" src="assets/img/M03.webp" alt="" data-start="21.5" data-duration="4.7" data-track-index="3" style="z-index:4;transform-origin:80.56% 62.22%;" />
+      <img id="fr-4" class="clip shot" src="assets/img/M07.webp" alt="" data-start="25.9" data-duration="4.7" data-track-index="2" style="z-index:5;transform-origin:50.00% 50.00%;" />
+      <img id="fr-5" class="clip shot" src="assets/img/M12.webp" alt="" data-start="31.1333" data-duration="4.7" data-track-index="3" style="z-index:6;transform-origin:50.00% 62.22%;" />
+      <img id="fr-6" class="clip shot" src="assets/img/M10.webp" alt="" data-start="35.5333" data-duration="4.7" data-track-index="2" style="z-index:7;transform-origin:80.56% 46.67%;" />
+      <img id="fr-7" class="clip shot" src="assets/img/M14.webp" alt="" data-start="39.9333" data-duration="4.7" data-track-index="3" style="z-index:8;transform-origin:50.00% 53.33%;" />
+      <img id="fr-8" class="clip shot" src="assets/img/D1.webp" alt="" data-start="45.2" data-duration="4.7" data-track-index="2" style="z-index:9;transform-origin:34.44% 36.67%;" />
+      <img id="fr-9" class="clip shot" src="assets/img/D3.webp" alt="" data-start="49.6" data-duration="4.7" data-track-index="3" style="z-index:10;transform-origin:50.00% 46.67%;" />
+      <img id="fr-10" class="clip shot" src="assets/img/M21.webp" alt="" data-start="54.0" data-duration="4.7" data-track-index="2" style="z-index:11;transform-origin:50.00% 68.89%;" />
+      <img id="fr-11" class="clip shot" src="assets/img/M15.webp" alt="" data-start="58.4" data-duration="1.5333" data-track-index="3" style="z-index:12;" />
+      <img id="fr-12" class="clip shot" src="assets/img/M17.webp" alt="" data-start="59.6667" data-duration="1.5333" data-track-index="2" style="z-index:13;" />
+      <img id="fr-13" class="clip shot" src="assets/img/M20.webp" alt="" data-start="60.9" data-duration="1.5333" data-track-index="3" style="z-index:14;" />
+      <img id="fr-14" class="clip shot" src="assets/img/N09.webp" alt="" data-start="62.1333" data-duration="1.2667" data-track-index="2" style="z-index:15;" />
+      </div>
+    </div>
+    <div id="p-l0" class="clip pline" data-start="0.0" data-duration="5.6" data-track-index="2" style="top:300px"><span class="ic"><svg viewBox="0 0 64 64"><rect x="6" y="10" width="52" height="44" rx="4"/><path d="M6 24h52M6 38h52M24 10v44M42 10v44"/></svg></span><span class="tx">Quotes in one app.</span></div>
+    <div id="p-l1" class="clip pline" data-start="1.9" data-duration="3.7" data-track-index="2" style="top:450px"><span class="ic"><svg viewBox="0 0 64 64"><rect x="4" y="16" width="56" height="32" rx="4"/><path d="M12 28h22M12 38h14M40 40c4-6 8 4 12-4"/></svg></span><span class="tx">Cheques in a drawer.</span></div>
+    <div id="p-l2" class="clip pline" data-start="3.5" data-duration="2.1" data-track-index="2" style="top:600px"><span class="ic"><svg viewBox="0 0 64 64"><path d="M14 6h26l10 10v42H14z"/><path d="M40 6v10h10M22 28h20M22 36h20M22 44h12"/></svg></span><span class="tx">VAT in a spreadsheet.</span></div>
+    <div id="p-q" class="clip pq" data-start="4.9" data-duration="0.9" data-track-index="3">Sound familiar?</div>
+    <img id="a-logo" class="clip alogo" src="assets/img/ealsuite-logo.webp" alt="EalSuite" data-start="6" data-duration="2.6" data-track-index="2" />
+    <div id="a-line" class="clip aline" data-start="6.5" data-duration="2.1" data-track-index="3">One cloud ERP for <b>UAE businesses</b></div>
+    <div id="a-head" class="clip head" data-start="8.6" data-duration="2.4" data-track-index="3"><span class="eb">EalSuite</span><span class="tt">Your whole business, one place</span></div>
+    <div id="c-1" class="clip card" data-start="11.0" data-duration="1.3" data-track-index="6"><span class="cn">01</span><span class="ct">Sell and get paid</span></div>
+    <div id="h-1-0" class="clip head" data-start="11.8667" data-duration="4.4" data-track-index="3"><span class="eb">01 · Sell and get paid</span><span class="tt">Quote to invoice in one click</span></div>
+    <div id="ar-1-0" class="clip arrow" data-layout-allow-occlusion data-start="13.3667" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1119.8,503.3 Q1186.6,403.4 1306.1,391.5" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1119.8,503.3 Q1186.6,403.4 1306.1,391.5" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1306.1,391.5) rotate(-5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:814px; top:503px">Convert to invoice or sales order</span></div>
+    <div id="h-1-1" class="clip head" data-start="16.2667" data-duration="4.4" data-track-index="3"><span class="eb">01 · Sell and get paid</span><span class="tt">Post-dated cheques, tracked</span></div>
+    <div id="ar-1-1" class="clip arrow" data-layout-allow-occlusion data-start="17.7667" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M700.6,556.4 Q633.9,456.5 514.4,444.7" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M700.6,556.4 Q633.9,456.5 514.4,444.7" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(514.4,444.7) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:715px; top:556px">Cheque dates ahead</span></div>
+    <div id="c-2" class="clip card" data-start="20.6667" data-duration="1.3" data-track-index="6"><span class="cn">02</span><span class="ct">Stay VAT-ready</span></div>
+    <div id="h-2-0" class="clip head" data-start="21.5" data-duration="4.4" data-track-index="3"><span class="eb">02 · Stay VAT-ready</span><span class="tt">VAT on every invoice line</span></div>
+    <div id="ar-2-0" class="clip arrow" data-layout-allow-occlusion data-start="23.0" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1341.8,656.0 Q1408.5,755.9 1528.1,767.8" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1341.8,656.0 Q1408.5,755.9 1528.1,767.8" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1528.1,767.8) rotate(5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:592px; top:656px">5% VAT per line</span></div>
+    <div id="h-2-1" class="clip head" data-start="25.9" data-duration="4.4" data-track-index="3"><span class="eb">02 · Stay VAT-ready</span><span class="tt">VAT 201, built from your invoices</span></div>
+    <div id="ar-2-1" class="clip arrow" data-layout-allow-occlusion data-start="27.4" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M792.0,634.1 Q725.3,534.2 605.7,522.4" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M792.0,634.1 Q725.3,534.2 605.7,522.4" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(605.7,522.4) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:806px; top:634px">Supplies by emirate</span></div>
+    <div id="c-3" class="clip card" data-start="30.3" data-duration="1.3" data-track-index="6"><span class="cn">03</span><span class="ct">Control stock and buying</span></div>
+    <div id="h-3-0" class="clip head" data-start="31.1333" data-duration="4.4" data-track-index="3"><span class="eb">03 · Control stock and buying</span><span class="tt">Know what to reorder</span></div>
+    <div id="ar-3-0" class="clip arrow" data-layout-allow-occlusion data-start="32.6333" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M946.7,663.1 Q879.9,763.0 760.4,774.9" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M946.7,663.1 Q879.9,763.0 760.4,774.9" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(760.4,774.9) rotate(174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:961px; top:663px">Items below their alert level</span></div>
+    <div id="h-3-1" class="clip head" data-start="35.5333" data-duration="4.4" data-track-index="3"><span class="eb">03 · Control stock and buying</span><span class="tt">Purchase orders in a few clicks</span></div>
+    <div id="ar-3-1" class="clip arrow" data-layout-allow-occlusion data-start="37.0333" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1445.4,664.0 Q1512.2,564.1 1631.7,552.2" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1445.4,664.0 Q1512.2,564.1 1631.7,552.2" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1631.7,552.2) rotate(-5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:489px; top:664px">Supplier terms and VAT</span></div>
+    <div id="h-3-2" class="clip head" data-start="39.9333" data-duration="4.4" data-track-index="3"><span class="eb">03 · Control stock and buying</span><span class="tt">Every warehouse in one view</span></div>
+    <div id="ar-3-2" class="clip arrow" data-layout-allow-occlusion data-start="41.4333" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M994.0,637.2 Q1060.7,537.3 1180.2,525.4" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M994.0,637.2 Q1060.7,537.3 1180.2,525.4" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1180.2,525.4) rotate(-5.7)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="right:940px; top:637px">Al Quoz, DIP and Sharjah</span></div>
+    <div id="c-4" class="clip card" data-start="44.3333" data-duration="1.3" data-track-index="6"><span class="cn">04</span><span class="ct">See the whole business</span></div>
+    <div id="h-4-0" class="clip head" data-start="45.2" data-duration="4.4" data-track-index="3"><span class="eb">04 · See the whole business</span><span class="tt">Cash in and out, live</span></div>
+    <div id="ar-4-0" class="clip arrow" data-layout-allow-occlusion data-start="46.7" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M677.1,517.3 Q610.4,417.4 490.8,405.6" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M677.1,517.3 Q610.4,417.4 490.8,405.6" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(490.8,405.6) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:691px; top:517px">This quarter vs last</span></div>
+    <div id="h-4-1" class="clip head" data-start="49.6" data-duration="4.4" data-track-index="3"><span class="eb">04 · See the whole business</span><span class="tt">Profit, three years side by side</span></div>
+    <div id="ar-4-1" class="clip arrow" data-layout-allow-occlusion data-start="51.1" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M1269.5,426.5 Q1202.8,326.6 1083.2,314.8" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M1269.5,426.5 Q1202.8,326.6 1083.2,314.8" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(1083.2,314.8) rotate(-174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:1284px; top:427px">2024, 2025 and 2026</span></div>
+    <div id="h-4-2" class="clip head" data-start="54.0" data-duration="4.4" data-track-index="3"><span class="eb">04 · See the whole business</span><span class="tt">Every bank account reconciled</span></div>
+    <div id="ar-4-2" class="clip arrow" data-layout-allow-occlusion data-start="55.5" data-duration="2.6" data-track-index="7"><svg viewBox="0 0 1920 1080"><path class="halo" d="M866.3,809.4 Q799.6,909.3 680.0,921.2" stroke-dasharray="228" stroke-dashoffset="228"/><path class="line" d="M866.3,809.4 Q799.6,909.3 680.0,921.2" stroke-dasharray="228" stroke-dashoffset="228"/><g transform="translate(680.0,921.2) rotate(174.3)"><polygon class="head" points="6,0 -16,-10 -11,0 -16,10"/></g></svg><span class="lbl" style="left:880px; top:809px">Reconciliation by account</span></div>
+    <div id="m-head" class="clip head" data-start="58.4" data-duration="5" data-track-index="3"><span class="eb">And more</span><span class="tt">Projects · CRM · Payroll · 60+ reports</span></div>
+    <div id="u-line" class="clip uline" data-start="63.4" data-duration="5.6" data-track-index="2">Built for the <b>UAE</b></div>
+    <div id="u-c0" class="clip chip" data-start="64.1" data-duration="4.9" data-track-index="3" style="left:160px; top:500px">AED and the dirham symbol</div>
+    <div id="u-c1" class="clip chip" data-start="64.4333" data-duration="4.5333" data-track-index="4" style="left:980px; top:500px">VAT 201 returns</div>
+    <div id="u-c2" class="clip chip" data-start="64.8" data-duration="4.2" data-track-index="5" style="left:160px; top:630px">Post-dated cheques</div>
+    <div id="u-c3" class="clip chip" data-start="65.1333" data-duration="3.8333" data-track-index="6" style="left:980px; top:630px">E-invoicing on request</div>
+    <div id="ml-11" class="clip mlabel" data-start="58.4" data-duration="1.25" data-track-index="7">Projects</div>
+    <div id="ml-12" class="clip mlabel" data-start="59.6667" data-duration="1.25" data-track-index="7">CRM</div>
+    <div id="ml-13" class="clip mlabel" data-start="60.9" data-duration="1.25" data-track-index="7">Payroll</div>
+    <div id="ml-14" class="clip mlabel" data-start="62.1333" data-duration="1.25" data-track-index="7">60+ reports</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-l0", {opacity: 1}, {opacity: 0.35, duration: 0.3, immediateRender: false}, 1.6);
+    tl.fromTo("#p-l1 .ic", {scale: 0.5, opacity: 0}, {scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)"}, 1.9);
+    tl.fromTo("#p-l1 .tx", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.55, ease: "power3.out"}, 2.0333);
+    tl.fromTo("#p-l1", {opacity: 1}, {opacity: 0.35, duration: 0.3, immediateRender: false}, 3.5);
+    tl.fromTo("#p-l2 .ic", {scale: 0.5, opacity: 0}, {scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)"}, 3.5);
+    tl.fromTo("#p-l2 .tx", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.55, ease: "power3.out"}, 3.6667);
+    tl.fromTo("#p-q", {opacity: 0, x: -10}, {opacity: 1, x: 0, duration: 0.3}, 4.9);
+    tl.fromTo("#a-logo", {scale: 0.85, opacity: 0}, {scale: 1, opacity: 1, duration: 0.55, ease: "back.out(1.6)"}, 6.0);
+    tl.fromTo("#a-line", {clipPath: "inset(0 50% 0 50%)"}, {clipPath: "inset(0 0% 0 0%)", duration: 0.6, ease: "power3.out"}, 6.5);
+    tl.fromTo("#a-logo, #a-line", {opacity: 1}, {opacity: 0, duration: 0.3, immediateRender: false}, 8.3);
+    tl.fromTo("#a-head .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 8.8);
+    tl.fromTo("#a-head .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 8.7);
+    tl.fromTo("#fr-0", {y: 640}, {y: 0, duration: 0.8, ease: "power3.out"}, 8.5);
+    tl.fromTo("#c-1", {clipPath: "inset(0 0 0 0%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.01}, 11.0);
+    tl.fromTo("#c-1 .cn", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 11.0667);
+    tl.fromTo("#c-1 .ct", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 11.1333);
+    tl.fromTo("#c-1", {clipPath: "inset(0 0% 0 0)"}, {clipPath: "inset(0 0% 0 100%)", duration: 0.45, ease: "power3.inOut", immediateRender: false}, 11.8667);
+    tl.fromTo("#h-1-0 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 12.0333);
+    tl.fromTo("#h-1-0 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 11.8667);
+    tl.fromTo("#ar-1-0 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 13.3667);
+    tl.fromTo("#ar-1-0 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 13.4667);
+    tl.fromTo("#ar-1-0 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 13.8667);
+    tl.fromTo("#ar-1-0 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 15.7467);
+    tl.fromTo("#ar-1-0 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 15.7467);
+    tl.fromTo("#h-1-1 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 16.4333);
+    tl.fromTo("#h-1-1 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 16.2667);
+    tl.fromTo("#ar-1-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 17.7667);
+    tl.fromTo("#ar-1-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 17.8667);
+    tl.fromTo("#ar-1-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 18.2667);
+    tl.fromTo("#ar-1-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 20.1467);
+    tl.fromTo("#ar-1-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 20.1467);
+    tl.fromTo("#c-2", {clipPath: "inset(0 0 0 0%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.01}, 20.6667);
+    tl.fromTo("#c-2 .cn", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 20.7333);
+    tl.fromTo("#c-2 .ct", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 20.8333);
+    tl.fromTo("#c-2", {clipPath: "inset(0 0% 0 0)"}, {clipPath: "inset(0 0% 0 100%)", duration: 0.45, ease: "power3.inOut", immediateRender: false}, 21.5333);
+    tl.fromTo("#h-2-0 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 21.6667);
+    tl.fromTo("#h-2-0 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 21.5);
+    tl.fromTo("#ar-2-0 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 23.0);
+    tl.fromTo("#ar-2-0 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 23.1);
+    tl.fromTo("#ar-2-0 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 23.5);
+    tl.fromTo("#ar-2-0 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 25.38);
+    tl.fromTo("#ar-2-0 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 25.38);
+    tl.fromTo("#h-2-1 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 26.0333);
+    tl.fromTo("#h-2-1 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 25.9);
+    tl.fromTo("#ar-2-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 27.4);
+    tl.fromTo("#ar-2-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 27.5);
+    tl.fromTo("#ar-2-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 27.9);
+    tl.fromTo("#ar-2-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 29.78);
+    tl.fromTo("#ar-2-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 29.78);
+    tl.fromTo("#c-3", {clipPath: "inset(0 0 0 0%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.01}, 30.3);
+    tl.fromTo("#c-3 .cn", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 30.3333);
+    tl.fromTo("#c-3 .ct", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 30.4667);
+    tl.fromTo("#c-3", {clipPath: "inset(0 0% 0 0)"}, {clipPath: "inset(0 0% 0 100%)", duration: 0.45, ease: "power3.inOut", immediateRender: false}, 31.1667);
+    tl.fromTo("#h-3-0 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 31.2667);
+    tl.fromTo("#h-3-0 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 31.1333);
+    tl.fromTo("#ar-3-0 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 32.6333);
+    tl.fromTo("#ar-3-0 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 32.7333);
+    tl.fromTo("#ar-3-0 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 33.1333);
+    tl.fromTo("#ar-3-0 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 35.0133);
+    tl.fromTo("#ar-3-0 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 35.0133);
+    tl.fromTo("#h-3-1 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 35.6667);
+    tl.fromTo("#h-3-1 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 35.5333);
+    tl.fromTo("#ar-3-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 37.0333);
+    tl.fromTo("#ar-3-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 37.1333);
+    tl.fromTo("#ar-3-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 37.5333);
+    tl.fromTo("#ar-3-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 39.4133);
+    tl.fromTo("#ar-3-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 39.4133);
+    tl.fromTo("#h-3-2 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 40.0667);
+    tl.fromTo("#h-3-2 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 39.9333);
+    tl.fromTo("#ar-3-2 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 41.4333);
+    tl.fromTo("#ar-3-2 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 41.5333);
+    tl.fromTo("#ar-3-2 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 41.9333);
+    tl.fromTo("#ar-3-2 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 43.8133);
+    tl.fromTo("#ar-3-2 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 43.8133);
+    tl.fromTo("#c-4", {clipPath: "inset(0 0 0 0%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.01}, 44.3333);
+    tl.fromTo("#c-4 .cn", {scale: 0.6, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)"}, 44.3667);
+    tl.fromTo("#c-4 .ct", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 44.4667);
+    tl.fromTo("#c-4", {clipPath: "inset(0 0% 0 0)"}, {clipPath: "inset(0 0% 0 100%)", duration: 0.45, ease: "power3.inOut", immediateRender: false}, 45.1667);
+    tl.fromTo("#h-4-0 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 45.3333);
+    tl.fromTo("#h-4-0 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 45.2);
+    tl.fromTo("#ar-4-0 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 46.7);
+    tl.fromTo("#ar-4-0 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 46.8);
+    tl.fromTo("#ar-4-0 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 47.2);
+    tl.fromTo("#ar-4-0 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 49.08);
+    tl.fromTo("#ar-4-0 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 49.08);
+    tl.fromTo("#h-4-1 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 49.7333);
+    tl.fromTo("#h-4-1 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 49.6);
+    tl.fromTo("#ar-4-1 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 51.1);
+    tl.fromTo("#ar-4-1 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 51.2);
+    tl.fromTo("#ar-4-1 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 51.6);
+    tl.fromTo("#ar-4-1 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 53.48);
+    tl.fromTo("#ar-4-1 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 53.48);
+    tl.fromTo("#h-4-2 .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.5, ease: "power3.out"}, 54.1333);
+    tl.fromTo("#h-4-2 .eb", {opacity: 0}, {opacity: 1, duration: 0.3}, 54.0);
+    tl.fromTo("#ar-4-2 .lbl", {opacity: 0, x: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 55.5);
+    tl.fromTo("#ar-4-2 path", {strokeDashoffset: (i, el) => el.getAttribute("stroke-dasharray")}, {strokeDashoffset: 0, duration: 0.45, ease: "power2.inOut"}, 55.6);
+    tl.fromTo("#ar-4-2 polygon", {scale: 0, transformOrigin: "50% 50%"}, {scale: 1, duration: 0.25, ease: "back.out(2.5)"}, 56.0);
+    tl.fromTo("#ar-4-2 svg", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 57.88);
+    tl.fromTo("#ar-4-2 .lbl", {opacity: 1}, {opacity: 0, duration: 0.2, immediateRender: false}, 57.88);
+    tl.fromTo("#m-head .tt", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power3.out"}, 58.5);
+    tl.fromTo("#u-line", {clipPath: "inset(0 100% 0 0)"}, {clipPath: "inset(0 0% 0 0)", duration: 0.6, ease: "power3.out"}, 63.5);
+    tl.fromTo("#u-c0", {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 64.1);
+    tl.fromTo("#u-c1", {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 64.4333);
+    tl.fromTo("#u-c2", {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 64.8);
+    tl.fromTo("#u-c3", {opacity: 0, y: 16}, {opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}, 65.1333);
+    tl.fromTo("#fr-1", {scale: 1}, {scale: 1.1, duration: 1.3, ease: "power2.inOut"}, 12.0667);
+    tl.fromTo("#fr-2", {scale: 1}, {scale: 1.18, duration: 1.3, ease: "power2.inOut"}, 16.4667);
+    tl.fromTo("#fr-2", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.45, ease: "power3.inOut"}, 16.2667);
+    tl.fromTo("#fr-3", {scale: 1}, {scale: 1.1, duration: 1.3, ease: "power2.inOut"}, 21.7);
+    tl.fromTo("#fr-4", {scale: 1}, {scale: 1.15, duration: 1.3, ease: "power2.inOut"}, 26.1);
+    tl.fromTo("#fr-4", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.45, ease: "power3.inOut"}, 25.9);
+    tl.fromTo("#fr-5", {scale: 1}, {scale: 1.2, duration: 1.3, ease: "power2.inOut"}, 31.3333);
+    tl.fromTo("#fr-6", {scale: 1}, {scale: 1.1, duration: 1.3, ease: "power2.inOut"}, 35.7333);
+    tl.fromTo("#fr-6", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.45, ease: "power3.inOut"}, 35.5333);
+    tl.fromTo("#fr-7", {scale: 1}, {scale: 1.12, duration: 1.3, ease: "power2.inOut"}, 40.1333);
+    tl.fromTo("#fr-7", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.45, ease: "power3.inOut"}, 39.9333);
+    tl.fromTo("#fr-8", {scale: 1}, {scale: 1.35, duration: 1.3, ease: "power2.inOut"}, 45.4);
+    tl.fromTo("#fr-9", {scale: 1}, {scale: 1.12, duration: 1.3, ease: "power2.inOut"}, 49.8);
+    tl.fromTo("#fr-9", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.45, ease: "power3.inOut"}, 49.6);
+    tl.fromTo("#fr-10", {scale: 1}, {scale: 1.18, duration: 1.3, ease: "power2.inOut"}, 54.2);
+    tl.fromTo("#fr-10", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.45, ease: "power3.inOut"}, 54.0);
+    tl.fromTo("#fr-11", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut"}, 58.4);
+    tl.fromTo("#ml-11", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.25}, 58.4);
+    tl.fromTo("#fr-12", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut"}, 59.6667);
+    tl.fromTo("#ml-12", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.25}, 59.6667);
+    tl.fromTo("#fr-13", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut"}, 60.9);
+    tl.fromTo("#ml-13", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.25}, 60.9);
+    tl.fromTo("#fr-14", {clipPath: "inset(0 0 0 100%)"}, {clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut"}, 62.1333);
+    tl.fromTo("#ml-14", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.25}, 62.1333);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>

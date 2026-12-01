@@ -116,16 +116,16 @@ export const aboutContent: AboutContent = {
   hero: {
     eyebrow: "About EalSuite",
     title: "Cloud ERP software built in the UAE",
-    lead: "EalSuite is a cloud ERP for UAE businesses. It brings accounting, projects, inventory and HR into one system, so your teams can operate with clarity and control.",
+    lead: "EalSuite brings accounting, projects, inventory and HR together in one cloud system for UAE businesses.",
   },
   story: [
-    "EalSuite was founded to streamline how businesses operate. It pairs modern technology with intuitive design to help organisations improve efficiency, integrity and growth.",
-    "Built in the UAE for modern enterprises, EalSuite unifies accounting and project management, with real-time financial tracking and collaboration across departments.",
+    "EalSuite exists to make day-to-day business operations simpler and more accurate.",
+    "Finance, projects and every department work from the same live figures.",
   ],
   principles: [
-    { title: "Usability", text: "A clear, intuitive interface that is easy to navigate." },
-    { title: "Business automation", text: "Automate routine tasks to improve efficiency and reduce errors." },
-    { title: "Real-time data", text: "Immediate access to accurate data for informed decisions." },
+    { title: "Usability", text: "A clear interface that is simple to navigate." },
+    { title: "Business automation", text: "Routine tasks run automatically, with fewer errors." },
+    { title: "Real-time data", text: "Accurate, current data for every decision." },
     { title: "Integration", text: "Connects with the tools your teams already use." },
   ],
   // Names, roles and bios verbatim from the old page.
@@ -133,25 +133,25 @@ export const aboutContent: AboutContent = {
     {
       name: "Waseem Aslam",
       role: "CEO, Product Manager & Co-Founder",
-      bio: "Waseem leads the vision and product direction of EalSuite, a trusted global business solution.",
+      bio: "Waseem leads EalSuite’s vision and product direction.",
       image: "/images/waseem.webp",
     },
     {
       name: "Shahad Bangla",
       role: "MD & Co-Founder",
-      bio: "Shahad leads EalSuite’s financial growth, with a focus on sustainability and long-term success.",
+      bio: "Shahad leads EalSuite’s financial growth, with a focus on long-term sustainability.",
       image: "/images/1.webp",
     },
     {
       name: "Ashhar Zubair",
       role: "Product Owner & Development Lead",
-      bio: "Ashhar leads EalSuite’s product roadmap and development in line with evolving business needs.",
+      bio: "Ashhar leads EalSuite’s product roadmap and development.",
       image: "/images/ealuite-team.webp",
     },
     {
       name: "Varun Krishna",
       role: "Product & Operations Manager",
-      bio: "Varun oversees project execution and day-to-day operations as EalSuite’s product scales.",
+      bio: "Varun oversees project delivery and day-to-day operations.",
       image: "/images/varun.webp",
     },
     {
@@ -163,26 +163,26 @@ export const aboutContent: AboutContent = {
     {
       name: "Ramshad Rahman",
       role: "Senior Software Developer",
-      bio: "Ramshad develops EalSuite’s ERP functionality, with a focus on robustness and consistency.",
+      bio: "Ramshad develops EalSuite’s ERP functionality, with a focus on reliability and consistency.",
       image: "/images/ramshad.webp",
     },
     {
       name: "Ramsankar",
       role: "Junior Software Engineer",
-      bio: "Ramsankar supports EalSuite’s engineering team on new features and enhancements.",
+      bio: "Ramsankar supports the engineering team on new features and enhancements.",
       image: "/images/ramsankar.webp",
     },
     {
       name: "Anagha P",
       role: "Quality Assurance Specialist",
-      bio: "Anagha safeguards the reliability and performance of EalSuite’s products through testing and continuous quality improvement.",
+      bio: "Anagha tests EalSuite’s products for reliability and performance.",
       // NOTE: the old page uses this file name for Anagha; check it is the right photo.
       image: "/images/ramshad-1.webp",
     },
   ],
   cta: {
     title: "See EalSuite in action",
-    text: "Learn how EalSuite can streamline your business operations and accounting.",
+    text: "See how EalSuite fits your operations and accounting.",
   },
 };
 
@@ -294,14 +294,14 @@ export const contactSeo: Seo = {
 export const contactContent: ContactContent = {
   hero: {
     eyebrow: "Contact",
-    title: "Book an EalSuite ERP demo",
-    lead: "Book a session with our team to see how EalSuite, a cloud ERP for UAE businesses, fits your sales, inventory, accounting and VAT requirements.",
+    title: "Book an EalSuite demo",
+    lead: "See how EalSuite fits your sales, inventory, accounting and VAT needs.",
   },
   emails: [
     { label: "General enquiries", email: "info@ealsuite.com" },
     { label: "Support", email: "support@ealsuite.com" },
   ],
-  phones: [], // none on the old site
+  phones: [{ label: "Phone", phone: "+91 79943 31664" }],
 };
 
 // ────────────────────────────── Support ──────────────────────────────
@@ -428,126 +428,126 @@ export const supportSeo: Seo = {
 export const supportContent: SupportContent = {
   hero: {
     eyebrow: "Support",
-    title: "EalSuite customer support",
-    lead: "Find answers on signing in, user access, accounting, inventory, sales and reports in the EalSuite cloud ERP, or contact our support team for assistance.",
+    title: "EalSuite support",
+    lead: "Quick fixes for common issues, and direct help from our support team.",
   },
   contacts: [
     { label: "Support", email: "support@ealsuite.com" },
     { label: "General enquiries", email: "info@ealsuite.com" },
   ],
   website: "https://ealsuite.com",
-  includeTitle: "Information to include in your request",
+  includeTitle: "What to include in your request",
   include: [
-    "Your company name.",
-    "Your registered email address.",
-    "Your workspace or organization name (if applicable).",
-    "The module where the issue occurred (Finance, Inventory, HR, CRM, etc.).",
-    "A brief description of the issue.",
-    "Steps to reproduce the issue, if possible.",
-    "Screenshots or screen recordings that illustrate the problem.",
+    "Company name.",
+    "Registered email address.",
+    "Workspace or organization name, if applicable.",
+    "The module affected (Finance, Inventory, HR, CRM, etc.).",
+    "A short description of the issue.",
+    "Steps to reproduce it, if possible.",
+    "Screenshots or screen recordings.",
   ],
   doNotSend:
-    "Do not send passwords, one-time passwords (OTPs), API secrets, payment credentials or other sensitive authentication details by email.",
+    "Never email passwords, OTPs, API secrets, payment details or other credentials.",
   topics: [
     {
       id: "signing-in",
       title: "Signing in",
       intro: "If you cannot sign in:",
       steps: [
-        "Confirm that you are using the correct email address.",
-        "Confirm that your password is entered correctly.",
-        "Use the password reset option if you have forgotten your password.",
-        "Contact your organization’s administrator if your account has been disabled.",
-        "Contact support if the issue persists.",
+        "Check you are using the correct email address.",
+        "Check your password.",
+        "Reset your password if you have forgotten it.",
+        "If your account is disabled, contact your administrator.",
+        "If the issue continues, contact support.",
       ],
     },
     {
       id: "password-reset",
       title: "Password reset",
-      intro: "If you cannot access your account after resetting your password:",
+      intro: "If you still cannot sign in after a reset:",
       steps: [
         "Check your inbox and spam folder for the reset email.",
-        "Confirm that the reset link has not expired.",
-        "Request a new password reset link if necessary.",
-        "Contact support if you are still unable to sign in.",
+        "Check the reset link has not expired.",
+        "Request a new link if needed.",
+        "Contact support if you still cannot sign in.",
       ],
     },
     {
       id: "access-permissions",
       title: "User access and permissions",
       intro:
-        "Some features depend on the permissions assigned to your account. If you cannot view a page, perform an action or access a module:",
+        "Access depends on your permissions. If a page or module is unavailable:",
       steps: [
-        "Confirm that you are signed in with the correct account.",
-        "Ask your organization’s administrator to verify your assigned permissions.",
-        "Contact support if the issue appears to be a system error.",
+        "Check you are signed in to the correct account.",
+        "Ask your administrator to check your permissions.",
+        "Contact support if it looks like a system error.",
       ],
     },
     {
       id: "finance-accounting",
       title: "Finance and accounting",
-      intro: "If financial records, invoices, journal entries or reports appear incorrect:",
+      intro: "If records, invoices, journals or reports look incorrect:",
       steps: [
-        "Refresh the page and check the selected financial period.",
-        "Confirm that all required transactions have been completed.",
-        "Review any filters applied to reports.",
-        "Contact support with the affected transaction details and screenshots.",
+        "Refresh the page and check the selected period.",
+        "Check that all related transactions are complete.",
+        "Review any report filters.",
+        "Contact support with the transaction details and screenshots.",
       ],
-      note: "Always verify financial records before making business decisions.",
+      note: "Verify financial records before making business decisions.",
     },
     {
       id: "inventory",
       title: "Inventory management",
-      intro: "If inventory quantities, stock movements or warehouse information appear incorrect:",
+      intro: "If stock quantities, movements or warehouse data look incorrect:",
       steps: [
         "Refresh the inventory page.",
-        "Confirm that recent stock transactions completed successfully.",
-        "Check that the correct warehouse or location is selected.",
-        "Contact support with the affected item code, warehouse and transaction details.",
+        "Check that recent stock transactions completed.",
+        "Check the correct warehouse or location is selected.",
+        "Contact support with the item code, warehouse and transaction details.",
       ],
     },
     {
       id: "sales-orders",
       title: "Sales and orders",
-      intro: "If you have trouble creating, updating or tracking sales orders:",
+      intro: "If you cannot create, update or track a sales order:",
       steps: [
-        "Check that all mandatory fields are completed.",
-        "Check the current order status.",
-        "Confirm that the customer information is accurate.",
-        "Contact support with the order number and details of the issue.",
+        "Complete all mandatory fields.",
+        "Check the order status.",
+        "Check the customer details.",
+        "Contact support with the order number and the issue.",
       ],
     },
     {
       id: "procurement",
       title: "Procurement",
-      intro: "If purchase orders or supplier information are not updating correctly:",
+      intro: "If purchase orders or supplier details are not updating:",
       steps: [
         "Refresh the page.",
-        "Check the supplier information.",
-        "Confirm that approval workflows have been completed where applicable.",
-        "Contact support with the purchase order number and affected supplier details.",
+        "Check the supplier details.",
+        "Check that any required approvals are complete.",
+        "Contact support with the purchase order number and supplier details.",
       ],
     },
     {
       id: "reports-dashboards",
       title: "Reports and dashboards",
-      intro: "If reports or dashboards do not show the expected information:",
+      intro: "If a report or dashboard shows unexpected figures:",
       steps: [
-        "Check the selected filters and date range.",
+        "Check the filters and date range.",
         "Refresh the report.",
-        "Confirm that the required data has been entered into the system.",
-        "Contact support with the report name and a screenshot of the issue.",
+        "Check that the underlying data has been entered.",
+        "Contact support with the report name and a screenshot.",
       ],
     },
     {
       id: "import-export",
       title: "Data import and export",
-      intro: "If you have trouble importing or exporting data:",
+      intro: "If an import or export fails:",
       steps: [
-        "Confirm that the file format is supported.",
-        "Check that all required fields are included.",
-        "Review any validation errors shown during the import.",
-        "Contact support with the file used and any error messages received.",
+        "Check the file format is supported.",
+        "Check all required fields are included.",
+        "Review any validation errors shown.",
+        "Contact support with the file and any error messages.",
       ],
     },
     {
@@ -556,29 +556,29 @@ export const supportContent: SupportContent = {
       intro: "If EalSuite is slow or unresponsive:",
       steps: [
         "Refresh your browser.",
-        "Clear your browser cache if necessary.",
-        "Confirm that your internet connection is stable.",
-        "Use a supported browser with the latest updates.",
-        "Contact support if the issue persists.",
+        "Clear your browser cache if needed.",
+        "Check your internet connection.",
+        "Use an up-to-date supported browser.",
+        "Contact support if the issue continues.",
       ],
     },
     {
       id: "notifications",
       title: "Notifications and emails",
-      intro: "If you are not receiving expected email notifications:",
+      intro: "If expected email notifications do not arrive:",
       steps: [
         "Check your spam or junk folder.",
-        "Check that your email address is correct.",
-        "Ask your administrator to confirm notification settings.",
-        "Contact support if notifications continue to fail.",
+        "Check your email address is correct.",
+        "Ask your administrator to check notification settings.",
+        "Contact support if the problem continues.",
       ],
     },
     {
       id: "signing-out",
       title: "Signing out",
-      intro: "Use the Sign Out option at the end of each session, particularly on a shared or public computer.",
+      intro: "Sign out at the end of each session, especially on a shared or public computer.",
       steps: [],
-      note: "If you believe your account has been accessed without authorization, change your password immediately and contact support.",
+      note: "If you suspect unauthorized access, change your password immediately and contact support.",
     },
   ],
   legal: [
@@ -586,9 +586,9 @@ export const supportContent: SupportContent = {
     { label: "Terms of Use", href: "/terms-of-service/" },
   ],
   responseTimes:
-    "Our support team aims to respond promptly. Resolution times depend on the complexity of the issue and whether further information or verification is required.",
+    "We aim to respond promptly. Resolution time depends on the issue and any details we need from you.",
   securityReminder:
-    "EalSuite will never ask you to share your password, OTP, API keys, authentication codes or other sensitive credentials by email. If you receive a suspicious message claiming to be from EalSuite, contact support@ealsuite.com before taking any action.",
+    "EalSuite will never ask for your password, OTP, API keys or other credentials by email. If a message claiming to be from EalSuite looks suspicious, contact support@ealsuite.com before acting.",
 };
 
 // ──────────────────────────────── Blog ───────────────────────────────
@@ -680,10 +680,10 @@ export const blogSeo: Seo = {
 export const blogContent: BlogContent = {
   hero: {
     eyebrow: "Blog",
-    title: "EalSuite blog: ERP guides and product news",
-    lead: "Product news and articles from the EalSuite team on cloud ERP, accounting, inventory and UAE VAT for businesses in the UAE.",
+    title: "ERP guides and product news",
+    lead: "Product news and practical guides on cloud ERP, accounting, inventory and UAE VAT.",
   },
-  emptyMessage: "No articles published yet.",
+  emptyMessage: "No articles yet.",
 };
 
 // ──────────────────────────── Confirmation ───────────────────────────
@@ -796,11 +796,11 @@ export const confirmationSeo: Seo = {
 export const confirmationContent: ConfirmationContent = {
   title: "Confirmation",
   heading: "Your meeting is confirmed",
-  lead: "Thank you for scheduling a meeting with EalSuite.",
-  body: "We have received your request and sent a calendar invitation to your email address.",
+  lead: "Thank you for booking a meeting with EalSuite.",
+  body: "We have sent a calendar invitation to your email.",
   nextStepsTitle: "Next steps",
   nextSteps: [
-    "Review the meeting details in your inbox",
+    "Check the meeting details in your inbox",
     "Join the meeting at the scheduled time",
     "Contact us to reschedule if required",
   ],
@@ -810,8 +810,8 @@ export const confirmationContent: ConfirmationContent = {
 /** Headings and button labels used on the company pages. */
 export const companyLabels = {
   about: { contactUs: "Contact us", purpose: "Our purpose", principles: "Product principles", team: "Leadership and team", offices: "Our offices" },
-  contact: { demoTitle: "Demo and pricing", demoText: "Select a time in the calendar. We will tailor a demonstration to your business and provide pricing for your team.", offices: "Our offices" },
+  contact: { demoTitle: "Demo and pricing", demoText: "Choose a time. We tailor the demo to your business and provide pricing for your team.", offices: "Our offices" },
   support: { docs: "Product documentation", releases: "Release notes", responseTimes: "Response times", topicsLabel: "Support topics", topics: "Topics", issues: "Common issues and resolutions", security: "Account security" },
-  blog: { updatesNote: "For the latest product updates, consult the release notes or the documentation.", releases: "Release notes", docs: "Documentation" },
+  blog: { updatesNote: "For product updates, see the release notes or documentation.", releases: "Release notes", docs: "Documentation" },
   confirmation: { home: "Return to home", features: "Explore features" },
 };

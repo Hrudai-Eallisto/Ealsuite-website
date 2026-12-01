@@ -103,52 +103,52 @@ export const featuresSeo: Seo = {
 export const featuresHero = {
   eyebrow: "Features",
   title: "Cloud ERP features for UAE businesses",
-  lead: "EalSuite is a cloud ERP with sales and CRM, purchasing, inventory, accounting, UAE VAT, projects, HR and payroll on one platform, for UAE businesses from startups to large enterprises.",
+  lead: "Sales and CRM, purchasing, inventory, accounting, UAE VAT, projects, HR and payroll on one cloud platform.",
 };
 
 export const featureModules: FeatureModule[] = [
   {
     id: "sales",
     name: "Sales & CRM",
-    summary: "Capture enquiries, schedule meetings and issue quotations from a single workspace.",
+    summary: "Capture enquiries, book meetings and issue quotations from one workspace.",
     features: [
-      { title: "Leads management", text: "Record and follow up every prospective client enquiry." },
+      { title: "Leads", text: "Record and follow up every enquiry." },
       { title: "Appointments", text: "Schedule, track and follow up client meetings." },
-      { title: "Quotations", text: "Prepare and manage pricing proposals in one place." },
+      { title: "Quotations", text: "Prepare and manage price proposals." },
     ],
-    crop: "leadStages",
+    crop: "quoteConvert",
     docs: "sales/overview",
   },
   {
     id: "purchase",
     name: "Purchase",
-    summary: "Control purchase requests and orders, and manage supplier relationships.",
+    summary: "Control purchase requests, orders and supplier relationships.",
     features: [
-      { title: "Purchase management", text: "Automate the flow of purchase requests and orders." },
-      { title: "Vendor management", text: "Maintain vendor records and supplier relationships." },
+      { title: "Purchase management", text: "Automate purchase requests and orders." },
+      { title: "Vendor management", text: "Keep supplier records and relationships in one place." },
     ],
-    crop: "topSuppliers",
+    crop: "purchaseOrder",
     docs: "purchase/overview",
   },
   {
     id: "inventory",
     name: "Inventory",
-    summary: "Track stock by location and replenish before shortages occur.",
+    summary: "Track stock by location and reorder before you run short.",
     features: [
-      { title: "Inventory tracking", text: "Monitor stock levels across warehouses at all times." },
-      { title: "Reorder levels", text: "Trigger replenishment automatically to maintain optimal stock levels." },
+      { title: "Stock tracking", text: "See stock levels across every warehouse." },
+      { title: "Reorder levels", text: "Trigger replenishment automatically when stock runs low." },
     ],
-    crop: "topItems",
+    crop: "stockAlert",
     docs: "inventory/overview",
   },
   {
     id: "accounting",
     name: "Accounting & Finance",
-    summary: "Record every transaction, payment and invoice in a single ledger.",
+    summary: "Every transaction, payment and invoice in one ledger.",
     features: [
-      { title: "General ledger", text: "A central record of all financial transactions." },
-      { title: "Accounts payable and receivable", text: "Track incoming and outgoing payments in one view." },
-      { title: "Invoicing", text: "Issue clear, professional invoices that meet regulatory requirements." },
+      { title: "General ledger", text: "One record of every financial transaction." },
+      { title: "Payables and receivables", text: "Track what you owe and what you are owed." },
+      { title: "Invoicing", text: "Issue clear invoices that meet regulatory requirements." },
     ],
     crop: "balances",
     docs: "accounting/overview",
@@ -156,34 +156,39 @@ export const featureModules: FeatureModule[] = [
   {
     id: "tax",
     name: "Tax & Compliance",
-    summary: "Configure taxes in line with local regulations, including UAE VAT.",
+    summary: "Set up taxes to local rules, including UAE VAT.",
     features: [
-      { title: "Taxation", text: "Define taxes that follow local regulations such as VAT." },
-      { title: "UAE VAT compliance", text: "Maintain accurate records across the general ledger, AP/AR and invoicing for UAE VAT compliance." },
+      { title: "Taxation", text: "Define taxes to local rules, such as VAT." },
+      { title: "UAE VAT compliance", text: "Accurate VAT records across the ledger, payables, receivables and invoices." },
+      { title: "VAT 201 return", text: "Build VAT 201 from invoices and bills, by emirate and with reverse charge." },
+      { title: "E-invoicing on request", text: "UAE e-invoicing is available on request. Our team enables it for you." },
     ],
+    crop: "vat201",
   },
   {
     id: "projects",
     name: "Projects",
     summary: "Plan work, assign resources and keep budgets and deadlines on track.",
     features: [
-      { title: "Task allocation", text: "Assign tasks and monitor progress through to completion." },
-      { title: "Resource management", text: "Allocate workforce, materials and funds efficiently." },
-      { title: "Budgeting", text: "Set project budgets and keep expenditure under control." },
-      { title: "Progress tracking", text: "Monitor milestones and deadlines to keep projects on schedule." },
+      { title: "Task allocation", text: "Assign tasks and follow them to completion." },
+      { title: "Resource management", text: "Allocate people, materials and funds." },
+      { title: "Budgeting", text: "Set project budgets and control spending." },
+      { title: "Progress tracking", text: "Track milestones and deadlines." },
     ],
+    crop: "projectTiles",
     docs: "project-management",
   },
   {
     id: "hr",
     name: "HR & Payroll",
-    summary: "Manage employee records, leave, payroll and visa status in one place.",
+    summary: "Employee records, leave, payroll and visa status in one place.",
     features: [
-      { title: "Employee data management", text: "Store and retrieve employee records from a central location." },
-      { title: "Leave management (Beta)", text: "Submit, approve and track leave requests." },
-      { title: "Payroll processing (Beta)", text: "Automate salary processing with accurate tax and allowance calculations." },
-      { title: "Visa and work permit tracking", text: "Monitor visa and work permit status to support compliance." },
+      { title: "Employee records", text: "Keep every employee record in one place." },
+      { title: "Leave (Beta)", text: "Submit, approve and track leave requests." },
+      { title: "Payroll (Beta)", text: "Automate salaries, including tax and allowance calculations." },
+      { title: "Visas and work permits", text: "Track visa and work permit status for compliance." },
     ],
+    crop: "payroll",
   },
   {
     id: "reports",
@@ -191,7 +196,7 @@ export const featureModules: FeatureModule[] = [
     summary: "Measure sales and financial performance.",
     features: [
       { title: "Sales analytics", text: "Analyse sales performance in detail." },
-      { title: "Financial reporting", text: "Report on key figures such as profit and cash flow." },
+      { title: "Financial reporting", text: "Report on profit, cash flow and other key figures." },
     ],
     crop: "profitLoss",
     docs: "reports/overview",
@@ -199,34 +204,36 @@ export const featureModules: FeatureModule[] = [
   {
     id: "integrations",
     name: "API & Integrations",
-    summary: "Connect EalSuite to your other software through the EalSuite API and built-in messaging.",
+    summary: "Connect EalSuite to your systems through the API, built-in messaging and everyday tools.",
     features: [
-      { title: "EalSuite API (Beta)", text: "Connect other business applications to EalSuite. Developer documentation for the API is being prepared and will be published on docs.ealsuite.com." },
-      { title: "SMS and WhatsApp", text: "Reach customers through built-in SMS and WhatsApp messaging." },
-      { title: "Custom integrations", text: "Integrate EalSuite with the systems you already run." },
+      { title: "EalSuite API", text: "Create and update documents, payments, journals, customers and items from your systems, within user permissions." },
+      { title: "Your everyday tools", text: "Works with GitHub, Zoom and Slack." },
+      { title: "SMS and WhatsApp", text: "Message customers by SMS and WhatsApp from EalSuite." },
+      { title: "Custom integrations", text: "Connect EalSuite to the systems you already run." },
     ],
+    docs: "developer/api/overview",
   },
 ];
 
 export const featuresFaqs: Faq[] = [
   {
     q: "Which industries can use EalSuite?",
-    a: "EalSuite serves a wide range of industries, including trading and wholesale distribution, manufacturing and professional services, from startups to large enterprises.",
+    a: "Trading, wholesale distribution, manufacturing and professional services, from startups to large enterprises.",
   },
   {
     q: "What makes EalSuite different from other ERP systems in the UAE?",
-    a: "EalSuite is an integrated, scalable system designed for local requirements such as VAT compliance and visa tracking.",
+    a: "It is one scalable system built for local requirements such as VAT compliance and visa tracking.",
   },
   {
     q: "Does EalSuite support UAE tax compliance?",
-    a: "Yes. The Accounting module includes taxation features for UAE VAT, alongside the general ledger, AP/AR and invoicing.",
+    a: "Yes. UAE VAT is handled across the general ledger, AP/AR and invoicing.",
   },
   {
     q: "Can I integrate EalSuite with other applications?",
-    a: "Yes. EalSuite supports API integration (Beta), SMS and WhatsApp messaging, and custom integrations with your existing tools.",
+    a: "Yes. The EalSuite API is documented on docs.ealsuite.com. EalSuite also works with GitHub, Zoom and Slack, and includes SMS and WhatsApp messaging.",
   },
   {
     q: "Can EalSuite manage employee data and payroll?",
-    a: "Yes. The HR & Payroll module covers employee records, leave requests, payroll processing (Beta) and visa and work permit tracking.",
+    a: "Yes. HR & Payroll covers employee records, leave, payroll (Beta) and visa and work permit tracking.",
   },
 ];

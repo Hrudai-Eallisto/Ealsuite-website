@@ -15,7 +15,10 @@ export type Faq = { q: string; a: string };
 export type CropId =
   | "cashCards" | "cheques" | "cashFlow" | "profitLoss" | "receivables" | "payables"
   | "leadStages" | "lostLeads" | "salesPurchases" | "leadKpis" | "balances" | "topItems"
-  | "topCustomers" | "topSuppliers" | "latestCashIn" | "latestCashOut" | "sidebar" | "dashboard";
+  | "topCustomers" | "topSuppliers" | "latestCashIn" | "latestCashOut" | "sidebar" | "dashboard"
+  | "quoteConvert" | "taxInvoice" | "pdcCheques" | "vat201" | "purchaseOrder" | "inventoryWarehouse"
+  | "stockAlert" | "warehouseStock" | "projectTiles" | "projectList" | "payroll" | "reconciliation"
+  | "balanceSheet" | "retailInvoice";
 
 export type SolutionPage = {
   slug: string; // URL path, e.g. "/manufacturing-erp-uae/"
@@ -34,7 +37,7 @@ export type SolutionPage = {
   benefits: (Item & { value?: string })[];
   faqs: Faq[];
   /** Verbatim customer quotes from the old page, if any. */
-  testimonials?: { quote: string; name: string; company: string }[];
+  testimonials?: { quote: string; name: string; company: string; /** Verbatim English, when `quote` is a translation. */ original?: string }[];
 };
 
 export type FeatureModule = {

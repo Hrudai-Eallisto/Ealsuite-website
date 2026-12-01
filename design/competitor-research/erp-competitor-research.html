@@ -1,0 +1,423 @@
+<title>EalSuite Competitive Landscape</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Raleway:wght@600;700;800&display=swap">
+<style>
+/* Layout: single reading column (~72ch) with full-width matrix that scrolls inside its own frame. */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --ink: #14202e;
+  --muted: #5a6878;
+  --line: #dde2e9;
+  --accent: #0b6e72;
+  --accent-soft: #e2f1f1;
+  --good: #1d7a3e; --good-bg: #e3f3e8;
+  --warn: #8a5a00; --warn-bg: #fbf0d9;
+  --bad: #a3322a; --bad-bg: #fbe5e3;
+  --na: #5a6878; --na-bg: #eceff3;
+  --ours: #eef6f6;
+  --f-display: "Raleway", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f151c; --surface: #16202a; --ink: #e5ebf1; --muted: #9aa8b7; --line: #2a3644;
+  --accent: #4fc1c4; --accent-soft: #163236;
+  --good: #6fd08f; --good-bg: #173322; --warn: #e9b65a; --warn-bg: #3a2d14;
+  --bad: #f08a80; --bad-bg: #3d1c1a; --na: #9aa8b7; --na-bg: #222d39; --ours: #152a2e;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f151c; --surface: #16202a; --ink: #e5ebf1; --muted: #9aa8b7; --line: #2a3644;
+  --accent: #4fc1c4; --accent-soft: #163236;
+  --good: #6fd08f; --good-bg: #173322; --warn: #e9b65a; --warn-bg: #3a2d14;
+  --bad: #f08a80; --bad-bg: #3d1c1a; --na: #9aa8b7; --na-bg: #222d39; --ours: #152a2e;
+  color-scheme: dark }
+
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--f-body); }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 48px; }
+.col { max-width: 74ch; display: grid; gap: 14px; min-width: 0; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(28px, 4.5vw, 42px); font-weight: 800; letter-spacing: -0.01em; }
+h2 { font-size: 24px; font-weight: 700; }
+h3 { font-size: 17px; font-weight: 700; }
+p { margin: 0; }
+.eyebrow { font: 500 12px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.lead { font-size: 17px; color: var(--muted); }
+.meta { font: 12px var(--f-mono); color: var(--muted); }
+a { color: var(--accent); }
+ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+strong { font-weight: 600; }
+
+.findings { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.finding { display: grid; grid-template-columns: 2.2em 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.finding b { font: 600 14px var(--f-mono); color: var(--accent); }
+
+/* timeline */
+.timeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.tl { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.tl .d { font: 600 15px var(--f-mono); }
+.tl .w { font-size: 13px; color: var(--muted); }
+.tl.now { border-color: var(--accent); box-shadow: inset 0 3px 0 var(--accent); }
+.callout { background: var(--accent-soft); border-radius: 8px; padding: 16px 18px; display: grid; gap: 6px; }
+
+/* matrix */
+.tablebox { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; min-width: 1060px; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+thead th { font: 500 11.5px var(--f-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); background: var(--surface); position: sticky; top: 0; }
+tbody th { font-weight: 600; white-space: nowrap; }
+tbody th small { display: block; font: 400 12px var(--f-body); color: var(--muted); white-space: normal; }
+tr.group td { font: 600 12px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); background: var(--bg); padding-block: 8px; }
+tr.ours { background: var(--ours); }
+td.price { font-family: var(--f-mono); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.chip { display: inline-block; font: 500 11.5px var(--f-mono); padding: 2px 7px; border-radius: 4px; white-space: nowrap; }
+.y { color: var(--good); background: var(--good-bg); }
+.p { color: var(--warn); background: var(--warn-bg); }
+.n { color: var(--bad); background: var(--bad-bg); }
+.u { color: var(--na); background: var(--na-bg); }
+td .note { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); align-items: center; }
+
+/* battlecards */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.card .k { font: 500 11.5px var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.card p { font-size: 14px; }
+
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.two > div { display: grid; gap: 10px; align-content: start; min-width: 0; }
+
+.rubric { display: grid; gap: 8px; }
+.rrow { display: grid; grid-template-columns: minmax(0, 1fr) 46px 140px; gap: 12px; align-items: center; font-size: 14px; }
+.bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.rrow .pct { font: 500 13px var(--f-mono); text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) { .rrow { grid-template-columns: minmax(0,1fr) 40px; } .rrow .bar { grid-column: 1 / -1; } }
+
+ol.recs { margin: 0; padding-left: 22px; display: grid; gap: 12px; }
+ol.recs li::marker { font: 600 14px var(--f-mono); color: var(--accent); }
+.sources { font-size: 13px; color: var(--muted); }
+.sources ul { gap: 4px; }
+.sources a { word-break: break-all; }
+</style>
+
+<div class="wrap">
+
+<header class="col">
+  <span class="eyebrow">Competitive research · UAE / GCC and India · 23 Nov 2026</span>
+  <h1>How EalSuite stacks up against 15 ERPs UAE buyers shortlist</h1>
+  <p class="lead">Pricing, compliance, module breadth and weak spots for the global suites, the SME cloud apps and the regional players, plus what that means for EalSuite's positioning and website.</p>
+  <p class="meta">Sources: vendor pricing pages, UAE Ministry of Finance, Big-4 tax alerts, G2 / Capterra reviews and partner rate cards. Marked "unverified" where only one third-party source was found.</p>
+</header>
+
+<section class="col">
+  <span class="eyebrow">Key findings</span>
+  <h2>Five things that matter most</h2>
+  <div class="findings">
+    <div class="finding"><b>1</b><p><strong>UAE e-invoicing is now the main buying trigger.</strong> Businesses under AED 50M revenue must appoint an Accredited Service Provider (ASP) by <strong>31 Mar 2027</strong> and go live <strong>1 Jul 2027</strong>. The fine for not having an ASP is AED 5,000 a month. Every SME ERP evaluation in the next 8 months will ask "how do you handle this?"</p></div>
+    <div class="finding"><b>2</b><p><strong>The direct low-cost rivals are already accredited ASPs.</strong> Zoho, Tally, Wafeq and Focus Softnet are on the MoF list of 88 providers. EalSuite is not, and has no public e-invoicing statement. This is the single biggest gap.</p></div>
+    <div class="finding"><b>3</b><p><strong>The big suites localize the UAE through partners.</strong> Business Central's VAT 201 and Arabic invoices come from AppSource add-ons. NetSuite has no Arabic UI. Odoo has no native UAE e-invoicing. Their real cost is licence plus partner plus ASP connector (AED 25k–550k to implement).</p></div>
+    <div class="finding"><b>4</b><p><strong>EalSuite's "one system, built for the UAE, set up by us" story is a real gap in the market.</strong> Zoho needs four apps and bills, QuickBooks and Xero lack inventory depth and Arabic, Tally is desktop-first, and Odoo depends on partners.</p></div>
+    <div class="finding"><b>5</b><p><strong>EalSuite is invisible in comparison content.</strong> It appears in none of the 15+ "best ERP UAE" pages that rank, has zero G2 reviews, and its directory listings place the vendor in India.</p></div>
+  </div>
+</section>
+
+<section class="col" style="max-width:none">
+  <span class="eyebrow">The deadline</span>
+  <h2>UAE e-invoicing timeline</h2>
+  <p style="max-width:74ch">Peppol 5-corner model, PINT AE format (Ministerial Decisions 243 and 244 of 2025). Every business sends invoices through an accredited ASP.</p>
+  <div class="timeline">
+    <div class="tl"><span class="d">1 Jul 2026</span><span class="w">Voluntary pilot opens</span></div>
+    <div class="tl"><span class="d">30 Oct 2026</span><span class="w">Revenue ≥ AED 50M: appoint ASP (passed)</span></div>
+    <div class="tl now"><span class="d">1 Jan 2027</span><span class="w">Revenue ≥ AED 50M: go live</span></div>
+    <div class="tl now"><span class="d">31 Mar 2027</span><span class="w">Revenue &lt; AED 50M: appoint ASP</span></div>
+    <div class="tl now"><span class="d">1 Jul 2027</span><span class="w">Revenue &lt; AED 50M: go live</span></div>
+    <div class="tl"><span class="d">1 Oct 2027</span><span class="w">Government entities go live (unverified against MoF)</span></div>
+  </div>
+  <div class="callout" style="max-width:74ch">
+    <strong>October 2026 amendments</strong>
+    <p>The UAE data-residency requirement for e-invoice data was removed, and white-label ASP solutions are now allowed. White-labelling makes an ASP partnership a realistic path for EalSuite without its own accreditation.</p>
+  </div>
+</section>
+
+<section style="display:grid;gap:14px;min-width:0">
+  <span class="eyebrow">Comparison matrix</span>
+  <h2>Side by side</h2>
+  <div class="legend">
+    <span><span class="chip y">Yes</span> native</span>
+    <span><span class="chip p">Partner</span> add-on or third party</span>
+    <span><span class="chip n">No</span></span>
+    <span><span class="chip u">?</span> not confirmed</span>
+  </div>
+  <div class="tablebox">
+  <table>
+    <thead><tr>
+      <th>Product</th><th>Entry price</th><th>Implementation</th><th>UAE VAT 201</th><th>Arabic</th><th>MoF ASP</th><th>Inventory · Mfg · Projects · HR</th><th>Main weakness</th>
+    </tr></thead>
+    <tbody>
+      <tr class="ours">
+        <th>EalSuite<small>UAE/GCC + India cloud ERP</small></th>
+        <td class="price">Quote-based</td>
+        <td>Vendor-led setup, migration and training</td>
+        <td><span class="chip y">Yes</span><span class="note">Plus Bahrain VAT return</span></td>
+        <td><span class="chip y">Invoices</span><span class="note">Bilingual print; UI not confirmed</span></td>
+        <td><span class="chip n">No</span><span class="note">Not on list; plan unstated</span></td>
+        <td>All four; payroll and leave in beta</td>
+        <td>No e-invoicing story, no reviews, no public pricing</td>
+      </tr>
+
+      <tr class="group"><td colspan="8">SME cloud and accounting</td></tr>
+      <tr>
+        <th>Zoho<small>Books, Inventory, Payroll, One</small></th>
+        <td class="price">AED 60/org/mo (3 users), free under AED 200k revenue</td>
+        <td>Self-serve or partner</td>
+        <td><span class="chip y">Yes</span><span class="note">Direct VAT filing</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Yes</span><span class="note">E-invoice add-on from AED 41/100 txns</span></td>
+        <td>Separate apps; WPS in Payroll; weak manufacturing</td>
+        <td>Fragmented apps and bills, re-entry between apps</td>
+      </tr>
+      <tr>
+        <th>TallyPrime</th>
+        <td class="price">AED 78/mo or AED 2,340 perpetual (Silver)</td>
+        <td>Reseller network</td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Invoices</span></td>
+        <td><span class="chip y">Yes</span><span class="note">Some pages still "coming soon"</span></td>
+        <td>Inventory and basic payroll; no CRM or projects</td>
+        <td>Desktop-first; "cloud" is hosted desktop</td>
+      </tr>
+      <tr>
+        <th>Odoo<small>Standard / Custom</small></th>
+        <td class="price">≈ $16.90–32/user/mo list (UAE, USD)</td>
+        <td>Partner: AED 25k–180k, plus AED 8k–40k/yr support</td>
+        <td><span class="chip p">Export</span><span class="note">FTA-format report, manual filing</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip n">No</span><span class="note">Third-party connectors</span></td>
+        <td>Broadest; WPS via paid third-party app</td>
+        <td>Customization breaks upgrades; total cost well above licence; Sept 2026 price rise</td>
+      </tr>
+      <tr>
+        <th>ERPNext<small>Frappe, open source</small></th>
+        <td class="price">No licence; hosting by compute</td>
+        <td>Technical partner needed</td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip n">No</span></td>
+        <td>Full ERP incl. HRMS</td>
+        <td>Plain UI, painful upgrades, needs in-house or partner skills</td>
+      </tr>
+      <tr>
+        <th>Wafeq<small>Riyadh / UAE FZ-LLC</small></th>
+        <td class="price">AED 69–249/mo</td>
+        <td>Self-serve</td>
+        <td><span class="chip y">Yes</span><span class="note">Plus corporate tax</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td>Inventory, payroll, projects; no manufacturing</td>
+        <td>Accounting-first; thin payroll; few reviews</td>
+      </tr>
+      <tr>
+        <th>Daftra<small>Egypt / KSA</small></th>
+        <td class="price">$20–70/seat/mo</td>
+        <td>Self-serve</td>
+        <td><span class="chip u">?</span><span class="note">Claims EmaraTax filing</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip n">No</span><span class="note">Claims ASP status, not on MoF list</span></td>
+        <td>Broad; manufacturing on Premium</td>
+        <td>ASP claim contradicts MoF list</td>
+      </tr>
+      <tr>
+        <th>QuickBooks Online</th>
+        <td class="price">≈ AED 70–279/mo (unverified)</td>
+        <td>Self-serve</td>
+        <td><span class="chip p">Basic</span></td>
+        <td><span class="chip n">No</span></td>
+        <td><span class="chip n">No</span><span class="note">Intuit: no 2026 plan</span></td>
+        <td>Basic inventory only</td>
+        <td>No Arabic, no e-invoicing, no UAE payroll</td>
+      </tr>
+      <tr>
+        <th>Xero</th>
+        <td class="price">≈ $29–82/mo (USD)</td>
+        <td>Self-serve or advisor</td>
+        <td><span class="chip p">Partial</span><span class="note">Filing marked "coming soon"</span></td>
+        <td><span class="chip n">No</span></td>
+        <td><span class="chip n">No</span></td>
+        <td>Basic inventory; no UAE payroll</td>
+        <td>Billed in USD; no Arabic</td>
+      </tr>
+
+      <tr class="group"><td colspan="8">Global mid-market suites</td></tr>
+      <tr>
+        <th>Dynamics 365 Business Central</th>
+        <td class="price">$80 / $110 /user/mo (Essentials / Premium)</td>
+        <td>Partner only: AED 90k–550k, 2–6 months</td>
+        <td><span class="chip p">Partner</span><span class="note">AppSource localization packs</span></td>
+        <td><span class="chip p">Partner</span></td>
+        <td><span class="chip n">No</span><span class="note">Via Pagero / Avalara</span></td>
+        <td>Full ERP</td>
+        <td>Results depend on partner; reporting needs Power BI</td>
+      </tr>
+      <tr>
+        <th>Oracle NetSuite</th>
+        <td class="price">≈ $129/user/mo + base licence (quote)</td>
+        <td>$25k–200k+; e-invoicing project $20–45k</td>
+        <td><span class="chip y">Yes</span><span class="note">Tax Reports SuiteApp</span></td>
+        <td><span class="chip n">No UI</span><span class="note">Arabic PDF fields only</span></td>
+        <td><span class="chip n">No</span><span class="note">UAE SuiteApp via Avalara (2026.2)</span></td>
+        <td>Full ERP, multi-entity</td>
+        <td>Cost, renewal hikes over 100% reported</td>
+      </tr>
+      <tr>
+        <th>SAP Business One</th>
+        <td class="price">≈ $1,140–3,213/user perpetual, or $91–188/user/mo</td>
+        <td>Partner only; ≈ AED 350–600k for 50 users (unverified)</td>
+        <td><span class="chip p">Partner</span></td>
+        <td><span class="chip u">?</span></td>
+        <td><span class="chip p">Partner</span><span class="note">SAP MENA is an ASP; B1 needs add-on</span></td>
+        <td>Full ERP; weak CRM</td>
+        <td>Dated UI, high cost of ownership</td>
+      </tr>
+      <tr>
+        <th>Sage 300 / Intacct</th>
+        <td class="price">Quote-based</td>
+        <td>Partner only</td>
+        <td><span class="chip y">Yes</span><span class="note">Sage 300 FTA-accredited since 2018</span></td>
+        <td><span class="chip u">?</span></td>
+        <td><span class="chip n">No</span><span class="note">Partner integration "in development"</span></td>
+        <td>Finance-led; Intacct is finance only</td>
+        <td>Dated Windows UI (300); G2 3.8</td>
+      </tr>
+
+      <tr class="group"><td colspan="8">Regional ERPs</td></tr>
+      <tr>
+        <th>Focus Softnet<small>Focus X / Focus 9, Dubai</small></th>
+        <td class="price">Quote-based</td>
+        <td>Vendor, GCC offices</td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td>Full ERP with retail, construction, manufacturing</td>
+        <td>Slow implementations; G2 3.6, Capterra 3.7</td>
+      </tr>
+      <tr>
+        <th>FirstBit<small>UAE, construction focus</small></th>
+        <td class="price">Quote-based</td>
+        <td>Vendor-led</td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip p">Partner</span><span class="note">Flick, DocFlow, TronStride</span></td>
+        <td>Construction (BOQ, IPC, retention); WPS file</td>
+        <td>Narrow outside contracting</td>
+      </tr>
+      <tr>
+        <th>Axolon<small>Dubai, since 2007</small></th>
+        <td class="price">Quote-based</td>
+        <td>Vendor-led</td>
+        <td><span class="chip y">Yes</span></td>
+        <td><span class="chip u">?</span></td>
+        <td><span class="chip n">No</span></td>
+        <td>Broad incl. real estate</td>
+        <td>Few reviews; low visibility</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="meta">Qoyod (KSA) is excluded: its UAE product is marked "Soon". Prices exclude VAT; USD prices are list prices before regional promotions.</p>
+</section>
+
+<section class="col" style="max-width:none">
+  <span class="eyebrow">Battlecards</span>
+  <h2>How to position against each rival</h2>
+  <div class="cards">
+    <div class="card"><span class="k">vs Zoho</span><h3>One system, not four subscriptions</h3><p>Zoho is cheap and an ASP, but Books, Inventory, CRM and Payroll are separate apps with separate bills and sync gaps. Lead with a single database and one invoice from EalSuite. Must answer e-invoicing first or lose on compliance.</p></div>
+    <div class="card"><span class="k">vs Tally</span><h3>Keep the shortcuts, lose the desktop</h3><p>Tally's base is large in the UAE and India, and its cloud is hosted desktop. EalSuite already has Tally-style shortcuts and opening-balance migration. Add CRM, projects, manufacturing and browser access to the pitch. Tally is an ASP, so e-invoicing parity is required.</p></div>
+    <div class="card"><span class="k">vs Odoo</span><h3>Predictable cost, no partner layer</h3><p>Odoo's licence is cheap; its UAE projects run AED 25k–180k through partners, upgrades break customizations, WPS needs third-party apps and e-invoicing needs paid connectors. EalSuite's own team does setup, and updates arrive every two weeks with nothing to upgrade.</p></div>
+    <div class="card"><span class="k">vs Business Central · NetSuite · SAP B1</span><h3>UAE built in, not bolted on</h3><p>Their UAE VAT layouts, Arabic invoices and e-invoicing come from partner apps and ASP connectors, each with its own fee. Implementation starts near AED 90k and runs months. EalSuite fits companies that want ERP depth without a six-figure project.</p></div>
+    <div class="card"><span class="k">vs Wafeq · QuickBooks · Xero</span><h3>When you outgrow accounting</h3><p>These are accounting tools with light inventory. Target growing traders, distributors and manufacturers who need stock, purchasing, production and projects in one place. QuickBooks and Xero also lack Arabic and UAE e-invoicing.</p></div>
+    <div class="card"><span class="k">vs Focus Softnet · FirstBit · Axolon</span><h3>Modern cloud, fast releases</h3><p>Regional ERPs match on local presence. Differentiate on cloud-native UI, the public two-week release cadence, the no-code app builder, and India coverage for UAE–India groups. FirstBit owns construction; avoid competing there head-on.</p></div>
+  </div>
+</section>
+
+<section class="two">
+  <div>
+    <span class="eyebrow">EalSuite today</span>
+    <h2>Where EalSuite wins</h2>
+    <ul>
+      <li>UAE VAT 201, Bahrain VAT and GCC place-of-supply rules built and maintained in the product, where Business Central and SAP rely on partner packs.</li>
+      <li>Sales, purchase, inventory, accounting, manufacturing, projects, HR and leads in one database, where Zoho uses separate apps.</li>
+      <li>Arabic, English and bilingual tax invoices with the dirham symbol.</li>
+      <li>Setup, migration and training by the vendor's own team, with no partner markup.</li>
+      <li>Tally-style shortcuts and opening-balance migration for Tally switchers.</li>
+      <li>Releases every two weeks, documented publicly.</li>
+      <li>No-code app builder (Axle), Form Rules and SMS/WhatsApp messaging built in.</li>
+    </ul>
+  </div>
+  <div>
+    <span class="eyebrow">Gaps to close</span>
+    <h2>Where EalSuite is exposed</h2>
+    <ul>
+      <li><strong>E-invoicing:</strong> not an accredited ASP and no published partner or roadmap. Rivals at every price point have an answer.</li>
+      <li><strong>Payroll:</strong> payroll and leave are in beta, and WPS SIF support is not confirmed. Zoho Payroll sells WPS for AED 35 a month.</li>
+      <li><strong>Pricing:</strong> quote-only, while Zoho, Wafeq and Tally publish AED prices. Kladana's buyer rubric gives 10% to clear AED pricing.</li>
+      <li><strong>Social proof:</strong> zero G2 or Capterra reviews.</li>
+      <li><strong>Directory listings:</strong> G2, SourceForge and Slashdot list the vendor as Eallisto Informatics, India, which undercuts "built for the UAE".</li>
+      <li><strong>API:</strong> in beta, with docs not yet published.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="col">
+  <span class="eyebrow">Buyer criteria</span>
+  <h2>What UAE SME buyers weigh</h2>
+  <p>Kladana's weighted rubric is the most explicit buyer model published. Other guides add implementation time, total cost of ownership, multi-company setup and WPS payroll.</p>
+  <div class="rubric">
+    <div class="rrow"><span>Localization and VAT readiness (FTA VAT, Arabic)</span><span class="pct">25%</span><span class="bar"><i style="width:100%"></i></span></div>
+    <div class="rrow"><span>Industry fit</span><span class="pct">20%</span><span class="bar"><i style="width:80%"></i></span></div>
+    <div class="rrow"><span>Ease of use and low-code customization</span><span class="pct">15%</span><span class="bar"><i style="width:60%"></i></span></div>
+    <div class="rrow"><span>Integrations</span><span class="pct">15%</span><span class="bar"><i style="width:60%"></i></span></div>
+    <div class="rrow"><span>Local support and bilingual helpdesk</span><span class="pct">15%</span><span class="bar"><i style="width:60%"></i></span></div>
+    <div class="rrow"><span>Clear AED pricing, no hidden fees</span><span class="pct">10%</span><span class="bar"><i style="width:40%"></i></span></div>
+  </div>
+  <p class="meta">Typical ranges quoted in these guides: cloud AED 150–500 per user per month; on-premise AED 20k–100k+.</p>
+</section>
+
+<section class="col">
+  <span class="eyebrow">Search visibility</span>
+  <h2>Who owns "best ERP UAE"</h2>
+  <p>Almost every ranking page is vendor or reseller content: Kladana, FirstBit, Virtuzone, Peniel Tech, VasyERP, Bayzat, Alaan, Branex, Truebays, plus Hashnode, dev.to and OurCodeWorld posts and the Capterra.ae directory. None mention EalSuite. Because these are marketing pages, the field is open to EalSuite's own comparison pages and to outreach for listing.</p>
+</section>
+
+<section class="col">
+  <span class="eyebrow">Recommendations</span>
+  <h2>What to do next</h2>
+  <ol class="recs">
+    <li><strong>Decide and publish the e-invoicing answer before the March 2027 deadline.</strong> Either a white-label or partner ASP (allowed since the October amendments) or own accreditation. Then put "e-invoicing ready" on the home page, features page and every comparison page.</li>
+    <li><strong>Build "EalSuite vs" pages</strong> for Zoho, Tally, Odoo and Business Central in English and Arabic, following the site's rule that every claim is backed by release notes or docs. Add a "Tally alternative" landing page; the FAQ already answers it.</li>
+    <li><strong>Fix directory profiles</strong> on G2, SourceForge and Slashdot to show the UAE entity, then ask current customers for G2 and Capterra reviews.</li>
+    <li><strong>Confirm WPS SIF output</strong> in payroll and move payroll out of beta, or say clearly it is coming. WPS is a recurring UAE buyer criterion.</li>
+    <li><strong>Publish a starting price or price band in AED.</strong> Quote-only loses the self-serve shortlist to Zoho, Wafeq and Tally.</li>
+    <li><strong>Pitch the listicle owners</strong> (Virtuzone, Kladana, Capterra.ae) for inclusion once reviews and e-invoicing are in place.</li>
+  </ol>
+</section>
+
+<section class="col sources">
+  <span class="eyebrow">Sources</span>
+  <ul>
+    <li>MoF accredited ASP list: <a href="https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/">mof.gov.ae</a> · MoF amendments: <a href="https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/">mof.gov.ae</a> · Deloitte: <a href="https://www.deloitte.com/middle-east/en/services/tax/perspectives/uae-e-invoicing-asp-appointment-deadline-extended-but-go-live-remains-01012027.html">deadline extension</a> · KPMG: <a href="https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-uae-phased-implementation-of-e-invoicing-beginning-january-1-2027.html">phased implementation</a> · The National: <a href="https://thenationalnews.com/business/2026/10/19/uae-amends-e-invoicing-regulations-as-implementation-deadline-draws-closer">October amendments</a></li>
+    <li>Zoho Books UAE pricing: <a href="https://www.zoho.com/ae/books/pricing">zoho.com/ae</a> · Zoho Payroll UAE: <a href="https://www.zoho.com/en-ae/payroll/pricing/">zoho.com/en-ae</a> · Zoho UAE data centres: <a href="https://www.manageengine.com/news/zohocorporation-opens-datacentres-in-uae.html">manageengine.com</a></li>
+    <li>Odoo pricing and 2026 rise: <a href="https://oec.sh/odoo-pricing/united-arab-emirates">oec.sh</a>, <a href="https://oec.sh/blog/odoo-price-hike-2026-09">oec.sh</a> · UAE localization: <a href="https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/united_arab_emirates.html">odoo.com</a> · Implementation costs: <a href="https://www.penieltech.com/blog/odoo-software-price-dubai/">penieltech.com</a></li>
+    <li>Tally MENA: <a href="https://tallysolutions.com/mena/tally-monthly-subscription/">subscription</a>, <a href="https://tallysolutions.com/mena/vat-software-in-uae/">VAT</a> · ERPNext UAE: <a href="https://docs.frappe.io/erpnext/united_arab_emirates.md">docs.frappe.io</a></li>
+    <li>QuickBooks UAE e-invoicing: <a href="https://quickbooks.intuit.com/learn-support/en-us/other-questions/will-qbo-integrate-with-the-uae-fta-s-mandatory-e-invoicing/00/1591789">Intuit community</a> · Xero UAE: <a href="https://www.xero.com/ae/accounting-software/">xero.com/ae</a></li>
+    <li>Business Central pricing: <a href="https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2025/05/06/new-microsoft-dynamics-365-business-central-pricing-effective-november-2025/">microsoft.com</a> · BC e-invoicing FAQ: <a href="https://learn.microsoft.com/en-us/dynamics365/business-central/faq-electronic-invoicing">learn.microsoft.com</a> · UAE BC costs: <a href="https://novasoft-website.pages.dev/blog/business-central-pricing-uae-2026/">novasoft</a></li>
+    <li>NetSuite languages: <a href="https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N3796595.html">docs.oracle.com</a> · UAE e-invoicing SuiteApp: <a href="https://netsuitechangelog.com/articles/uae-electronic-invoicing-2026-2">netsuitechangelog.com</a> · SAP B1 pricing: <a href="https://www.seidor.com/en-ae/blog/what-price-sap-business-one">seidor.com</a> · Sage Intacct UAE: <a href="https://www.sage.com/en-ae/news/press-releases/2025/10/sage-intacct-launches-best-in-class-cloud-finance-software-for-mid-sized-businesses-in-the-uae/">sage.com</a></li>
+    <li>Wafeq pricing: <a href="https://www.wafeq.com/en-ae/pricing">wafeq.com</a> · Daftra: <a href="https://www.daftra.com/en/plans">plans</a>, <a href="https://www.daftra.com/en/e-invoice-software-uae/">e-invoice claim</a> · Focus Softnet reviews: <a href="https://www.g2.com/products/focus-softnet-focus-x/reviews">G2</a> · FirstBit: <a href="https://firstbit.ae/system-overview/">firstbit.ae</a> · Qoyod: <a href="https://www.qoyod.com/en/knowledge-base/qoyod-plans-and-pricing-subscription-tiers-features-add-ons/">qoyod.com</a></li>
+    <li>Buyer rubric: <a href="https://www.kladana.com/blog/erp/uae-erp-software/">kladana.com</a> · EalSuite listing: <a href="https://www.g2.com/products/ealsuite/reviews">G2</a></li>
+  </ul>
+</section>
+
+</div>

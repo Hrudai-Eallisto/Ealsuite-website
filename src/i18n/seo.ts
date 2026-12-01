@@ -23,6 +23,7 @@ function arSchema(en: string | null, url: string, text: SeoText): string | null 
     if (type === "Organization") out.push(n);
     else if (type === "WebSite") out.push({ ...n, inLanguage: ["en-US", "ar"] });
     else if (type === "SoftwareApplication") out.push({ ...n, description: text.description, inLanguage: "ar" });
+    else if (type === "VideoObject") out.push(n); // the videos are in English on both pages
     else if (type === "ImageObject") {
       const { inLanguage: _lang, ...image } = n; // the share image has no text, so no language
       out.push(image);

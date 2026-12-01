@@ -2,6 +2,7 @@
 // Internal links are returned already pointing at the right language (/about/ or /ar/about/).
 import * as enSite from "@/data/site";
 import * as arSite from "@/data/ar/site";
+import { quoteLabels, quoteTranslations } from "@/data/ar/site";
 import { homeContent as enHome } from "@/data/home";
 import { homeContent as arHome, homeSeoText } from "@/data/ar/home";
 import { homeSeo } from "@/data/homeSeo";
@@ -13,6 +14,8 @@ import * as enFeatures from "@/data/pages/features";
 import * as arFeatures from "@/data/ar/features";
 import * as enShots from "@/data/productShots";
 import * as arShots from "@/data/ar/productShots";
+import * as enVideos from "@/data/tourVideos";
+import * as arVideos from "@/data/ar/tourVideos";
 import { crops } from "@/data/crops";
 import { cropAlts } from "@/data/ar/crops";
 import { posts as enPosts } from "@/data/blog";
@@ -24,6 +27,20 @@ import type { Link } from "@/data/site";
 import { localePath, type Locale } from "./locales";
 import { localizeSeo } from "./seo";
 import { ui } from "./ui";
+
+/** Arabic translation of a verbatim English customer quote (matched by its opening words). */
+function translateQuote<T extends { quote: string }>(q: T): T & { original?: string } {
+  const tr = quoteTranslations.find((x) => q.quote.startsWith(x.match));
+  return tr ? { ...q, quote: tr.quote, original: q.quote } : q;
+}
+
+/** The tour page's structured data, with a VideoObject for each video on it. */
+function withVideos(seo: typeof enShots.tourSeo): typeof enShots.tourSeo {
+  if (!seo.schema || !seo.canonical) return seo;
+  const data = JSON.parse(seo.schema) as { "@graph": unknown[] };
+  data["@graph"].push(...enVideos.videoSchema(seo.canonical));
+  return { ...seo, schema: JSON.stringify(data) };
+}
 
 const linkIn = (locale: Locale) => <T extends { href: string }>(l: T): T => ({ ...l, href: localePath(locale, l.href) });
 
@@ -60,8 +77,15 @@ function buildSite(locale: Locale) {
     offices: src.offices,
     metrics: src.metrics,
     footerColumns,
-    // Same in both languages: customer quotes stay verbatim, logos and figures don't change.
-    testimonials: enSite.testimonials,
+    // Customer quotes are verbatim English; Arabic pages show a translation with the original beneath.
+    testimonials: locale === "ar"
+      ? enSite.testimonials.map((q) => ({
+          ...translateQuote(q),
+          role: quoteLabels.role[q.role] ?? q.role,
+          name: quoteLabels.role[q.name] ?? q.name,
+          metric: q.metric && { ...q.metric, label: quoteLabels.metric[q.metric.label] ?? q.metric.label },
+        }))
+      : enSite.testimonials,
     customerLogos: enSite.customerLogos,
     trust: enSite.trust,
     credentials: enSite.credentials,
@@ -74,7 +98,8 @@ function solutionPages(locale: Locale): SolutionPage[] {
     const ar = arSolutions.find((p) => p.slug === en.slug);
     if (!ar) throw new Error(`Missing Arabic solution page ${en.slug}`);
     const { seo, ...rest } = ar;
-    return { ...en, ...rest, slug: en.slug, seo: localizeSeo(en.seo, "ar", seo) };
+    const testimonials = en.testimonials?.map((q) => ({ ...translateQuote(q), name: quoteLabels.role[q.name] ?? q.name }));
+    return { ...en, ...rest, slug: en.slug, seo: localizeSeo(en.seo, "ar", seo), testimonials };
   });
 }
 
@@ -105,7 +130,12 @@ function build(locale: Locale) {
       seo: localizeSeo(enFeatures.featuresSeo, locale, ar ? arFeatures.featuresSeoText : undefined),
     },
     shots: ar ? arShots.productShots : enShots.productShots,
-    tour: { text: ar ? arShots.tourText : enShots.tourText, seo: localizeSeo(enShots.tourSeo, locale, ar ? arShots.tourSeoText : undefined) },
+    tour: {
+      text: ar ? arShots.tourText : enShots.tourText,
+      videoText: ar ? arVideos.videoText : enVideos.videoText,
+      videos: ar ? arVideos.tourVideos : enVideos.tourVideos,
+      seo: localizeSeo(withVideos(enShots.tourSeo), locale, ar ? arShots.tourSeoText : undefined),
+    },
     cropAlt: (id: CropId) => (ar ? cropAlts[id] : crops[id].alt),
     posts: ar ? arPosts : enPosts,
     why: { c: ar ? arWhy : enWhy, seo: localizeSeo(whySeo, locale, ar ? whySeoText : undefined) },

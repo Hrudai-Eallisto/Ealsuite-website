@@ -1,6 +1,6 @@
 /* "Why EalSuite?" page. Uses the tokens from site.css. */
 .wrap { max-width: var(--w-page); margin: 0 auto; padding-inline: var(--gutter); }
-.section { padding: clamp(56px, 7vw, 96px) 0; position: relative; }
+.section { padding: clamp(28px, 3.4vw, 48px) 0; position: relative; }
 .alt { background: rgba(250, 248, 246, .78); }
 .head { display: grid; gap: 10px; max-width: 720px; margin-bottom: clamp(28px, 4vw, 44px); }
 .h2 { font: 700 clamp(1.8rem, 3.2vw, 2.6rem)/1.12 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }

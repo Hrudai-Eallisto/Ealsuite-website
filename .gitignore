@@ -18,3 +18,14 @@ next-env.d.ts
 Thumbs.db
 # Blender auto-backups
 *.blend1
+
+# Design working files stay out of git (they remain on disk): large media and tool caches.
+# Raw captures and the original recordings also show the user name unblurred.
+design/**/renders/
+design/**/.hyperframes/
+design/**/__pycache__/
+design/demos-uae/**/assets/media/
+design/demos-uae/tour/
+design/erp-capture/shots/**/*.png
+design/erp-capture/shots/**/*.mp4
+design/erp-capture/shots/**/*.pdf

@@ -41,10 +41,10 @@
 .lang [lang="ar"] { font-family: var(--f-arabic); }
 .cta {
   display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 6px;
-  background: var(--c-orange); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap;
+  background: var(--c-green); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap;
   transition: background .2s;
 }
-.cta:hover { background: var(--c-orange-dark); }
+.cta:hover { background: var(--c-green-dark); }
 
 /* ---------- mega menu ---------- */
 .panel {

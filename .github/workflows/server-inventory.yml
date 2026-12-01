@@ -1,0 +1,41 @@
+name: Server inventory (read-only)
+
+# Lists what is in public_html on the ealsuite.com server, without changing anything:
+# the top-level folders and files, rough file counts, and whether earlier deploy records exist.
+# Used in step 2 of DEPLOYMENT.md, before the first deploy of the new site.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: List public_html (read-only)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" <<'EOF'
+          set ftp:ssl-force true
+          set ftp:ssl-protect-data true
+          set net:max-retries 2
+          set net:timeout 20
+          echo "== Top level of public_html =="
+          cls -l --sort=name
+          echo "== Deploy records present? =="
+          cls -1 .ftp-deploy-sync-state.json .ftp-deploy-nextjs-state.json
+          echo "== Next.js export present? (_next folder, ar folder) =="
+          cls -1d _next ar
+          echo "== WordPress present? =="
+          cls -1 wp-config.php wp-login.php index.php
+          echo "== Number of files in wp-content (approx) =="
+          find wp-content | wc -l
+          echo "== Staging folder =="
+          cls -1d staging.ealsuite.com
+          EOF

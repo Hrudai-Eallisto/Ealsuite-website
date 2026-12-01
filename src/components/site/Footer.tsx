@@ -1,5 +1,5 @@
 import SocialLinks from "@/components/SocialLinks";
-import { WHATSAPP_URL } from "@/data/site";
+import { PHONE, WHATSAPP_URL } from "@/data/site";
 import { content } from "@/i18n/content";
 import type { Locale } from "@/i18n/locales";
 import s from "./Footer.module.css";
@@ -14,6 +14,7 @@ export default function Footer({ locale }: { locale: Locale }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/Ealsuit-Logo.webp" alt="EalSuite" width={124} height={32} loading="lazy" />
             <p>{t.footer.tagline}</p>
+            <p className={s.phone}>{t.footer.phone}: <a href={`tel:${PHONE.tel}`} dir="ltr">{PHONE.display}</a></p>
             <div className={s.social}><SocialLinks /></div>
           </div>
           <div className={s.cols}>

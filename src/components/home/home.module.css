@@ -1,7 +1,7 @@
 /* Home page. White theme: white bands with a very light warm grey for alternate sections. */
 
 .wrap { max-width: var(--w-page); margin: 0 auto; padding-inline-start: var(--gutter); padding-inline-end: max(20px, env(safe-area-inset-right, 0px)); }
-.section { padding-block: clamp(36px, 4.5vw, 60px); }
+.section { padding-block: clamp(28px, 3.4vw, 48px); }
 .alt { background: var(--c-alt); }
 
 .head { display: grid; gap: 10px; max-width: 720px; margin-bottom: 28px; align-content: start; }
@@ -17,8 +17,8 @@
   display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 24px; border-radius: 6px;
   font-size: 15.5px; font-weight: 600; text-decoration: none; transition: background .2s, border-color .2s, color .2s;
 }
-.btnPrimary { background: var(--c-orange); color: #fff; }
-.btnPrimary:hover { background: var(--c-orange-dark); }
+.btnPrimary { background: var(--c-green); color: #fff; }
+.btnPrimary:hover { background: var(--c-green-dark); }
 .btnSecondary { background: #fff; color: var(--c-ink); border: 1px solid var(--c-line); }
 .btnSecondary:hover { border-color: var(--c-soft); }
 .textLink { font-weight: 600; color: var(--c-orange-dark); text-decoration: none; display: inline-flex; gap: 6px; width: fit-content; }
@@ -329,3 +329,6 @@
   .figureLead { grid-row: auto; grid-column: 1 / -1; }
 }
 @media (max-width: 420px) { .figure { padding: 18px; } }
+
+/* Arabic: a wider measure so the hero intro keeps to three lines like the English one. */
+:global(.site[dir="rtl"]) .heroLead { max-width: 66ch; }

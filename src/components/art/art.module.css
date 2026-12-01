@@ -16,6 +16,7 @@
 .on .paid { opacity: 1; transform: rotate(-12deg) scale(1); }
 
 /* ---------- Isometric map ---------- */
+.isoWrap { position: relative; }
 .isoWrap svg { width: 100%; height: auto; display: block; margin: 0 auto; }
 .grid { fill: none; stroke: #ebe5df; stroke-width: 1; }
 .iso polygon, .iso path { stroke: var(--c-charcoal); stroke-width: 1.2; stroke-linejoin: round; }
@@ -28,6 +29,45 @@
 .isoThread { fill: none; stroke: var(--c-orange); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 6; }
 .isoDot { fill: var(--c-orange); }
 .isoLabel { font: 500 13px var(--f-body); fill: var(--c-ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+
+/* Building colours, each slowly brightening and settling ("humming"), out of step with the others.
+   Office green, everything else orange. */
+.orange .faceT, .orange .faceL, .orange .faceR, .green .faceT, .green .faceL, .green .faceR {
+  animation: 6s ease-in-out var(--hum-delay, 0s) infinite alternate both;
+}
+.orange .faceT { fill: #fdeedd; animation-name: humOT; }
+.orange .faceL { fill: #fbe1c4; animation-name: humOL; }
+.orange .faceR { fill: #f7cfa3; animation-name: humOR; }
+.green .faceT { fill: #e4f4e9; animation-name: humGT; }
+.green .faceL { fill: #d2ecdb; animation-name: humGL; }
+.green .faceR { fill: #b6dfc3; animation-name: humGR; }
+@keyframes humOT { from { fill: #fdeedd; } to { fill: #fbdcb8; } }
+@keyframes humOL { from { fill: #fbe1c4; } to { fill: #f8cd9c; } }
+@keyframes humOR { from { fill: #f7cfa3; } to { fill: #f3b878; } }
+@keyframes humGT { from { fill: #e4f4e9; } to { fill: #cdeed6; } }
+@keyframes humGL { from { fill: #d2ecdb; } to { fill: #b5e2c2; } }
+@keyframes humGR { from { fill: #b6dfc3; } to { fill: #93d1a7; } }
+
+/* The office in the EalSuite palette: teal body (logo teal #48A09E), windows in the four logo colours. */
+.brand .faceT, .brand .faceL, .brand .faceR { animation: 6s ease-in-out var(--hum-delay, 0s) infinite alternate both; }
+.brand .faceT { fill: #e2f1f0; animation-name: humBT; }
+.brand .faceL { fill: #c9e5e4; animation-name: humBL; }
+.brand .faceR { fill: #a9d6d4; animation-name: humBR; }
+@keyframes humBT { from { fill: #e2f1f0; } to { fill: #cfe8e6; } }
+@keyframes humBL { from { fill: #c9e5e4; } to { fill: #b3dad8; } }
+@keyframes humBR { from { fill: #a9d6d4; } to { fill: #8ec8c5; } }
+.w0 { fill: #48a09e; fill-opacity: .55; }
+.w1 { fill: #ae9732; fill-opacity: .55; }
+.w2 { fill: #d24a4f; fill-opacity: .5; }
+.w3 { fill: #d77a29; fill-opacity: .55; }
+
+/* The logo above the office, slowly rising and settling. */
+.logoFloat { position: absolute; height: auto; pointer-events: none; will-change: transform; backface-visibility: hidden;
+  animation: logoFloat .6s cubic-bezier(.45, 0, .55, 1) infinite alternate; }
+/* Up and back down by about an eighth of the logo, eased at both ends (alternate = no jump at the loop). */
+@keyframes logoFloat { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(0, -12%, 0); } }
+.isoDot { stroke: #fff; stroke-width: 1.5; }
+@media (prefers-reduced-motion: reduce) { .isoDot { display: none; } }
 
 /* ---------- Mashrabiya lattice ---------- */
 .latticeArt { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent 30%, #000 75%); mask-image: linear-gradient(90deg, transparent 30%, #000 75%); }

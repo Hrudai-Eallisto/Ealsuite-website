@@ -73,8 +73,8 @@ export default function SolutionTemplate({ slug, locale = "en" }: { slug: string
 
         {page.testimonials?.length ? (
           <Section tone="alt">
-            {/* Customer quotes are verbatim, in the language they were given. */}
-            <div className={page.testimonials.length > 1 ? s.quotes2 : ""} lang="en" dir="ltr">
+            {/* Customer quotes are verbatim English; Arabic pages show a translation with the original beneath. */}
+            <div className={page.testimonials.length > 1 ? s.quotes2 : ""}>
               {page.testimonials.map((q) => <Quote key={q.quote} {...q} />)}
             </div>
           </Section>
