@@ -1,0 +1,75 @@
+name: Release notes update
+
+# Keeps the "What's new" section (home page) and the release count (Why EalSuite) in step with
+# https://docs.ealsuite.com/docs/release-notes.
+#
+# Every morning it reads the docs page. If the releases changed (a new release, or an edited one
+# among the latest four), it saves src/data/releases.json to the default branch and starts
+# "Deploy website" for production, so the change is live within a day. If nothing changed, it stops.
+#
+# Safety: it only deploys when the repository variable AUTO_DEPLOY_RELEASES is "true"
+# (Settings → Secrets and variables → Actions → Variables). Set it in step 7 of DEPLOYMENT.md,
+# after the cutover. Until then it only reports what it would do.
+# Scheduled runs only start from the default branch, so this runs once it is on main (step 2).
+
+on:
+  schedule:
+    - cron: "23 0 * * *"   # 00:23 UTC = 04:23 in the UAE, every day
+  workflow_dispatch:
+
+permissions:
+  contents: write   # save releases.json
+  actions: write    # start the "Deploy website" workflow
+
+concurrency:
+  group: release-notes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Read the release notes from docs.ealsuite.com
+        run: |
+          cp src/data/releases.json "$RUNNER_TEMP/before.json"
+          node scripts/fetch-releases.mjs
+
+      # Compares only the releases themselves (count, first and latest four), never the fetch date,
+      # so a day with no new release changes nothing.
+      - name: Check for new or changed releases
+        id: diff
+        run: |
+          node -e '
+            const fs = require("fs");
+            const pick = (f) => { const d = JSON.parse(fs.readFileSync(f, "utf8")); return JSON.stringify([d.count, d.first, d.latest]); };
+            const changed = pick(process.env.RUNNER_TEMP + "/before.json") !== pick("src/data/releases.json");
+            const now = JSON.parse(fs.readFileSync("src/data/releases.json", "utf8"));
+            console.log(changed ? `New release notes: ${now.count} releases, latest ${now.latest[0].date}` : `No change: ${now.count} releases, latest ${now.latest[0].date}`);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changed}\nlatest=${now.latest[0].date}\n`);
+          '
+
+      - name: Save the new release notes
+        if: steps.diff.outputs.changed == 'true' && vars.AUTO_DEPLOY_RELEASES == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/releases.json
+          git commit -m "Update release notes from docs (latest ${{ steps.diff.outputs.latest }})"
+          git push
+
+      - name: Deploy to production
+        if: steps.diff.outputs.changed == 'true' && vars.AUTO_DEPLOY_RELEASES == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml --ref "${{ github.ref_name }}" -f target=production -f dry_run=false
+
+      - name: Not deploying yet
+        if: steps.diff.outputs.changed == 'true' && vars.AUTO_DEPLOY_RELEASES != 'true'
+        run: echo "::notice::New release notes found (latest ${{ steps.diff.outputs.latest }}), but AUTO_DEPLOY_RELEASES is not 'true', so nothing was saved or deployed."

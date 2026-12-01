@@ -9,9 +9,11 @@ cPanel server, step by step, and how it is deployed after that.
   Use `integrity.herosite.pro` as the FTP host: `ftp.ealsuite.com` points at an unrelated machine.
 - **GitHub `main`:** still holds the full WordPress site and its old deploy workflow, which uploaded the
   repository straight to `public_html` on every push to `main`.
-- **GitHub `Working-Branch`:** the new website, with two workflows that only run when started by hand:
-  - `Deploy website` builds the site and uploads `out/` to **staging** or **production**, as a **dry run** by default.
-  - `Server inventory (read-only)` lists what is on the server without changing anything.
+- **GitHub `Working-Branch`:** the new website, with three workflows:
+  - `Deploy website` builds the site and uploads `out/` to **staging** or **production**, as a **dry run** by default. Started by hand.
+  - `Server inventory (read-only)` lists what is on the server without changing anything. Started by hand.
+  - `Release notes update` checks docs.ealsuite.com every morning and, when there is a new release, saves it and
+    deploys production. It deploys only once the `AUTO_DEPLOY_RELEASES` variable is set (step 7); until then it only reports.
 - **Repository secrets** (Settings → Secrets and variables → Actions): `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`.
 
 Nothing deploys automatically until step 7.
@@ -82,13 +84,18 @@ In `.github/workflows/deploy.yml`, add the triggers back:
 on:
   push:
     branches: [ main ]
-  schedule:
-    - cron: "17 0 * * *"   # daily, so "Latest releases" picks up new release notes
   workflow_dispatch: …
 ```
 
-and make pushes and scheduled runs deploy to production for real (they have no inputs, so default
-`target` to production and `dry_run` to false when `github.event_name` isn't `workflow_dispatch`).
+and make pushes deploy to production for real (they have no inputs, so default `target` to production and
+`dry_run` to false when `github.event_name` isn't `workflow_dispatch`).
+
+**Release notes, daily.** No schedule is needed in `deploy.yml`: the `Release notes update` workflow already checks
+https://docs.ealsuite.com/docs/release-notes every morning (04:23 UAE time) and deploys only when a release was added
+or changed. To switch it on: Settings → Secrets and variables → Actions → **Variables** → New repository variable
+`AUTO_DEPLOY_RELEASES` = `true`. To test it, run Actions → **Release notes update** → Run workflow; with no new
+release it ends with "No change". If `main` is protected so that only pull requests can change it, allow
+`github-actions[bot]` to push, or the save step will fail.
 
 ## Step 8: After launch
 

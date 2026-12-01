@@ -4,8 +4,9 @@ name: Deploy website
 # Read DEPLOYMENT.md before running it for the first time.
 #
 # For now this workflow only runs when started by hand (Actions → Deploy website → Run workflow),
-# and every run is a dry run unless you untick "Dry run". Automatic deploys (on push to main and
-# daily, for the release notes) are switched on in step 7 of DEPLOYMENT.md, after the cutover.
+# and every run is a dry run unless you untick "Dry run". Automatic deploys on push to main are switched
+# on in step 7 of DEPLOYMENT.md, after the cutover. New release notes are deployed by release-notes.yml,
+# which starts this workflow for production when docs.ealsuite.com has a new release.
 
 on:
   workflow_dispatch:
