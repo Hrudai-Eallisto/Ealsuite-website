@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/about/",
+ "viewport": "mobile-390",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 10,
+   "nodes": [
+    {
+     "target": "._8IguOG_heroCopy > ._8IguOG_buttons > ._8IguOG_btnPrimary[href$=\"contact/\"]",
+     "html": "<a class=\"_8IguOG_btnPrimary\" href=\"/contact/\">Book a demo</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_card:nth-child(1) > ._8IguOG_cardNo",
+     "html": "<span class=\"_8IguOG_cardNo\">01</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #e4740a, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_card:nth-child(2) > ._8IguOG_cardNo",
+     "html": "<span class=\"_8IguOG_cardNo\">02</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #e4740a, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_card:nth-child(3) > ._8IguOG_cardNo",
+     "html": "<span class=\"_8IguOG_cardNo\">03</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #e4740a, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_card:nth-child(4) > ._8IguOG_cardNo",
+     "html": "<span class=\"_8IguOG_cardNo\">04</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #e4740a, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_offices > li:nth-child(1) > span",
+     "html": "<span>Dubai<!-- -->, <!-- -->United Arab Emirates</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_offices > li:nth-child(2) > span",
+     "html": "<span>Kozhikode<!-- -->, <!-- -->India</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_offices > li:nth-child(3) > span",
+     "html": "<span>Bengaluru<!-- -->, <!-- -->India</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 35
+  }
+ ],
+ "passes": 45
+}

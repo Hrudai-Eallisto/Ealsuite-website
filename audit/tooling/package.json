@@ -1,0 +1,14 @@
+{
+  "name": "ealsuite-audit-tooling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Audit-only tooling, isolated from the website's own package.json",
+  "type": "module",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/mcp": "^0.0.86",
+    "chrome-devtools-mcp": "^1.14.0",
+    "lighthouse": "^13.6.0",
+    "playwright": "1.65.2"
+  }
+}

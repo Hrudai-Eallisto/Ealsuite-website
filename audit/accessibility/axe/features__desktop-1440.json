@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/features/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 20,
+   "nodes": [
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_lang[role=\"group\"][aria-label=\"Language\"] > .Mg1eeW_langOn[aria-current=\"true\"]",
+     "html": "<span class=\"Mg1eeW_langOn\" aria-current=\"true\">EN</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_cta[href$=\"contact/\"]",
+     "html": "<a class=\"Mg1eeW_cta\" href=\"/contact/\">Book a demo</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_heroCopy > ._8IguOG_buttons > ._8IguOG_btnPrimary[href$=\"contact/\"]",
+     "html": "<a class=\"_8IguOG_btnPrimary\" href=\"/contact/\">Book a demo</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_sideTitle",
+     "html": "<span class=\"_8IguOG_sideTitle\">On this page</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"#purchase\"] > ._8IguOG_sideNo",
+     "html": "<span class=\"_8IguOG_sideNo\">02</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"#inventory\"] > ._8IguOG_sideNo",
+     "html": "<span class=\"_8IguOG_sideNo\">03</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"#accounting\"] > ._8IguOG_sideNo",
+     "html": "<span class=\"_8IguOG_sideNo\">04</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"#tax\"] > ._8IguOG_sideNo",
+     "html": "<span class=\"_8IguOG_sideNo\">05</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 8.6pt (11.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 61
+  }
+ ],
+ "passes": 45
+}

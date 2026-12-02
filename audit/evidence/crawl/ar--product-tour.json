@@ -1,0 +1,2431 @@
+[
+ {
+  "url": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 3161,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 15384
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4",
+    "err": "net::ERR_ABORTED"
+   }
+  ],
+  "httpErrors": [],
+  "seo": {
+   "title": "جولة المنتج: نظام EalSuite السحابي أثناء العمل | EalSuite",
+   "titleLen": 57,
+   "description": "شاهد EalSuite، نظام ERP السحابي للشركات في الإمارات، أثناء العمل: فيديوهات المنتج وأهم الشاشات، من عرض السعر إلى الفاتورة وإقرار ضريبة القيمة المضافة 201 إلى المخزون والمشاريع والرواتب.",
+   "descLen": 185,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/ar/product-tour/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/product-tour/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/product-tour/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/product-tour/"
+    ]
+   ],
+   "og": {
+    "title": "جولة المنتج: نظام EalSuite السحابي أثناء العمل | EalSuite",
+    "description": "شاهد EalSuite، نظام ERP السحابي للشركات في الإمارات، أثناء العمل: فيديوهات المنتج وأهم الشاشات، من عرض السعر إلى الفاتورة وإقرار ضريبة القيمة المضافة 201 إلى المخزون والمشاريع والرواتب.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/ar/product-tour/",
+    "type": "website",
+    "locale": "ar_AE"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "ar",
+   "dir": "rtl",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "EalSuite أثناء العمل",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "EalSuite في لمحة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "من أول عميل إلى إقرار ضريبة القيمة المضافة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "العمل اليومي من البداية إلى النهاية",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "من عرض السعر إلى التحصيل",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "من الشراء إلى الدفع",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "من عميل محتمل إلى عميل",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشاشات التي ستستخدمها كل يوم",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "لوحة المعلومات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "التدفق النقدي",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الأرباح والخسائر",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "من عرض السعر إلى الفاتورة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الفاتورة الضريبية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشيكات المؤجلة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "إقرار ضريبة القيمة المضافة 201",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الذمم المدينة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المشتريات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المخزون",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المشاريع",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "العملاء المحتملون وإدارة العلاقات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الموارد البشرية والرواتب",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الحسابات البنكية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "شاهد EalSuite ببيانات شركتك",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المنصة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "القطاعات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشركة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "للعملاء",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp",
+     "alt": "",
+     "w": "1080",
+     "h": "1080",
+     "natural": [
+      1080,
+      1080
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/dashboard.webp",
+     "alt": "لوحة معلومات EalSuite مع بطاقات النقد الوارد والصادر والشيكات المؤجلة القائمة وقائمة الوحدات",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "eager",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/cash-flow.webp",
+     "alt": "مخطط التدفق النقدي في EalSuite لآخر 30 يومًا بأعمدة النقد الوارد والصادر وخط صافي التدفق النقدي",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/profit-and-loss.webp",
+     "alt": "مخطط الأرباح والخسائر في EalSuite يقارن أعوام 2024 و2025 و2026 شهرًا بشهر",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/quote-convert.webp",
+     "alt": "عرض سعر مقبول في EalSuite مع قائمة التحويل مفتوحة: تحويل إلى فاتورة أو أمر بيع أو إشعار تسليم",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/tax-invoice.webp",
+     "alt": "فاتورة ضريبية في EalSuite برقم التسجيل الضريبي للشركة ومكان التوريد وشروط الدفع وضريبة 5% لكل بند",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/pdc-cheques.webp",
+     "alt": "الشيكات المؤجلة القائمة في EalSuite مع تاريخ الشيك والحساب البنكي والدافع والمبلغ",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/vat-201.webp",
+     "alt": "تقرير إقرارات ضريبة القيمة المضافة 201 في EalSuite للربع الثالث 2026 مع التوريدات الخاضعة للنسبة الأساسية حسب الإمارة والاحتساب العكسي",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/receivables-aging.webp",
+     "alt": "تقرير أعمار الذمم المدينة في EalSuite لكل عميل مع فئات الحالي و1-30 و31-60 و61-90 وأكثر من 91 يومًا",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/purchase-order.webp",
+     "alt": "أمر شراء في EalSuite لمورد مع البنود وضريبة القيمة المضافة وشروط الدفع",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/inventory-dashboard.webp",
+     "alt": "لوحة المخزون في EalSuite مع قيمة المخزون حسب المستودع والأصناف التي انخفضت عن حد التنبيه",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/project-dashboard.webp",
+     "alt": "لوحة مشروع في EalSuite مع التقدير والميزانية والمبلغ المحصّل والمبلغ المستخدم",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/leads-dashboard.webp",
+     "alt": "لوحة العملاء المحتملين في EalSuite مع بطاقات المفتوحين والمكتسبين والمفقودين والعملاء حسب المرحلة",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/payroll-cycles.webp",
+     "alt": "دورات الرواتب في EalSuite حسب الشهر وفئة الموظفين مع حالة الاعتماد وإجراءات الرواتب",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/product/bank-reconciliation.webp",
+     "alt": "لوحة المحاسبة في EalSuite مع المصروفات التشغيلية حسب الفئة وحالة التسوية البنكية لكل حساب",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1000,
+      500
+     ],
+     "rendered": [
+      1158,
+      579
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/Ealsuit-Logo.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      372,
+      129
+     ],
+     "rendered": [
+      81,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#main",
+     "text": "انتقل إلى المحتوى",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "لماذا EalSuite؟",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/product-tour/",
+     "text": "EN",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/",
+     "text": "الرئيسية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "استكشف الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#dashboard",
+     "text": "لوحة المعلومات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#cash-flow",
+     "text": "التدفق النقدي",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#profit-and-loss",
+     "text": "الأرباح والخسائر",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#quote-to-invoice",
+     "text": "من عرض السعر إلى الفاتورة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#tax-invoice",
+     "text": "الفاتورة الضريبية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#cheques",
+     "text": "الشيكات المؤجلة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#vat-return",
+     "text": "إقرار ضريبة القيمة المضافة 201",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#receivables",
+     "text": "الذمم المدينة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#purchasing",
+     "text": "المشتريات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#inventory",
+     "text": "المخزون",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#projects",
+     "text": "المشاريع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#crm",
+     "text": "العملاء المحتملون وإدارة العلاقات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#payroll",
+     "text": "الموارد البشرية والرواتب",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/#banking",
+     "text": "الحسابات البنكية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Contact sales",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "الشركات الناشئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "الشركات الصغيرة والمتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "الشركات المتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "الشركات الكبيرة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "التجارة والجملة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "التصنيع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "الخدمات المهنية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "المقاولات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "الخدمات المالية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "التجزئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "البرمجيات والاشتراكات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "العقارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "من نحن",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "اتصل بنا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/privacy-policy/",
+     "text": "سياسة الخصوصية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/terms-of-service/",
+     "text": "شروط الخدمة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "التوثيق ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "ملاحظات الإصدار ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "توثيق API ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "الدعم",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "تحدّث معنا عبر واتساب",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "@id": "https://ealsuite.com/#logo",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp",
+        "caption": "EalSuite"
+       },
+       "sameAs": [
+        "https://www.linkedin.com/company/ealsuite",
+        "https://www.instagram.com/ealsuite",
+        "https://www.youtube.com/@ealsuite",
+        "https://twitter.com/ealsuite"
+       ]
+      },
+      {
+       "@type": "WebSite",
+       "@id": "https://ealsuite.com/#website",
+       "url": "https://ealsuite.com",
+       "name": "EalSuite",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "inLanguage": [
+        "en-US",
+        "ar"
+       ]
+      },
+      {
+       "@type": "ImageObject",
+       "@id": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "url": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "width": "1200",
+       "height": "630"
+      },
+      {
+       "@type": "VideoObject",
+       "@id": "https://ealsuite.com/product-tour/#intro-tour",
+       "name": "EalSuite at a glance",
+       "description": "Sales, purchasing, stock, VAT and finance in one cloud system, built for how UAE businesses work.",
+       "thumbnailUrl": "https://ealsuite.com/media/demos/intro-tour.jpg",
+       "contentUrl": "https://ealsuite.com/media/demos/intro-tour.mp4",
+       "uploadDate": "2026-11-25",
+       "duration": "PT1M14S",
+       "inLanguage": "en",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       }
+      },
+      {
+       "@type": "VideoObject",
+       "@id": "https://ealsuite.com/product-tour/#full-walkthrough",
+       "name": "From first customer to VAT return",
+       "description": "A new customer and product, a quote turned into a paid invoice, a reorder, and the reports it all feeds.",
+       "thumbnailUrl": "https://ealsuite.com/media/demos/full-walkthrough.jpg",
+       "contentUrl": "https://ealsuite.com/media/demos/full-walkthrough.mp4",
+       "uploadDate": "2026-11-26",
+       "duration": "PT3M54S",
+       "inLanguage": "en",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       }
+      },
+      {
+       "@type": "VideoObject",
+       "@id": "https://ealsuite.com/product-tour/#quote-to-cash",
+       "name": "Quote to cash",
+       "description": "Quote, sales order, delivery and tax invoice, settled by post-dated cheque.",
+       "thumbnailUrl": "https://ealsuite.com/media/demos/quote-to-cash.jpg",
+       "contentUrl": "https://ealsuite.com/media/demos/quote-to-cash.mp4",
+       "uploadDate": "2026-11-25",
+       "duration": "PT2M3S",
+       "inLanguage": "en",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       }
+      },
+      {
+       "@type": "VideoObject",
+       "@id": "https://ealsuite.com/product-tour/#purchase-to-pay",
+       "name": "Purchase to pay",
+       "description": "Purchase order, goods receipt and supplier bill, paid by bank transfer.",
+       "thumbnailUrl": "https://ealsuite.com/media/demos/purchase-to-pay.jpg",
+       "contentUrl": "https://ealsuite.com/media/demos/purchase-to-pay.mp4",
+       "uploadDate": "2026-11-25",
+       "duration": "PT1M26S",
+       "inLanguage": "en",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       }
+      },
+      {
+       "@type": "VideoObject",
+       "@id": "https://ealsuite.com/product-tour/#lead-to-customer",
+       "name": "Lead to customer",
+       "description": "A new lead, a site visit and a quote, converted into a customer.",
+       "thumbnailUrl": "https://ealsuite.com/media/demos/lead-to-customer.jpg",
+       "contentUrl": "https://ealsuite.com/media/demos/lead-to-customer.mp4",
+       "uploadDate": "2026-11-25",
+       "duration": "PT1M27S",
+       "inLanguage": "en",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       }
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://ealsuite.com/ar/product-tour/#webpage",
+       "url": "https://ealsuite.com/ar/product-tour/",
+       "name": "جولة المنتج: نظام EalSuite السحابي أثناء العمل | EalSuite",
+       "description": "شاهد EalSuite، نظام ERP السحابي للشركات في الإمارات، أثناء العمل: فيديوهات المنتج وأهم الشاشات، من عرض السعر إلى الفاتورة وإقرار ضريبة القيمة المضافة 201 إلى المخزون والمشاريع والرواتب.",
+       "isPartOf": {
+        "@id": "https://ealsuite.com/#website"
+       },
+       "inLanguage": "ar"
+      }
+     ]
+    }
+   ],
+   "wordCount": 644,
+   "hasMain": true,
+   "landmarks": {
+    "header": 15,
+    "nav": 4,
+    "footer": 1
+   },
+   "videos": [
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4",
+     "poster": "https://ealsuiteweb.vercel.app/media/demos/intro-tour.jpg",
+     "autoplay": false,
+     "muted": true,
+     "controls": true,
+     "preload": "metadata"
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4",
+     "poster": "https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.jpg",
+     "autoplay": false,
+     "muted": true,
+     "controls": true,
+     "preload": "metadata"
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4",
+     "poster": "https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.jpg",
+     "autoplay": false,
+     "muted": true,
+     "controls": true,
+     "preload": "metadata"
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4",
+     "poster": "https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.jpg",
+     "autoplay": false,
+     "muted": true,
+     "controls": true,
+     "preload": "metadata"
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4",
+     "poster": "https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.jpg",
+     "autoplay": false,
+     "muted": true,
+     "controls": true,
+     "preload": "metadata"
+    }
+   ],
+   "iframes": [],
+   "scripts": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3pd57e70jllrc.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0mehiav_crma8.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3sav3yefleyvp.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/34tsj9_46c-hy.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0k9bn_9ys-k-l.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+   ],
+   "stylesheets": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0ru7lmsxhzjc9.css",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/1eq6tt5bo5f35.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/3972092ebe867b96-s.p.33bqs187kml9s.woff2"
+    ],
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/eae36d76604ca789-s.p.3-l63l89yyq63.woff2"
+    ],
+    [
+     "image",
+     "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp"
+    ],
+    [
+     "image",
+     ""
+    ],
+    [
+     "script",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Times New Roman",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "EalSuite أثناء العمل",
+     "ff": "Readex Pro",
+     "fs": "56px",
+     "fw": "700",
+     "lh": "72.8px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 519
+    }
+   ],
+   "h2": [
+    {
+     "text": "EalSuite في لمحة",
+     "ff": "Readex Pro",
+     "fs": "38.4px",
+     "fw": "700",
+     "lh": "49.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 309
+    },
+    {
+     "text": "من أول عميل إلى إقرار ضريبة القيمة المضافة",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "العمل اليومي من البداية إلى النهاية",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "الشاشات التي ستستخدمها كل يوم",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "لوحة المعلومات",
+     "ff": "Readex Pro",
+     "fs": "38.4px",
+     "fw": "700",
+     "lh": "49.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 548
+    },
+    {
+     "text": "التدفق النقدي",
+     "ff": "Readex Pro",
+     "fs": "38.4px",
+     "fw": "700",
+     "lh": "49.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 548
+    }
+   ],
+   "h3": [
+    {
+     "text": "من عرض السعر إلى التحصيل",
+     "ff": "Readex Pro",
+     "fs": "20px",
+     "fw": "700",
+     "lh": "26px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 269
+    },
+    {
+     "text": "من الشراء إلى الدفع",
+     "ff": "Readex Pro",
+     "fs": "20px",
+     "fw": "700",
+     "lh": "26px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 180
+    },
+    {
+     "text": "من عميل محتمل إلى عميل",
+     "ff": "Readex Pro",
+     "fs": "20px",
+     "fw": "700",
+     "lh": "26px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 243
+    }
+   ],
+   "p": [
+    {
+     "text": "نظام ERP سحابي واحد للشركات في الإمارات: المبيعات ",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 613
+    },
+    {
+     "text": "المبيعات والمشتريات والمخزون وضريبة القيمة المضافة",
+     "ff": "Readex Pro",
+     "fs": "17.28px",
+     "fw": "400",
+     "lh": "27.648px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 309
+    },
+    {
+     "text": "الفيديوهات باللغة الإنجليزية.",
+     "ff": "Readex Pro",
+     "fs": "17.28px",
+     "fw": "400",
+     "lh": "27.648px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 309
+    },
+    {
+     "text": "عميل ومنتج جديدان، وعرض سعر يتحول إلى فاتورة مسددة",
+     "ff": "Readex Pro",
+     "fs": "17.28px",
+     "fw": "400",
+     "lh": "27.648px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 629
+    },
+    {
+     "text": "عرض سعر، فأمر بيع، فتسليم، ففاتورة ضريبية تُسدَّد ",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "26.35px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 368
+    },
+    {
+     "text": "أمر شراء، فاستلام البضاعة، ففاتورة المورد تُسدَّد ",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "26.35px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 368
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "+91 79943 31664",
+     "ff": "Readex Pro",
+     "fs": "14.5px",
+     "fw": "600",
+     "lh": "25.375px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 118
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    }
+   ],
+   "buttons": [
+    {
+     "text": "انتقل إلى المحتوى",
+     "h": 50,
+     "w": 163,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(228, 116, 10)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 40,
+     "w": 173,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 173,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 46,
+     "w": 181,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "استكشف الميزات",
+     "h": 46,
+     "w": 165,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "لوحة المعلومات",
+     "h": 47,
+     "w": 136,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "التدفق النقدي",
+     "h": 47,
+     "w": 123,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "الأرباح والخسائر",
+     "h": 47,
+     "w": 136,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "من عرض السعر إلى الفاتورة",
+     "h": 47,
+     "w": 219,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "الفاتورة الضريبية",
+     "h": 47,
+     "w": 144,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "الشيكات المؤجلة",
+     "h": 47,
+     "w": 143,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "إقرار ضريبة القيمة المضافة 201",
+     "h": 47,
+     "w": 247,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "الذمم المدينة",
+     "h": 47,
+     "w": 118,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المشتريات",
+     "h": 47,
+     "w": 101,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المخزون",
+     "h": 47,
+     "w": 87,
+     "pad": "9px 14px",
+     "radius": "999px",
+     "bg": "rgba(255, 255, 255, 0.85)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15.2px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "_8IguOG_hero",
+     "tag": "SECTION",
+     "pt": "104px",
+     "pb": "32px",
+     "mt": "0px",
+     "h": 392
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 548
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 818
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 517
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 371
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 856
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 829
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 856
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 934
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 829
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 856
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 906
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 864
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 170
+    }
+   ],
+   "containerMaxWidths": [
+    "1200px",
+    "780px",
+    "613.276px",
+    "100%",
+    "720px",
+    "629.338px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "17px",
+      357
+     ],
+     [
+      "13px",
+      80
+     ],
+     [
+      "15px",
+      75
+     ],
+     [
+      "14.5px",
+      28
+     ],
+     [
+      "12px",
+      19
+     ],
+     [
+      "17.28px",
+      18
+     ],
+     [
+      "15.68px",
+      18
+     ],
+     [
+      "38.4px",
+      15
+     ],
+     [
+      "15.2px",
+      14
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "13.5px",
+      5
+     ],
+     [
+      "41.6px",
+      4
+     ],
+     [
+      "14px",
+      4
+     ],
+     [
+      "20px",
+      3
+     ],
+     [
+      "56px",
+      1
+     ],
+     [
+      "18.72px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      629
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      19
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      268
+     ],
+     [
+      "rgb(11, 11, 12)",
+      192
+     ],
+     [
+      "rgb(94, 94, 94)",
+      151
+     ],
+     [
+      "rgb(138, 133, 128)",
+      23
+     ],
+     [
+      "rgb(194, 95, 5)",
+      18
+     ],
+     [
+      "rgb(255, 255, 255)",
+      6
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      26
+     ],
+     [
+      "rgba(255, 255, 255, 0.85)",
+      14
+     ],
+     [
+      "rgba(250, 248, 246, 0.7)",
+      9
+     ],
+     [
+      "rgb(255, 243, 234)",
+      5
+     ],
+     [
+      "rgb(72, 160, 158)",
+      4
+     ],
+     [
+      "rgb(255, 239, 228)",
+      2
+     ],
+     [
+      "rgb(251, 249, 246)",
+      1
+     ],
+     [
+      "rgb(228, 116, 10)",
+      1
+     ],
+     [
+      "rgba(255, 239, 228, 0.8)",
+      1
+     ],
+     [
+      "rgba(250, 248, 246, 0.8)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      63
+     ],
+     [
+      "12px",
+      19
+     ],
+     [
+      "6px",
+      17
+     ],
+     [
+      "999px",
+      14
+     ],
+     [
+      "10px",
+      9
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(49, 49, 49, 0.45) 0px 30px 70px -36px, rgba(0, 0, 0, 0.16) 0px 8px 20px -12px",
+      16
+     ],
+     [
+      "rgba(0, 0, 0, 0.28) 0px 30px 60px -20px",
+      4
+     ],
+     [
+      "rgba(49, 49, 49, 0.45) 0px 18px 40px -28px",
+      3
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      483
+     ],
+     [
+      "600",
+      100
+     ],
+     [
+      "500",
+      44
+     ],
+     [
+      "700",
+      32
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-black": "#000",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#8a8580",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#c25f05",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-teal-light": "#5fd4d1",
+    "--c-green": "#48a09e",
+    "--c-green-dark": "#3a8886",
+    "--c-alt": "#faf8f6",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 4961,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 12217
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4",
+    "err": "net::ERR_ABORTED"
+   },
+   {
+    "url": "https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4",
+    "err": "net::ERR_ABORTED"
+   }
+  ],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "EalSuite أثناء العمل",
+     "fs": "35.2px",
+     "lh": "45.76px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "EalSuite في لمحة",
+     "fs": "27.2px",
+     "lh": "35.36px",
+     "fw": "700"
+    },
+    {
+     "text": "من أول عميل إلى إقرار ضريبة القيمة المضا",
+     "fs": "28.8px",
+     "lh": "37.44px",
+     "fw": "700"
+    },
+    {
+     "text": "العمل اليومي من البداية إلى النهاية",
+     "fs": "28.8px",
+     "lh": "37.44px",
+     "fw": "700"
+    }
+   ],
+   "p": [
+    {
+     "text": "نظام ERP سحابي واحد للشركات في الإمارات:",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    },
+    {
+     "text": "المبيعات والمشتريات والمخزون وضريبة القي",
+     "fs": "17.28px",
+     "lh": "27.648px",
+     "fw": "400"
+    },
+    {
+     "text": "الفيديوهات باللغة الإنجليزية.",
+     "fs": "17.28px",
+     "lh": "27.648px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 39,
+     "h": 24
+    },
+    {
+     "text": "الرئيسية",
+     "w": 50,
+     "h": 17
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 118,
+     "h": 19
+    },
+    {
+     "text": "الميزات",
+     "w": 47,
+     "h": 19
+    },
+    {
+     "text": "الشركات الناشئة",
+     "w": 103,
+     "h": 19
+    },
+    {
+     "text": "الشركات المتوسطة",
+     "w": 123,
+     "h": 19
+    },
+    {
+     "text": "الشركات الكبيرة",
+     "w": 100,
+     "h": 19
+    },
+    {
+     "text": "التجارة والجملة",
+     "w": 96,
+     "h": 19
+    },
+    {
+     "text": "التصنيع",
+     "w": 49,
+     "h": 19
+    },
+    {
+     "text": "الخدمات المهنية",
+     "w": 102,
+     "h": 19
+    },
+    {
+     "text": "المقاولات",
+     "w": 59,
+     "h": 19
+    },
+    {
+     "text": "الخدمات المالية",
+     "w": 98,
+     "h": 19
+    },
+    {
+     "text": "التجزئة",
+     "w": 45,
+     "h": 19
+    },
+    {
+     "text": "البرمجيات والاشتراكات",
+     "w": 141,
+     "h": 19
+    },
+    {
+     "text": "العقارات",
+     "w": 53,
+     "h": 19
+    }
+   ]
+  }
+ }
+]

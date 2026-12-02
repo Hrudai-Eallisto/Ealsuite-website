@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/ar/blog/stock-count-inventory-valuation-uae/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 8,
+   "nodes": [
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_cta[href$=\"contact/\"]",
+     "html": "<a class=\"Mg1eeW_cta\" href=\"/ar/contact/\">احجز عرضًا توضيحيًا</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_tags > span:nth-child(1)",
+     "html": "<span>المخزون</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_tags > span:nth-child(3)",
+     "html": "<span>IFRS</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_meta > span:nth-child(1)",
+     "html": "<span>تاريخ النشر<!-- --> <time datetime=\"2026-11-24\">24 نوفمبر 2026</time></span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "time",
+     "html": "<time datetime=\"2026-11-24\">24 نوفمبر 2026</time>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_meta > span:nth-child(2)",
+     "html": "<span>مدة القراءة: 6 دقائق</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "ol > li:nth-child(1) > a[rel=\"noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/\" target=\"_blank\" rel=\"noopener\">مؤسسة IFRS: معيار المحاسبة الدولي 2 (IAS 2) المخزون</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_btnPrimary",
+     "html": "<a class=\"_8IguOG_btnPrimary\" href=\"/ar/contact/\">احجز عرضًا توضيحيًا</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 1
+  }
+ ],
+ "passes": 44
+}

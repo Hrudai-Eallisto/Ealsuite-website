@@ -1,0 +1,1653 @@
+[
+ {
+  "url": "https://ealsuiteweb.vercel.app/ar/blog/stock-count-inventory-valuation-uae/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 1314,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5758
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "جرد المخزون وتقييمه للشركات التجارية في الإمارات | EalSuite",
+   "titleLen": 59,
+   "description": "كيف تجري الشركات التجارية والموزعون في الإمارات الجرد الدوري وجرد نهاية السنة، وتتحقق من الفروقات، وتقيّم المخزون وفق معيار المحاسبة الدولي 2، مع أمثلة بالدرهم.",
+   "descLen": 160,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/blog/stock-count-inventory-valuation-uae/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/blog/stock-count-inventory-valuation-uae/"
+    ]
+   ],
+   "og": {
+    "title": "جرد المخزون وتقييمه للشركات التجارية في الإمارات | EalSuite",
+    "description": "كيف تجري الشركات التجارية والموزعون في الإمارات الجرد الدوري وجرد نهاية السنة، وتتحقق من الفروقات، وتقيّم المخزون وفق معيار المحاسبة الدولي 2، مع أمثلة بالدرهم.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/",
+    "type": "article",
+    "locale": "ar_AE"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "ar",
+   "dir": "rtl",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "من أين يأتي الفرق بين المخزون الدفتري وما على الرف",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الجرد الكامل أم الجرد الدوري: استخدم الاثنين",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "كيف تدير يوم الجرد",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "التحقق من الفروقات قبل ترحيلها",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الدفعات والأرقام التسلسلية وتواريخ انتهاء الصلاحية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "تقييم المخزون وفق معيار المحاسبة الدولي 2 (IAS 2)",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "اختيار معادلة التكلفة",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "تخفيض قيمة المخزون بطيء الحركة ومنتهي الصلاحية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "أثر المخزون على ضريبة القيمة المضافة وضريبة الشركات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "حيث تساعد البرمجيات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المصادر",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "شاهد EalSuite ببيانات شركتك",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المنصة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "القطاعات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشركة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "للعملاء",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp",
+     "alt": "",
+     "w": "1080",
+     "h": "1080",
+     "natural": [
+      1080,
+      1080
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/Ealsuit-Logo.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      109,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/stock-count-inventory-valuation-uae/#main",
+     "text": "انتقل إلى المحتوى",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "لماذا EalSuite؟",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/stock-count-inventory-valuation-uae/",
+     "text": "EN",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/stock-count-inventory-valuation-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/",
+     "text": "الرئيسية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+     "text": "مؤسسة IFRS: معيار المحاسبة الدولي 2 (IAS 2) المخزون",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://www.ifrs.org/content/dam/ifrs/about-us/our-history/2003-pr-on-improvements.pdf",
+     "text": "بيان صحفي لمجلس معايير المحاسبة الدولية (IASB)، 18 ديسمبر 2003: تحسينات على المع",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal-Decree-Law-No-8-of-2017-and-amendments.pdf",
+     "text": "الهيئة الاتحادية للضرائب: المرسوم بقانون اتحادي رقم 8 لسنة 2017 بشأن ضريبة القيم",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Accounting%20Standards%20Guide%20-%2006%2011%202023.pdf",
+     "text": "الهيئة الاتحادية للضرائب: دليل ضريبة الشركات، المعايير المحاسبية (CTGACS1)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "جميع المقالات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "تواصل مع فريق المبيعات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "الشركات الناشئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "الشركات الصغيرة والمتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "الشركات المتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "الشركات الكبيرة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "التجارة والجملة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "التصنيع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "الخدمات المهنية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "المقاولات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "الخدمات المالية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "التجزئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "البرمجيات والاشتراكات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "العقارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "من نحن",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "اتصل بنا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/privacy-policy/",
+     "text": "سياسة الخصوصية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/terms-of-service/",
+     "text": "شروط الخدمة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "التوثيق ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "ملاحظات الإصدار ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "توثيق API ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "الدعم",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "تحدّث معنا عبر واتساب",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp"
+       }
+      },
+      {
+       "@type": "BlogPosting",
+       "@id": "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/#article",
+       "mainEntityOfPage": "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/",
+       "url": "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/",
+       "headline": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+       "description": "كيف تجري الشركات التجارية والموزعون في الإمارات الجرد الدوري وجرد نهاية السنة، وتتحقق من الفروقات، وتقيّم المخزون وفق معيار المحاسبة الدولي 2، مع أمثلة بالدرهم.",
+       "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "datePublished": "2026-11-24",
+       "dateModified": "2026-11-24",
+       "inLanguage": "ar",
+       "keywords": "المخزون, التجارة, IFRS",
+       "author": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "citation": [
+        "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+        "https://www.ifrs.org/content/dam/ifrs/about-us/our-history/2003-pr-on-improvements.pdf",
+        "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal-Decree-Law-No-8-of-2017-and-amendments.pdf",
+        "https://tax.gov.ae/Datafolder/Files/Guides/CT/Accounting%20Standards%20Guide%20-%2006%2011%202023.pdf"
+       ]
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "الرئيسية",
+         "item": "https://ealsuite.com/ar/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "المدونة",
+         "item": "https://ealsuite.com/ar/blog/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+         "item": "https://ealsuite.com/ar/blog/stock-count-inventory-valuation-uae/"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "wordCount": 1467,
+   "hasMain": true,
+   "landmarks": {
+    "header": 2,
+    "nav": 2,
+    "footer": 2
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3pd57e70jllrc.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0mehiav_crma8.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3sav3yefleyvp.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/34tsj9_46c-hy.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/12q3ckcgx4c02.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+   ],
+   "stylesheets": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0ru7lmsxhzjc9.css",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/1eq6tt5bo5f35.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/3972092ebe867b96-s.p.33bqs187kml9s.woff2"
+    ],
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/eae36d76604ca789-s.p.3-l63l89yyq63.woff2"
+    ],
+    [
+     "image",
+     "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp"
+    ],
+    [
+     "script",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Times New Roman",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+     "ff": "Readex Pro",
+     "fs": "48px",
+     "fw": "700",
+     "lh": "62.4px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h2": [
+    {
+     "text": "من أين يأتي الفرق بين المخزون الدفتري وما على الرف",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "الجرد الكامل أم الجرد الدوري: استخدم الاثنين",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "كيف تدير يوم الجرد",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "التحقق من الفروقات قبل ترحيلها",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "الدفعات والأرقام التسلسلية وتواريخ انتهاء الصلاحية",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "تقييم المخزون وفق معيار المحاسبة الدولي 2 (IAS 2)",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h3": [
+    {
+     "text": "اختيار معادلة التكلفة",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "تخفيض قيمة المخزون بطيء الحركة ومنتهي الصلاحية",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "p": [
+    {
+     "text": "دليل عملي للموزعين في الإمارات حول إجراء الجرد الد",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "400",
+     "lh": "29.44px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 726
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: 6 دقائق",
+     "ff": "Readex Pro",
+     "fs": "13.5px",
+     "fw": "400",
+     "lh": "23.625px",
+     "ls": "normal",
+     "color": "rgb(138, 133, 128)",
+     "maxW": 726
+    },
+    {
+     "text": "خذ مثلًا موزع مواد غذائية في دبي: مستودع رئيسي في ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "المخزون الدفتري لا يكون دقيقًا إلا بقدر دقة آخر مع",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "معظم هذه الحالات لا تغيّر ما تملكه الشركة، بل تغيّ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "يتطلب الجرد الكامل إيقاف كل الحركة وجرد كل موقع مر",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "مؤسسة IFRS: معيار المحاسبة الدولي 2 (IAS 2) المخزو",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 381
+    },
+    {
+     "text": "بيان صحفي لمجلس معايير المحاسبة الدولية (IASB)، 18",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 703
+    },
+    {
+     "text": "الهيئة الاتحادية للضرائب: المرسوم بقانون اتحادي رق",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 688
+    }
+   ],
+   "buttons": [
+    {
+     "text": "انتقل إلى المحتوى",
+     "h": 50,
+     "w": 163,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(228, 116, 10)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 40,
+     "w": 173,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 173,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 46,
+     "w": 181,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "تواصل مع فريق المبيعات",
+     "h": 46,
+     "w": 217,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "G2D_EG_article",
+     "tag": "ARTICLE",
+     "pt": "0px",
+     "pb": "0px",
+     "mt": "92px",
+     "h": 4984
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 170
+    }
+   ],
+   "containerMaxWidths": [
+    "840px",
+    "1200px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "17px",
+      168
+     ],
+     [
+      "15px",
+      73
+     ],
+     [
+      "16.96px",
+      67
+     ],
+     [
+      "13px",
+      63
+     ],
+     [
+      "14.5px",
+      28
+     ],
+     [
+      "15.2px",
+      11
+     ],
+     [
+      "13.5px",
+      10
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "24.8px",
+      8
+     ],
+     [
+      "12px",
+      6
+     ],
+     [
+      "14px",
+      4
+     ],
+     [
+      "12.5px",
+      3
+     ],
+     [
+      "19.2px",
+      2
+     ],
+     [
+      "48px",
+      1
+     ],
+     [
+      "18.4px",
+      1
+     ],
+     [
+      "16.8px",
+      1
+     ],
+     [
+      "41.6px",
+      1
+     ],
+     [
+      "17.28px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      448
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      6
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      181
+     ],
+     [
+      "rgb(94, 94, 94)",
+      132
+     ],
+     [
+      "rgb(11, 11, 12)",
+      123
+     ],
+     [
+      "rgb(138, 133, 128)",
+      13
+     ],
+     [
+      "rgb(194, 95, 5)",
+      10
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      11
+     ],
+     [
+      "rgb(255, 239, 228)",
+      6
+     ],
+     [
+      "rgb(72, 160, 158)",
+      3
+     ],
+     [
+      "rgb(251, 249, 246)",
+      1
+     ],
+     [
+      "rgb(228, 116, 10)",
+      1
+     ],
+     [
+      "rgba(255, 255, 255, 0.92)",
+      1
+     ],
+     [
+      "rgba(255, 239, 228, 0.8)",
+      1
+     ],
+     [
+      "rgba(250, 248, 246, 0.8)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      63
+     ],
+     [
+      "6px",
+      16
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "999px",
+      3
+     ],
+     [
+      "12px",
+      1
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(0, 0, 0, 0.28) 0px 30px 60px -20px",
+      4
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      318
+     ],
+     [
+      "600",
+      82
+     ],
+     [
+      "650",
+      34
+     ],
+     [
+      "500",
+      20
+     ],
+     [
+      "700",
+      11
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-black": "#000",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#8a8580",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#c25f05",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-teal-light": "#5fd4d1",
+    "--c-green": "#48a09e",
+    "--c-green-dark": "#3a8886",
+    "--c-alt": "#faf8f6",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/ar/blog/stock-count-inventory-valuation-uae/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 1034,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 10114
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "جرد المخزون وتقييمه للشركات التجارية في ",
+     "fs": "32px",
+     "lh": "41.6px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "من أين يأتي الفرق بين المخزون الدفتري وم",
+     "fs": "24.8px",
+     "lh": "32.24px",
+     "fw": "650"
+    },
+    {
+     "text": "الجرد الكامل أم الجرد الدوري: استخدم الا",
+     "fs": "24.8px",
+     "lh": "32.24px",
+     "fw": "650"
+    },
+    {
+     "text": "كيف تدير يوم الجرد",
+     "fs": "24.8px",
+     "lh": "32.24px",
+     "fw": "650"
+    }
+   ],
+   "p": [
+    {
+     "text": "دليل عملي للموزعين في الإمارات حول إجراء",
+     "fs": "18.4px",
+     "lh": "29.44px",
+     "fw": "400"
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: ",
+     "fs": "13.5px",
+     "lh": "23.625px",
+     "fw": "400"
+    },
+    {
+     "text": "خذ مثلًا موزع مواد غذائية في دبي: مستودع",
+     "fs": "16.96px",
+     "lh": "29.68px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 39,
+     "h": 24
+    },
+    {
+     "text": "الرئيسية",
+     "w": 50,
+     "h": 17
+    },
+    {
+     "text": "المدونة",
+     "w": 43,
+     "h": 17
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 118,
+     "h": 19
+    },
+    {
+     "text": "الميزات",
+     "w": 47,
+     "h": 19
+    },
+    {
+     "text": "الشركات الناشئة",
+     "w": 103,
+     "h": 19
+    },
+    {
+     "text": "الشركات المتوسطة",
+     "w": 123,
+     "h": 19
+    },
+    {
+     "text": "الشركات الكبيرة",
+     "w": 100,
+     "h": 19
+    },
+    {
+     "text": "التجارة والجملة",
+     "w": 96,
+     "h": 19
+    },
+    {
+     "text": "التصنيع",
+     "w": 49,
+     "h": 19
+    },
+    {
+     "text": "الخدمات المهنية",
+     "w": 102,
+     "h": 19
+    },
+    {
+     "text": "المقاولات",
+     "w": 59,
+     "h": 19
+    },
+    {
+     "text": "الخدمات المالية",
+     "w": 98,
+     "h": 19
+    },
+    {
+     "text": "التجزئة",
+     "w": 45,
+     "h": 19
+    },
+    {
+     "text": "البرمجيات والاشتراكات",
+     "w": 141,
+     "h": 19
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/blog/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 31,
+   "nodes": [
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_lang[role=\"group\"][aria-label=\"Language\"] > .Mg1eeW_langOn[aria-current=\"true\"]",
+     "html": "<span class=\"Mg1eeW_langOn\" aria-current=\"true\">EN</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_cta[href$=\"contact/\"]",
+     "html": "<a class=\"Mg1eeW_cta\" href=\"/contact/\">Book a demo</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(1) > .G2D_EG_card > .G2D_EG_tags > span:nth-child(1)",
+     "html": "<span>Corporate Tax</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(1) > .G2D_EG_card > .G2D_EG_tags > span:nth-child(2)",
+     "html": "<span>UAE tax</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(1) > .G2D_EG_card > .G2D_EG_tags > span:nth-child(3)",
+     "html": "<span>Small business</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(1) > .G2D_EG_card > .G2D_EG_more",
+     "html": "<span class=\"G2D_EG_more\">Read more<!-- --> <span aria-hidden=\"true\" class=\"flip-rtl\">→</span></span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(2) > .G2D_EG_card > .G2D_EG_tags > span:nth-child(1)",
+     "html": "<span>Accounting</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(2) > .G2D_EG_card > .G2D_EG_tags > span:nth-child(2)",
+     "html": "<span>Month-end close</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 10
+  }
+ ],
+ "passes": 44
+}

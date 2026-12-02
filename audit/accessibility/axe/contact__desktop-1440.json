@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/contact/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 9,
+   "nodes": [
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_lang[role=\"group\"][aria-label=\"Language\"] > .Mg1eeW_langOn[aria-current=\"true\"]",
+     "html": "<span class=\"Mg1eeW_langOn\" aria-current=\"true\">EN</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_cta[href$=\"contact/\"]",
+     "html": "<a class=\"Mg1eeW_cta\" href=\"/contact/\">Book a demo</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"mailto:info@ealsuite.com\"]",
+     "html": "<a href=\"mailto:info@ealsuite.com\" dir=\"ltr\">info@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href=\"mailto:support@ealsuite.com\"]",
+     "html": "<a href=\"mailto:support@ealsuite.com\" dir=\"ltr\">support@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(4) > a[href=\"tel:+917994331664\"][dir=\"ltr\"]",
+     "html": "<a href=\"tel:+917994331664\" dir=\"ltr\">+91 79943 31664</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_offices > li:nth-child(1) > span",
+     "html": "<span>Dubai<!-- -->, <!-- -->United Arab Emirates</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(2) > span",
+     "html": "<span>Kozhikode<!-- -->, <!-- -->India</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(3) > span",
+     "html": "<span>Bengaluru<!-- -->, <!-- -->India</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 2
+  }
+ ],
+ "passes": 44
+}

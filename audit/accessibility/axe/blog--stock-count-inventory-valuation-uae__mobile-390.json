@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/blog/stock-count-inventory-valuation-uae/",
+ "viewport": "mobile-390",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 12,
+   "nodes": [
+    {
+     "target": ".G2D_EG_tags > span:nth-child(1)",
+     "html": "<span>Inventory</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_tags > span:nth-child(2)",
+     "html": "<span>Trading</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_tags > span:nth-child(3)",
+     "html": "<span>IFRS</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.79 (foreground color: #c25f05, background color: #ffefe4, font size: 9.4pt (12.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_meta > span:nth-child(1)",
+     "html": "<span>Published<!-- --> <time datetime=\"2026-11-24\">24 November 2026</time></span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "time",
+     "html": "<time datetime=\"2026-11-24\">24 November 2026</time>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".G2D_EG_meta > span:nth-child(2)",
+     "html": "<span>6 min read</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "ol > li:nth-child(1) > a[rel=\"noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/\" target=\"_blank\" rel=\"noopener\">IFRS Foundation: IAS 2 Inventories</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "ol > li:nth-child(2) > a[rel=\"noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"https://www.ifrs.org/content/dam/ifrs/about-us/our-history/2003-pr-on-improvements.pdf\" target=\"_blank\" rel=\"noopener\">IASB press release, 18 December 2003: improvements to standards, LIFO eliminated from IAS 2<",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 3
+  }
+ ],
+ "passes": 44
+}

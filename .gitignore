@@ -29,3 +29,6 @@ design/demos-uae/tour/
 design/erp-capture/shots/**/*.png
 design/erp-capture/shots/**/*.mp4
 design/erp-capture/shots/**/*.pdf
+
+# Audit tooling dependencies (reinstall with npm install in audit/tooling)
+audit/tooling/node_modules/

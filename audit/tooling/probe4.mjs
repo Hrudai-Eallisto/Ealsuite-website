@@ -1,0 +1,13 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ channel: 'chrome' });
+const c = await b.newContext({ viewport: { width: 1440, height: 900 } });
+await c.addInitScript(() => { try { sessionStorage.setItem('ealsuite-visited', '1'); } catch (e) {} });
+const p = await c.newPage(); await p.goto('https://ealsuiteweb.vercel.app/product-tour/', { waitUntil: 'load' });
+const before = await p.evaluate(() => [...document.querySelectorAll('main img')].map(i => [i.src.split('/').pop(), i.loading, i.complete && i.naturalWidth > 0]));
+await p.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 300) { scrollTo(0, y); await new Promise(r => setTimeout(r, 250)); } });
+await p.waitForTimeout(1500);
+const after = await p.evaluate(() => [...document.querySelectorAll('main img')].map(i => [i.src.split('/').pop(), i.complete && i.naturalWidth > 0, Math.round(getComputedStyle(i).opacity * 100) / 100]));
+console.log(JSON.stringify({ before, after }));
+const el = p.getByRole('heading', { name: 'Tax invoice' }); await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(1200);
+await p.screenshot({ path: '../screenshots/_interactions/product-tour-tax-invoice-section.jpg', type: 'jpeg', quality: 75 });
+await b.close();

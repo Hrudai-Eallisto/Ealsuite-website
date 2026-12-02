@@ -1,0 +1,1636 @@
+[
+ {
+  "url": "https://ealsuiteweb.vercel.app/ar/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 1044,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5769
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد | EalSuite",
+   "titleLen": 81,
+   "description": "ضريبة الشركات للأعمال الصغيرة في الإمارات: نسبة 9%، والتقديم خلال تسعة أشهر، وإعفاء الأعمال الصغيرة حتى 2029، والسجلات الواجب الاحتفاظ بها لسبع سنوات.",
+   "descLen": 150,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/"
+    ]
+   ],
+   "og": {
+    "title": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد | EalSuite",
+    "description": "ضريبة الشركات للأعمال الصغيرة في الإمارات: نسبة 9%، والتقديم خلال تسعة أشهر، وإعفاء الأعمال الصغيرة حتى 2029، والسجلات الواجب الاحتفاظ بها لسبع سنوات.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/",
+    "type": "article",
+    "locale": "ar_AE"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "ar",
+   "dir": "rtl",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "النسبة: 0% حتى 375,000 درهم، ثم 9%",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "من يُعد شخصًا خاضعًا للضريبة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "قدّم الإقرار وادفع خلال تسعة أشهر من نهاية سنتك المالية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "إعفاء الأعمال الصغيرة ممتد الآن حتى 31 ديسمبر 2029",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "احتفظ بكل السجلات لمدة سبع سنوات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الأساس النقدي، والمعايير الدولية لإعداد التقارير المالية للمنشآت الصغيرة والمتوسطة، ومتى تحتاج إلى تدقيق",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ما الذي يجب فعله هذا الشهر",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "سجّل دفاترك من واقع المعاملات، لا من صندوق أوراق متراكمة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المصادر",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "شاهد EalSuite ببيانات شركتك",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المنصة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "القطاعات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشركة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "للعملاء",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp",
+     "alt": "",
+     "w": "1080",
+     "h": "1080",
+     "natural": [
+      1080,
+      1080
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/Ealsuit-Logo.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      109,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/uae-corporate-tax-records-small-business/#main",
+     "text": "انتقل إلى المحتوى",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "لماذا EalSuite؟",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+     "text": "EN",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/",
+     "text": "الرئيسية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://tax.gov.ae/en/",
+     "text": "الهيئة الاتحادية للضرائب (tax.gov.ae)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+     "text": "البوابة الرسمية لحكومة الإمارات (u.ae): ضريبة الشركات",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20EN%20-%2010%2009%202023.pdf",
+     "text": "الهيئة الاتحادية للضرائب: الدليل العام لضريبة الشركات (CTGGCT1)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
+     "text": "وزارة المالية: تمديد إعفاء الأعمال الصغيرة حتى 31 ديسمبر 2029",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+     "text": "وزارة المالية: القرار الوزاري رقم 131 لسنة 2026 بشأن إعفاء الأعمال الصغيرة",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/wp-content/uploads/2024/03/Cabinet-Decision-No.-75-of-2023-and-its-amendments-on-the-Administrative-Penalties-for-Violations-Related-to-the-Application-of-Federal-Decree-Law-No.-47-of-2022.pdf",
+     "text": "وزارة المالية: قرار مجلس الوزراء رقم 75 لسنة 2023 وتعديلاته (غرامات ضريبة الشركا",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "جميع المقالات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "تواصل مع فريق المبيعات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+     "text": "الشركات الناشئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+     "text": "الشركات الصغيرة والمتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "الشركات المتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "الشركات الكبيرة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "التجارة والجملة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+     "text": "التصنيع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+     "text": "الخدمات المهنية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+     "text": "المقاولات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+     "text": "الخدمات المالية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+     "text": "التجزئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+     "text": "البرمجيات والاشتراكات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+     "text": "العقارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/about/",
+     "text": "من نحن",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/contact/",
+     "text": "اتصل بنا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/privacy-policy/",
+     "text": "سياسة الخصوصية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/terms-of-service/",
+     "text": "شروط الخدمة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "التوثيق ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "ملاحظات الإصدار ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "توثيق API ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/support/",
+     "text": "الدعم",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "تحدّث معنا عبر واتساب",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp"
+       }
+      },
+      {
+       "@type": "BlogPosting",
+       "@id": "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/#article",
+       "mainEntityOfPage": "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/",
+       "url": "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/",
+       "headline": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد",
+       "description": "ضريبة الشركات للأعمال الصغيرة في الإمارات: نسبة 9%، والتقديم خلال تسعة أشهر، وإعفاء الأعمال الصغيرة حتى 2029، والسجلات الواجب الاحتفاظ بها لسبع سنوات.",
+       "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "datePublished": "2026-11-24",
+       "dateModified": "2026-11-24",
+       "inLanguage": "ar",
+       "keywords": "ضريبة الشركات, الضرائب في الإمارات, الأعمال الصغيرة",
+       "author": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "citation": [
+        "https://tax.gov.ae/en/",
+        "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+        "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20EN%20-%2010%2009%202023.pdf",
+        "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
+        "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2024/03/Cabinet-Decision-No.-75-of-2023-and-its-amendments-on-the-Administrative-Penalties-for-Violations-Related-to-the-Application-of-Federal-Decree-Law-No.-47-of-2022.pdf"
+       ]
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "الرئيسية",
+         "item": "https://ealsuite.com/ar/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "المدونة",
+         "item": "https://ealsuite.com/ar/blog/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد",
+         "item": "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "wordCount": 1355,
+   "hasMain": true,
+   "landmarks": {
+    "header": 2,
+    "nav": 2,
+    "footer": 2
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3pd57e70jllrc.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0mehiav_crma8.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3sav3yefleyvp.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/34tsj9_46c-hy.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/12q3ckcgx4c02.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+   ],
+   "stylesheets": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0ru7lmsxhzjc9.css",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/1eq6tt5bo5f35.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/3972092ebe867b96-s.p.33bqs187kml9s.woff2"
+    ],
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/eae36d76604ca789-s.p.3-l63l89yyq63.woff2"
+    ],
+    [
+     "image",
+     "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp"
+    ],
+    [
+     "script",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Times New Roman",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارا",
+     "ff": "Readex Pro",
+     "fs": "48px",
+     "fw": "700",
+     "lh": "62.4px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h2": [
+    {
+     "text": "النسبة: 0% حتى 375,000 درهم، ثم 9%",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "من يُعد شخصًا خاضعًا للضريبة",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "قدّم الإقرار وادفع خلال تسعة أشهر من نهاية سنتك ال",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "إعفاء الأعمال الصغيرة ممتد الآن حتى 31 ديسمبر 2029",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "احتفظ بكل السجلات لمدة سبع سنوات",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "الأساس النقدي، والمعايير الدولية لإعداد التقارير ا",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "32.24px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h3": [],
+   "p": [
+    {
+     "text": "ما تتطلبه ضريبة الشركات في الإمارات من الأعمال الص",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "400",
+     "lh": "29.44px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 726
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: 6 دقائق",
+     "ff": "Readex Pro",
+     "fs": "13.5px",
+     "fw": "400",
+     "lh": "23.625px",
+     "ls": "normal",
+     "color": "rgb(138, 133, 128)",
+     "maxW": 726
+    },
+    {
+     "text": "يعرف معظم أصحاب المنشآت الصغيرة والمتوسطة الذين نت",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "هذا دليل عملي لأصحاب الأعمال وللمحاسبين الذين يتول",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "تُطبَّق ضريبة الشركات على السنوات المالية التي تبد",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "مثال سريع: شركة مقاولات ذات مسؤولية محدودة إيرادات",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "الهيئة الاتحادية للضرائب (tax.gov.ae)",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 245
+    },
+    {
+     "text": "البوابة الرسمية لحكومة الإمارات (u.ae): ضريبة الشر",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 363
+    },
+    {
+     "text": "الهيئة الاتحادية للضرائب: الدليل العام لضريبة الشر",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 434
+    }
+   ],
+   "buttons": [
+    {
+     "text": "انتقل إلى المحتوى",
+     "h": 50,
+     "w": 163,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(228, 116, 10)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 40,
+     "w": 173,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 173,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 46,
+     "w": 181,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "تواصل مع فريق المبيعات",
+     "h": 46,
+     "w": 217,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "G2D_EG_article",
+     "tag": "ARTICLE",
+     "pt": "0px",
+     "pb": "0px",
+     "mt": "92px",
+     "h": 4994
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 170
+    }
+   ],
+   "containerMaxWidths": [
+    "840px",
+    "1200px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "17px",
+      168
+     ],
+     [
+      "15px",
+      73
+     ],
+     [
+      "13px",
+      63
+     ],
+     [
+      "16.96px",
+      62
+     ],
+     [
+      "14.5px",
+      28
+     ],
+     [
+      "15.2px",
+      15
+     ],
+     [
+      "13.5px",
+      10
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "24.8px",
+      8
+     ],
+     [
+      "12px",
+      6
+     ],
+     [
+      "14px",
+      4
+     ],
+     [
+      "12.5px",
+      3
+     ],
+     [
+      "48px",
+      1
+     ],
+     [
+      "18.4px",
+      1
+     ],
+     [
+      "16.8px",
+      1
+     ],
+     [
+      "41.6px",
+      1
+     ],
+     [
+      "17.28px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      445
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      6
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      190
+     ],
+     [
+      "rgb(94, 94, 94)",
+      132
+     ],
+     [
+      "rgb(11, 11, 12)",
+      109
+     ],
+     [
+      "rgb(138, 133, 128)",
+      13
+     ],
+     [
+      "rgb(194, 95, 5)",
+      12
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      11
+     ],
+     [
+      "rgb(255, 239, 228)",
+      6
+     ],
+     [
+      "rgb(72, 160, 158)",
+      3
+     ],
+     [
+      "rgb(251, 249, 246)",
+      1
+     ],
+     [
+      "rgb(228, 116, 10)",
+      1
+     ],
+     [
+      "rgba(255, 255, 255, 0.92)",
+      1
+     ],
+     [
+      "rgba(255, 239, 228, 0.8)",
+      1
+     ],
+     [
+      "rgba(250, 248, 246, 0.8)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      63
+     ],
+     [
+      "6px",
+      16
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "999px",
+      3
+     ],
+     [
+      "12px",
+      1
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(0, 0, 0, 0.28) 0px 30px 60px -20px",
+      4
+     ],
+     [
+      "rgb(235, 229, 223) 0px 1px 0px 0px, rgba(0, 0, 0, 0.18) 0px 6px 16px -12px",
+      1
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      329
+     ],
+     [
+      "600",
+      82
+     ],
+     [
+      "500",
+      20
+     ],
+     [
+      "650",
+      20
+     ],
+     [
+      "700",
+      11
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-black": "#000",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#8a8580",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#c25f05",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-teal-light": "#5fd4d1",
+    "--c-green": "#48a09e",
+    "--c-green-dark": "#3a8886",
+    "--c-alt": "#faf8f6",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/ar/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 1085,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 10041
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة ",
+     "fs": "32px",
+     "lh": "41.6px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "النسبة: 0% حتى 375,000 درهم، ثم 9%",
+     "fs": "24.8px",
+     "lh": "32.24px",
+     "fw": "650"
+    },
+    {
+     "text": "من يُعد شخصًا خاضعًا للضريبة",
+     "fs": "24.8px",
+     "lh": "32.24px",
+     "fw": "650"
+    },
+    {
+     "text": "قدّم الإقرار وادفع خلال تسعة أشهر من نها",
+     "fs": "24.8px",
+     "lh": "32.24px",
+     "fw": "650"
+    }
+   ],
+   "p": [
+    {
+     "text": "ما تتطلبه ضريبة الشركات في الإمارات من ا",
+     "fs": "18.4px",
+     "lh": "29.44px",
+     "fw": "400"
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: ",
+     "fs": "13.5px",
+     "lh": "23.625px",
+     "fw": "400"
+    },
+    {
+     "text": "يعرف معظم أصحاب المنشآت الصغيرة والمتوسط",
+     "fs": "16.96px",
+     "lh": "29.68px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 39,
+     "h": 24
+    },
+    {
+     "text": "الرئيسية",
+     "w": 50,
+     "h": 17
+    },
+    {
+     "text": "المدونة",
+     "w": 43,
+     "h": 17
+    },
+    {
+     "text": "الهيئة الاتحادية للضرائب (tax.",
+     "w": 245,
+     "h": 19
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 118,
+     "h": 19
+    },
+    {
+     "text": "الميزات",
+     "w": 47,
+     "h": 19
+    },
+    {
+     "text": "الشركات الناشئة",
+     "w": 103,
+     "h": 19
+    },
+    {
+     "text": "الشركات المتوسطة",
+     "w": 123,
+     "h": 19
+    },
+    {
+     "text": "الشركات الكبيرة",
+     "w": 100,
+     "h": 19
+    },
+    {
+     "text": "التجارة والجملة",
+     "w": 96,
+     "h": 19
+    },
+    {
+     "text": "التصنيع",
+     "w": 49,
+     "h": 19
+    },
+    {
+     "text": "الخدمات المهنية",
+     "w": 102,
+     "h": 19
+    },
+    {
+     "text": "المقاولات",
+     "w": 59,
+     "h": 19
+    },
+    {
+     "text": "الخدمات المالية",
+     "w": 98,
+     "h": 19
+    },
+    {
+     "text": "التجزئة",
+     "w": 45,
+     "h": 19
+    }
+   ]
+  }
+ }
+]

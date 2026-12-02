@@ -1,0 +1,351 @@
+{
+ "intro": {
+  "states": [
+   {
+    "ms": 300
+   },
+   {
+    "ms": 1000,
+    "intro": "on"
+   },
+   {
+    "ms": 2000,
+    "intro": "on"
+   },
+   {
+    "ms": 3000,
+    "intro": "on"
+   },
+   {
+    "ms": 4500,
+    "intro": "on"
+   },
+   {
+    "ms": 6000,
+    "intro": "done"
+   }
+  ],
+  "note": "data-intro: on = overlay playing, done = finished, skip = not shown",
+  "reducedMotion": "skip"
+ },
+ "tabOrderHome": [
+  {
+   "tag": "A",
+   "text": "Skip to content",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "E a l S u i t e",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Products",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Solutions",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Resources",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Company",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Why EalSuite?",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "عربي",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Book a demo",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Book a demo",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Explore features",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Take the product tour →",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": true,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Migrate from Tally or spreadsheets Bring",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Prepare for e-invoicing What UAE e-invoi",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Manage stock across branches Warehouses,",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "A",
+   "text": "Bill projects and control costs For cont",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "01 Send a quote Prices and discounts com",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": true,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "02 Confirm the order The quote becomes a",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "03 Deliver the goods Stock updates when ",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "04 Issue the invoice Tax invoice with TR",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "05 Receive payment Recording the payment",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "06 Post to the ledger Each step posts it",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "07 File the VAT return Output VAT flows ",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Sales",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Purchase",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Inventory",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Accounting",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  },
+  {
+   "tag": "BUTTON",
+   "text": "Leads",
+   "outline": "solid 2px rgb(228, 116, 10)",
+   "boxShadow": false,
+   "inViewport": false,
+   "visible": true
+  }
+ ],
+ "dropdownKeyboard": {
+  "ariaExpandedAfterEnter": "true",
+  "tabMovesIntoPanel": true,
+  "focusedText": "Purchase\nOrders, receipts and bills",
+  "afterEscape": {
+   "active": "BODY Skip to content\nE\na\nl\nS\nu\ni\nt\n",
+   "panelVisible": "hidden"
+  },
+  "afterTabbingOutOfSolutions": {
+   "active": "01\nSend a quote\nPrices and dis",
+   "solutionsStillOpen": "visible"
+  }
+ },
+ "mobileMenu": {
+  "headerCtaVisibleAt390": 0,
+  "focusAfterOpen": "SUMMARY ",
+  "focusEscapesSheetWithin40Tabs": true,
+  "bodyScrollLocked": "hidden"
+ },
+ "calEmbed_desktop": {
+  "iframe": true,
+  "title": "Book a call",
+  "height": 570,
+  "boxH": 626,
+  "top": 487,
+  "msToIframe": 2072,
+  "consoleErrors": []
+ },
+ "calEmbed_mobile": {
+  "iframe": true,
+  "title": "Book a call",
+  "height": 1216,
+  "boxH": 886,
+  "top": 651,
+  "msToIframe": 2272,
+  "consoleErrors": []
+ },
+ "languageSwitch": {
+  "landedOn": "/ar/features/",
+  "htmlLang": "ar",
+  "dir": "rtl"
+ },
+ "notFoundEn": {
+  "status": 404,
+  "title": "Page not found | EalSuite"
+ },
+ "notFoundAr": {
+  "status": 404,
+  "title": "Page not found | EalSuite",
+  "lang": "ar"
+ },
+ "legacyUrls": [
+  {
+   "path": "/category/news/",
+   "status": 404,
+   "finalUrl": "/category/news/"
+  },
+  {
+   "path": "/home/",
+   "status": 404,
+   "finalUrl": "/home/"
+  },
+  {
+   "path": "/features",
+   "status": 200,
+   "finalUrl": "/features/"
+  },
+  {
+   "path": "/about",
+   "status": 200,
+   "finalUrl": "/about/"
+  },
+  {
+   "path": "/index.php",
+   "status": 403,
+   "finalUrl": "/index.php"
+  },
+  {
+   "path": "/wp-admin/",
+   "status": 403,
+   "finalUrl": "/wp-admin/"
+  }
+ ],
+ "moduleTabs": {
+  "tabs": 6,
+  "arrowKeyMovesSelection": false,
+  "labelledby": null,
+  "tabControls": null
+ },
+ "reducedMotion": {
+  "canvas": true,
+  "live": true,
+  "autoplayVideos": 0
+ }
+}

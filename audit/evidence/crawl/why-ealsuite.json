@@ -1,0 +1,1870 @@
+[
+ {
+  "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 1269,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 3822
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "Why Choose EalSuite: Cloud ERP for UAE Businesses | EalSuite",
+   "titleLen": 60,
+   "description": "Why UAE businesses choose EalSuite: UAE and GCC VAT built in, Arabic invoices, one system for every team, setup by our own team and updates every two weeks.",
+   "descLen": 156,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/why-ealsuite/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/why-ealsuite/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/why-ealsuite/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/why-ealsuite/"
+    ]
+   ],
+   "og": {
+    "title": "Why Choose EalSuite: Cloud ERP for UAE Businesses | EalSuite",
+    "description": "Why UAE businesses choose EalSuite: UAE and GCC VAT built in, Arabic invoices, one system for every team, setup by our own team and updates every two weeks.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/why-ealsuite/",
+    "type": "website",
+    "locale": "en_US"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "en-US",
+   "dir": "",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Why UAE businesses choose EalSuite",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Seven reasons to choose EalSuite",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "UAE and GCC tax built in",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Arabic and bilingual invoices",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "One system for the whole business",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Familiar for teams moving from Tally",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Set up by the people who build it",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Tailor it without code",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Connect your other software",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Improved every two weeks",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "From first demo to go-live",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "See it with your processes",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Set up and migrate",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Train your team",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Keep improving",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "What our customers say",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Frequently asked questions",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "See how EalSuite fits your business",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Platform",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Industries",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Company",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "For customers",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp",
+     "alt": "",
+     "w": "1080",
+     "h": "1080",
+     "natural": [
+      1080,
+      1080
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/Ealsuit-Logo.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      109,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "https://ealsuiteweb.vercel.app/why-ealsuite/#main",
+     "text": "Skip to content",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+     "text": "Why EalSuite?",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "عربي",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/",
+     "text": "Home",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "Explore features",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "See every module →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "Read the API documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "Read the release notes ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Contact sales",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "Features",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+     "text": "Startups",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+     "text": "SMEs",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+     "text": "Medium businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+     "text": "Large businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+     "text": "Trading & wholesale",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+     "text": "Manufacturing",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+     "text": "Professional services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+     "text": "Construction",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+     "text": "Financial services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+     "text": "Retail",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+     "text": "SaaS & subscription",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/real-estate/",
+     "text": "Real estate",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/about/",
+     "text": "About",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Contact",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "Blog",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/privacy-policy/",
+     "text": "Privacy policy",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/terms-of-service/",
+     "text": "Terms of service",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "Documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "Release notes ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "API documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "Support",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "Chat with us on WhatsApp",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "@id": "https://ealsuite.com/#logo",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp",
+        "caption": "EalSuite"
+       },
+       "sameAs": [
+        "https://www.linkedin.com/company/ealsuite",
+        "https://www.instagram.com/ealsuite",
+        "https://www.youtube.com/@ealsuite",
+        "https://twitter.com/ealsuite"
+       ]
+      },
+      {
+       "@type": "WebSite",
+       "@id": "https://ealsuite.com/#website",
+       "url": "https://ealsuite.com",
+       "name": "EalSuite",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "inLanguage": "en-US"
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://ealsuite.com/why-ealsuite/#webpage",
+       "url": "https://ealsuite.com/why-ealsuite/",
+       "name": "Why Choose EalSuite: Cloud ERP for UAE Businesses | EalSuite",
+       "description": "Why UAE businesses choose EalSuite: UAE and GCC VAT built in, Arabic invoices, one system for every team, setup by our own team and updates every two weeks.",
+       "isPartOf": {
+        "@id": "https://ealsuite.com/#website"
+       },
+       "inLanguage": "en-US"
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "How does EalSuite handle UAE VAT?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EalSuite produces the VAT 201 report from your transactions and issues tax invoices with your TRN. It also supports GCC place-of-supply rules and the Bahrain VAT return."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is EalSuite an alternative to Tally?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, for businesses that want accounting, sales, purchase, inventory, projects and HR in one browser-based system. It includes Tally-style shortcuts (beta) and opening-balance migration."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Who sets up EalSuite?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EalSuite's own team can set up your company, migrate your data and train your staff."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does EalSuite have an API?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. API v1 covers sales and purchase documents, payments, journals, attachments and lookups, secured by personal access tokens and user permissions. Documentation is at docs.ealsuite.com."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How is EalSuite priced?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pricing depends on your users and modules. We quote after a short call about your requirements."
+       }
+      }
+     ]
+    }
+   ],
+   "wordCount": 542,
+   "hasMain": true,
+   "landmarks": {
+    "header": 4,
+    "nav": 2,
+    "footer": 1
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3pd57e70jllrc.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0mehiav_crma8.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3sav3yefleyvp.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/34tsj9_46c-hy.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/12q3ckcgx4c02.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+   ],
+   "stylesheets": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0ru7lmsxhzjc9.css",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/1eq6tt5bo5f35.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/3972092ebe867b96-s.p.33bqs187kml9s.woff2"
+    ],
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/eae36d76604ca789-s.p.3-l63l89yyq63.woff2"
+    ],
+    [
+     "image",
+     "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp"
+    ],
+    [
+     "script",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Times New Roman",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "Why UAE businesses choose EalSuite",
+     "ff": "Readex Pro",
+     "fs": "56px",
+     "fw": "700",
+     "lh": "59.36px",
+     "ls": "-1.12px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 780
+    }
+   ],
+   "h2": [
+    {
+     "text": "Seven reasons to choose EalSuite",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "46.592px",
+     "ls": "-0.832px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "Improved every two weeks",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "46.592px",
+     "ls": "-0.832px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 629
+    },
+    {
+     "text": "From first demo to go-live",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "46.592px",
+     "ls": "-0.832px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "What our customers say",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "46.592px",
+     "ls": "-0.832px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "Frequently asked questions",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "46.592px",
+     "ls": "-0.832px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 448
+    },
+    {
+     "text": "See how EalSuite fits your business",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "45.76px",
+     "ls": "-1.04px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 708
+    }
+   ],
+   "h3": [
+    {
+     "text": "UAE and GCC tax built in",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "-0.48px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 709
+    },
+    {
+     "text": "Arabic and bilingual invoices",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "-0.48px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 317
+    },
+    {
+     "text": "One system for the whole business",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "-0.48px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 317
+    },
+    {
+     "text": "Familiar for teams moving from Tally",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "-0.48px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 317
+    },
+    {
+     "text": "Set up by the people who build it",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "-0.48px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 317
+    },
+    {
+     "text": "Tailor it without code",
+     "ff": "Readex Pro",
+     "fs": "19.2px",
+     "fw": "650",
+     "lh": "24.96px",
+     "ls": "-0.48px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 317
+    }
+   ],
+   "p": [
+    {
+     "text": "Cloud ERP built around UAE and GCC tax, set up by ",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 613
+    },
+    {
+     "text": "Built for how UAE and GCC businesses work.",
+     "ff": "Readex Pro",
+     "fs": "17.28px",
+     "fw": "400",
+     "lh": "28.512px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 629
+    },
+    {
+     "text": "VAT 201, the Bahrain VAT return, GCC place-of-supp",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 602
+    },
+    {
+     "text": "Tax invoices in Arabic, English or both, with the ",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 317
+    },
+    {
+     "text": "Every module shares one database, so each transact",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 317
+    },
+    {
+     "text": "Tally-style keyboard shortcuts (beta) and migratio",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 317
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "+91 79943 31664",
+     "ff": "Readex Pro",
+     "fs": "14.5px",
+     "fw": "600",
+     "lh": "23.2px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 118
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Skip to content",
+     "h": 46,
+     "w": 146,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(228, 116, 10)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 40,
+     "w": 134,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 134,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 46,
+     "w": 142,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Explore features",
+     "h": 46,
+     "w": 168,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 46,
+     "w": 142,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Contact sales",
+     "h": 46,
+     "w": 144,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "_8IguOG_hero",
+     "tag": "SECTION",
+     "pt": "104px",
+     "pb": "32px",
+     "mt": "0px",
+     "h": 436
+    },
+    {
+     "cls": "zzWU7G_numbers",
+     "tag": "SECTION",
+     "pt": "8px",
+     "pb": "56px",
+     "mt": "0px",
+     "h": 141
+    },
+    {
+     "cls": "zzWU7G_section zzWU7G_alt",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 1027
+    },
+    {
+     "cls": "zzWU7G_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 242
+    },
+    {
+     "cls": "zzWU7G_section zzWU7G_alt",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 397
+    },
+    {
+     "cls": "zzWU7G_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 517
+    },
+    {
+     "cls": "zzWU7G_section zzWU7G_alt",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 483
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 161
+    }
+   ],
+   "containerMaxWidths": [
+    "1200px",
+    "780px",
+    "613.276px",
+    "720px",
+    "629.338px",
+    "602.144px",
+    "860px",
+    "679.84px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "16px",
+      249
+     ],
+     [
+      "15px",
+      75
+     ],
+     [
+      "13px",
+      63
+     ],
+     [
+      "14px",
+      28
+     ],
+     [
+      "14.5px",
+      28
+     ],
+     [
+      "12px",
+      13
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "19.2px",
+      7
+     ],
+     [
+      "35.2px",
+      6
+     ],
+     [
+      "41.6px",
+      6
+     ],
+     [
+      "13.5px",
+      5
+     ],
+     [
+      "16.5px",
+      5
+     ],
+     [
+      "17.28px",
+      4
+     ],
+     [
+      "17px",
+      4
+     ],
+     [
+      "17.6px",
+      4
+     ],
+     [
+      "44.8px",
+      2
+     ],
+     [
+      "56px",
+      1
+     ],
+     [
+      "18.72px",
+      1
+     ],
+     [
+      "28.8px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      508
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      187
+     ],
+     [
+      "rgb(94, 94, 94)",
+      165
+     ],
+     [
+      "rgb(11, 11, 12)",
+      128
+     ],
+     [
+      "rgb(138, 133, 128)",
+      16
+     ],
+     [
+      "rgb(194, 95, 5)",
+      16
+     ],
+     [
+      "rgb(255, 255, 255)",
+      6
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      16
+     ],
+     [
+      "rgba(255, 255, 255, 0.94)",
+      12
+     ],
+     [
+      "rgb(72, 160, 158)",
+      4
+     ],
+     [
+      "rgba(250, 248, 246, 0.78)",
+      3
+     ],
+     [
+      "rgb(255, 239, 228)",
+      2
+     ],
+     [
+      "rgb(251, 249, 246)",
+      1
+     ],
+     [
+      "rgb(228, 116, 10)",
+      1
+     ],
+     [
+      "rgba(255, 239, 228, 0.8)",
+      1
+     ],
+     [
+      "rgba(250, 248, 246, 0.8)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      63
+     ],
+     [
+      "6px",
+      17
+     ],
+     [
+      "12px",
+      12
+     ],
+     [
+      "50%",
+      5
+     ],
+     [
+      "4px",
+      4
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(0, 0, 0, 0.28) 0px 30px 60px -20px",
+      4
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      358
+     ],
+     [
+      "600",
+      94
+     ],
+     [
+      "700",
+      32
+     ],
+     [
+      "500",
+      24
+     ],
+     [
+      "650",
+      11
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-black": "#000",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#8a8580",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#c25f05",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-teal-light": "#5fd4d1",
+    "--c-green": "#48a09e",
+    "--c-green-dark": "#3a8886",
+    "--c-alt": "#faf8f6",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+  "viewport": "laptop-1366",
+  "status": 200,
+  "loadMs": 5660,
+  "overflow": {
+   "clientWidth": 1366,
+   "scrollWidth": 1366,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 3803
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+  "viewport": "tablet-768",
+  "status": 200,
+  "loadMs": 833,
+  "overflow": {
+   "clientWidth": 768,
+   "scrollWidth": 768,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5045
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 1206,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 6673
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "Why UAE businesses choose EalSuite",
+     "fs": "35.2px",
+     "lh": "37.312px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "Seven reasons to choose EalSuite",
+     "fs": "28.8px",
+     "lh": "32.256px",
+     "fw": "700"
+    },
+    {
+     "text": "Improved every two weeks",
+     "fs": "28.8px",
+     "lh": "32.256px",
+     "fw": "700"
+    },
+    {
+     "text": "From first demo to go-live",
+     "fs": "28.8px",
+     "lh": "32.256px",
+     "fw": "700"
+    }
+   ],
+   "p": [
+    {
+     "text": "Cloud ERP built around UAE and GCC tax, ",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    },
+    {
+     "text": "Built for how UAE and GCC businesses wor",
+     "fs": "17.28px",
+     "lh": "28.512px",
+     "fw": "400"
+    },
+    {
+     "text": "VAT 201, the Bahrain VAT return, GCC pla",
+     "fs": "16px",
+     "lh": "25.6px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 49,
+     "h": 24
+    },
+    {
+     "text": "Home",
+     "w": 39,
+     "h": 17
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 118,
+     "h": 19
+    },
+    {
+     "text": "Features",
+     "w": 60,
+     "h": 19
+    },
+    {
+     "text": "Startups",
+     "w": 59,
+     "h": 19
+    },
+    {
+     "text": "SMEs",
+     "w": 37,
+     "h": 19
+    },
+    {
+     "text": "Medium businesses",
+     "w": 136,
+     "h": 19
+    },
+    {
+     "text": "Large businesses",
+     "w": 119,
+     "h": 19
+    },
+    {
+     "text": "Trading & wholesale",
+     "w": 139,
+     "h": 19
+    },
+    {
+     "text": "Manufacturing",
+     "w": 101,
+     "h": 19
+    },
+    {
+     "text": "Professional services",
+     "w": 146,
+     "h": 19
+    },
+    {
+     "text": "Construction",
+     "w": 89,
+     "h": 19
+    },
+    {
+     "text": "Financial services",
+     "w": 123,
+     "h": 19
+    },
+    {
+     "text": "Retail",
+     "w": 39,
+     "h": 19
+    },
+    {
+     "text": "SaaS & subscription",
+     "w": 138,
+     "h": 19
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+  "viewport": "smallmobile-360",
+  "status": 200,
+  "loadMs": 1019,
+  "overflow": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 7108
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ }
+]

@@ -1,0 +1,67 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/support/",
+ "viewport": "mobile-390",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 9,
+   "nodes": [
+    {
+     "target": "._8IguOG_btnPrimary",
+     "html": "<a class=\"_8IguOG_btnPrimary\" href=\"https://docs.ealsuite.com/docs/intro\" target=\"_blank\" rel=\"noopener\">Product documentation<!-- --> ↗</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(1) > span",
+     "html": "<span>Support</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href=\"mailto:support@ealsuite.com\"]",
+     "html": "<a href=\"mailto:support@ealsuite.com\" dir=\"ltr\">support@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(2) > span",
+     "html": "<span>General enquiries</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"mailto:info@ealsuite.com\"]",
+     "html": "<a href=\"mailto:info@ealsuite.com\" dir=\"ltr\">info@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "li:nth-child(3) > span",
+     "html": "<span>Response times</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_supportToc > b",
+     "html": "<b>Topics</b>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_noticeLinks > a[href$=\"privacy-policy/\"]",
+     "html": "<a href=\"/privacy-policy/\">Privacy Policy</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 10.9pt (14.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 9
+  }
+ ],
+ "passes": 44
+}

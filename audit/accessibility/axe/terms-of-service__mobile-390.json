@@ -1,0 +1,98 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/terms-of-service/",
+ "viewport": "mobile-390",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 7,
+   "nodes": [
+    {
+     "target": "a[href$=\"support/\"][rel=\"noreferrer noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"/support/\" target=\"_blank\" rel=\"noreferrer noopener\">here</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".wp-block-paragraph:nth-child(31) > a[href$=\"mailto:legal@ealsuite.com\"][rel=\"noreferrer noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"mailto:legal@ealsuite.com\" target=\"_blank\" rel=\"noreferrer noopener\">legal@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"privacy-policy/\"][rel=\"noreferrer noopener\"][target=\"_blank\"]:nth-child(1)",
+     "html": "<a href=\"/privacy-policy/\" target=\"_blank\" rel=\"noreferrer noopener\">EalSuite Privacy Policy</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href$=\"privacy-policy/\"][rel=\"noreferrer noopener\"][target=\"_blank\"]:nth-child(2)",
+     "html": "<a href=\"/privacy-policy/\" target=\"_blank\" rel=\"noreferrer noopener\">EalSuite Privacy Policy</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "a[href=\"mailto:accounts@ealsuite.com\"]",
+     "html": "<a href=\"mailto:accounts@ealsuite.com\" target=\"_blank\" rel=\"noreferrer noopener\">accounts@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".wp-block-paragraph:nth-child(65) > a[href$=\"mailto:legal@ealsuite.com\"][rel=\"noreferrer noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"mailto:legal@ealsuite.com\" target=\"_blank\" rel=\"noreferrer noopener\">legal@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".wp-block-paragraph:nth-child(70) > a[href=\"mailto:triage@ealsuite.com\"][rel=\"noreferrer noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"mailto:triage@ealsuite.com\" target=\"_blank\" rel=\"noreferrer noopener\">triage@ealsuite.com</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "help": "Heading levels should only increase by one",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+   "count": 1,
+   "nodes": [
+    {
+     "target": "h3:nth-child(6)",
+     "html": "<h3 class=\"wp-block-heading\" style=\"font-size:26px;font-weight:700\">Parts of this Agreement</h3>",
+     "summary": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  },
+  {
+   "id": "link-name",
+   "impact": "serious",
+   "tags": [
+    "wcag2a",
+    "wcag244",
+    "wcag412"
+   ],
+   "help": "Links must have discernible text",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright",
+   "count": 1,
+   "nodes": [
+    {
+     "target": ".wp-block-paragraph:nth-child(71) > a[href=\"mailto:triage@ealsuite.com\"][rel=\"noreferrer noopener\"][target=\"_blank\"]",
+     "html": "<a href=\"mailto:triage@ealsuite.com\" target=\"_blank\" rel=\"noreferrer noopener\"></a>",
+     "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do no"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 1
+  }
+ ],
+ "passes": 45
+}

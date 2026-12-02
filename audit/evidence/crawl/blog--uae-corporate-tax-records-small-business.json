@@ -1,0 +1,1684 @@
+[
+ {
+  "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 1053,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5601
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "UAE Corporate Tax for SMEs: records and deadlines | EalSuite",
+   "titleLen": 60,
+   "description": "UAE Corporate Tax for small businesses: the 9% rate, filing within nine months, Small Business Relief to 2029, and records to keep for seven years.",
+   "descLen": 147,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/blog/uae-corporate-tax-records-small-business/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/"
+    ]
+   ],
+   "og": {
+    "title": "UAE Corporate Tax for SMEs: records and deadlines | EalSuite",
+    "description": "UAE Corporate Tax for small businesses: the 9% rate, filing within nine months, Small Business Relief to 2029, and records to keep for seven years.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/",
+    "type": "article",
+    "locale": "en_US"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "en-US",
+   "dir": "",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "UAE Corporate Tax for SMEs: records and deadlines",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "The rate: 0% up to AED 375,000, then 9%",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Who counts as a taxable person",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "File and pay within nine months of your year end",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Small Business Relief now runs to 31 December 2029",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Keep every record for seven years",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Cash basis, IFRS for SMEs, and when you need an audit",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "What to do this month",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Keep the books from the transactions, not from a shoebox",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Sources",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "See EalSuite with your own data",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Platform",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Industries",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Company",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "For customers",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp",
+     "alt": "",
+     "w": "1080",
+     "h": "1080",
+     "natural": [
+      1080,
+      1080
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "https://ealsuiteweb.vercel.app/images/Ealsuit-Logo.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      109,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/#main",
+     "text": "Skip to content",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+     "text": "Why EalSuite?",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/uae-corporate-tax-records-small-business/",
+     "text": "عربي",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#purchase",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#inventory",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#accounting",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#sales",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#reports",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/#integrations",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/ar/blog/uae-corporate-tax-records-small-business/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/",
+     "text": "Home",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "Blog",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://tax.gov.ae/en/",
+     "text": "Federal Tax Authority (tax.gov.ae)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+     "text": "UAE Government portal (u.ae): Corporate tax",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20EN%20-%2010%2009%202023.pdf",
+     "text": "Federal Tax Authority: Corporate Tax General Guide (CTGGCT1)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
+     "text": "Ministry of Finance: Extension of Small Business Relief until 31 December 2029",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+     "text": "Ministry of Finance: Ministerial Decision No. 131 of 2026 on Small Business Reli",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/wp-content/uploads/2024/03/Cabinet-Decision-No.-75-of-2023-and-its-amendments-on-the-Administrative-Penalties-for-Violations-Related-to-the-Application-of-Federal-Decree-Law-No.-47-of-2022.pdf",
+     "text": "Ministry of Finance: Cabinet Decision No. 75 of 2023 and its amendments (Corpora",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "All articles",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Contact sales",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/features/",
+     "text": "Features",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+     "text": "Startups",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+     "text": "SMEs",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+     "text": "Medium businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+     "text": "Large businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+     "text": "Trading & wholesale",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+     "text": "Manufacturing",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+     "text": "Professional services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+     "text": "Construction",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+     "text": "Financial services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+     "text": "Retail",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+     "text": "SaaS & subscription",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/real-estate/",
+     "text": "Real estate",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/about/",
+     "text": "About",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/contact/",
+     "text": "Contact",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/blog/",
+     "text": "Blog",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/privacy-policy/",
+     "text": "Privacy policy",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/terms-of-service/",
+     "text": "Terms of service",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro",
+     "text": "Documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes",
+     "text": "Release notes ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+     "text": "API documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://ealsuiteweb.vercel.app/support/",
+     "text": "Support",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "Chat with us on WhatsApp",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp"
+       }
+      },
+      {
+       "@type": "BlogPosting",
+       "@id": "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/#article",
+       "mainEntityOfPage": "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/",
+       "url": "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/",
+       "headline": "UAE Corporate Tax for SMEs: records and deadlines",
+       "description": "UAE Corporate Tax for small businesses: the 9% rate, filing within nine months, Small Business Relief to 2029, and records to keep for seven years.",
+       "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "datePublished": "2026-11-24",
+       "dateModified": "2026-11-24",
+       "inLanguage": "en-US",
+       "keywords": "Corporate Tax, UAE tax, Small business",
+       "author": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "citation": [
+        "https://tax.gov.ae/en/",
+        "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+        "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20EN%20-%2010%2009%202023.pdf",
+        "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
+        "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2024/03/Cabinet-Decision-No.-75-of-2023-and-its-amendments-on-the-Administrative-Penalties-for-Violations-Related-to-the-Application-of-Federal-Decree-Law-No.-47-of-2022.pdf"
+       ]
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "Home",
+         "item": "https://ealsuite.com/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "Blog",
+         "item": "https://ealsuite.com/blog/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "UAE Corporate Tax for SMEs: records and deadlines",
+         "item": "https://ealsuite.com/blog/uae-corporate-tax-records-small-business/"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "wordCount": 1419,
+   "hasMain": true,
+   "landmarks": {
+    "header": 2,
+    "nav": 2,
+    "footer": 2
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3pd57e70jllrc.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0mehiav_crma8.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/3sav3yefleyvp.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/34tsj9_46c-hy.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/12q3ckcgx4c02.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+   ],
+   "stylesheets": [
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/0ru7lmsxhzjc9.css",
+    "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/1eq6tt5bo5f35.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/3972092ebe867b96-s.p.33bqs187kml9s.woff2"
+    ],
+    [
+     "font",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/media/eae36d76604ca789-s.p.3-l63l89yyq63.woff2"
+    ],
+    [
+     "image",
+     "https://ealsuiteweb.vercel.app/media/intro-logo-end.webp"
+    ],
+    [
+     "script",
+     "https://ealsuiteweb.vercel.app/_next/static/immutable/chunks/42085g0wrka5d.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Times New Roman",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "UAE Corporate Tax for SMEs: records and deadlines",
+     "ff": "Readex Pro",
+     "fs": "48px",
+     "fw": "700",
+     "lh": "53.76px",
+     "ls": "-0.96px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h2": [
+    {
+     "text": "The rate: 0% up to AED 375,000, then 9%",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "31px",
+     "ls": "-0.62px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Who counts as a taxable person",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "31px",
+     "ls": "-0.62px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "File and pay within nine months of your year end",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "31px",
+     "ls": "-0.62px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Small Business Relief now runs to 31 December 2029",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "31px",
+     "ls": "-0.62px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Keep every record for seven years",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "31px",
+     "ls": "-0.62px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Cash basis, IFRS for SMEs, and when you need an au",
+     "ff": "Readex Pro",
+     "fs": "24.8px",
+     "fw": "650",
+     "lh": "31px",
+     "ls": "-0.62px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h3": [],
+   "p": [
+    {
+     "text": "What UAE Corporate Tax asks of a small business in",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "400",
+     "lh": "29.44px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 726
+    },
+    {
+     "text": "Published 24 November 2026\n6 min read",
+     "ff": "Readex Pro",
+     "fs": "13.5px",
+     "fw": "400",
+     "lh": "21.6px",
+     "ls": "normal",
+     "color": "rgb(138, 133, 128)",
+     "maxW": 726
+    },
+    {
+     "text": "Most SME owners we speak to know the headline: 9% ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "This is a practical guide for owners and the accou",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "Corporate Tax applies to financial years starting ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "A quick example. A contracting LLC with AED 4.2 mi",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "Federal Tax Authority (tax.gov.ae)",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "24.32px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 244
+    },
+    {
+     "text": "UAE Government portal (u.ae): Corporate tax",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "24.32px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 326
+    },
+    {
+     "text": "Federal Tax Authority: Corporate Tax General Guide",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "24.32px",
+     "ls": "normal",
+     "color": "rgb(194, 95, 5)",
+     "maxW": 456
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Skip to content",
+     "h": 46,
+     "w": 146,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(228, 116, 10)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 40,
+     "w": 134,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 134,
+     "pad": "0px 18px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 46,
+     "w": 142,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(72, 160, 158)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Contact sales",
+     "h": 46,
+     "w": 144,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "G2D_EG_article",
+     "tag": "ARTICLE",
+     "pt": "0px",
+     "pb": "0px",
+     "mt": "92px",
+     "h": 4875
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 161
+    }
+   ],
+   "containerMaxWidths": [
+    "840px",
+    "1200px",
+    "629.338px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "16px",
+      168
+     ],
+     [
+      "15px",
+      73
+     ],
+     [
+      "13px",
+      63
+     ],
+     [
+      "16.96px",
+      62
+     ],
+     [
+      "14.5px",
+      28
+     ],
+     [
+      "15.2px",
+      15
+     ],
+     [
+      "13.5px",
+      10
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "24.8px",
+      8
+     ],
+     [
+      "12px",
+      6
+     ],
+     [
+      "14px",
+      4
+     ],
+     [
+      "12.5px",
+      3
+     ],
+     [
+      "48px",
+      1
+     ],
+     [
+      "18.4px",
+      1
+     ],
+     [
+      "16.8px",
+      1
+     ],
+     [
+      "41.6px",
+      1
+     ],
+     [
+      "17.28px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      451
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      190
+     ],
+     [
+      "rgb(94, 94, 94)",
+      132
+     ],
+     [
+      "rgb(11, 11, 12)",
+      109
+     ],
+     [
+      "rgb(138, 133, 128)",
+      13
+     ],
+     [
+      "rgb(194, 95, 5)",
+      12
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      11
+     ],
+     [
+      "rgb(255, 239, 228)",
+      6
+     ],
+     [
+      "rgb(72, 160, 158)",
+      3
+     ],
+     [
+      "rgb(251, 249, 246)",
+      1
+     ],
+     [
+      "rgb(228, 116, 10)",
+      1
+     ],
+     [
+      "rgba(255, 255, 255, 0.92)",
+      1
+     ],
+     [
+      "rgba(255, 239, 228, 0.8)",
+      1
+     ],
+     [
+      "rgba(250, 248, 246, 0.8)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      63
+     ],
+     [
+      "6px",
+      16
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "999px",
+      3
+     ],
+     [
+      "12px",
+      1
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(0, 0, 0, 0.28) 0px 30px 60px -20px",
+      4
+     ],
+     [
+      "rgba(235, 229, 223, 0.04) 0px 0.039541px 0px 0px, rgba(0, 0, 0, 0.008) 0px 0.237246px 0.632656px -0.474492px",
+      1
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      329
+     ],
+     [
+      "600",
+      82
+     ],
+     [
+      "500",
+      20
+     ],
+     [
+      "650",
+      20
+     ],
+     [
+      "700",
+      11
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-black": "#000",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#8a8580",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#c25f05",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-teal-light": "#5fd4d1",
+    "--c-green": "#48a09e",
+    "--c-green-dark": "#3a8886",
+    "--c-alt": "#faf8f6",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "laptop-1366",
+  "status": 200,
+  "loadMs": 1061,
+  "overflow": {
+   "clientWidth": 1366,
+   "scrollWidth": 1366,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5601
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "tablet-768",
+  "status": 200,
+  "loadMs": 1272,
+  "overflow": {
+   "clientWidth": 768,
+   "scrollWidth": 768,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 6251
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 1525,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 9767
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "UAE Corporate Tax for SMEs: records and ",
+     "fs": "32px",
+     "lh": "35.84px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "The rate: 0% up to AED 375,000, then 9%",
+     "fs": "24.8px",
+     "lh": "31px",
+     "fw": "650"
+    },
+    {
+     "text": "Who counts as a taxable person",
+     "fs": "24.8px",
+     "lh": "31px",
+     "fw": "650"
+    },
+    {
+     "text": "File and pay within nine months of your ",
+     "fs": "24.8px",
+     "lh": "31px",
+     "fw": "650"
+    }
+   ],
+   "p": [
+    {
+     "text": "What UAE Corporate Tax asks of a small b",
+     "fs": "18.4px",
+     "lh": "29.44px",
+     "fw": "400"
+    },
+    {
+     "text": "Published 24 November 2026\n6 min read",
+     "fs": "13.5px",
+     "lh": "21.6px",
+     "fw": "400"
+    },
+    {
+     "text": "Most SME owners we speak to know the hea",
+     "fs": "16.96px",
+     "lh": "29.68px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 49,
+     "h": 24
+    },
+    {
+     "text": "Home",
+     "w": 39,
+     "h": 17
+    },
+    {
+     "text": "Blog",
+     "w": 29,
+     "h": 17
+    },
+    {
+     "text": "Federal Tax Authority (tax.gov",
+     "w": 244,
+     "h": 19
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 118,
+     "h": 19
+    },
+    {
+     "text": "Features",
+     "w": 60,
+     "h": 19
+    },
+    {
+     "text": "Startups",
+     "w": 59,
+     "h": 19
+    },
+    {
+     "text": "SMEs",
+     "w": 37,
+     "h": 19
+    },
+    {
+     "text": "Medium businesses",
+     "w": 136,
+     "h": 19
+    },
+    {
+     "text": "Large businesses",
+     "w": 119,
+     "h": 19
+    },
+    {
+     "text": "Trading & wholesale",
+     "w": 139,
+     "h": 19
+    },
+    {
+     "text": "Manufacturing",
+     "w": 101,
+     "h": 19
+    },
+    {
+     "text": "Professional services",
+     "w": 146,
+     "h": 19
+    },
+    {
+     "text": "Construction",
+     "w": 89,
+     "h": 19
+    },
+    {
+     "text": "Financial services",
+     "w": 123,
+     "h": 19
+    }
+   ]
+  }
+ },
+ {
+  "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+  "viewport": "smallmobile-360",
+  "status": 200,
+  "loadMs": 1216,
+  "overflow": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 10581
+  },
+  "console": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ }
+]

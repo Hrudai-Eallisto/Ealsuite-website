@@ -1,0 +1,2803 @@
+{
+ "rows": [
+  {
+   "path": "/about/",
+   "status": 200,
+   "title": "About Us: Cloud ERP Software Company in the UAE | EalSuite",
+   "tl": 58,
+   "dl": 154,
+   "h1": 1,
+   "h1text": "Cloud ERP software built in the UAE",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 11,
+   "noAlt": 0,
+   "emptyAlt": 2,
+   "noDims": 8,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "intro-logo-end.webp 1080->33",
+    "waseem.webp 670->278",
+    "1.webp 670->278",
+    "ealuite-team.webp 670->278",
+    "varun.webp 670->278",
+    "sanjay.webp 670->278",
+    "ramshad.webp 670->278",
+    "ramsankar.webp 670->278",
+    "ramshad-1.webp 670->278",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article",
+   "words": 308,
+   "ogImage": "business-person-looking-finance-graphs-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 3236,
+    "laptop-1366": 3221,
+    "tablet-768": 3881,
+    "mobile-390": 4761,
+    "smallmobile-360": 4880
+   },
+   "loadMs": 1120,
+   "h2": 9,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/about/",
+   "status": 200,
+   "title": "من نحن: شركة برمجيات ERP سحابية في الإمارات | EalSuite",
+   "tl": 54,
+   "dl": 147,
+   "h1": 1,
+   "h1text": "برنامج ERP سحابي طُوِّر في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 11,
+   "noAlt": 0,
+   "emptyAlt": 2,
+   "noDims": 8,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "intro-logo-end.webp 1080->33",
+    "waseem.webp 670->278",
+    "1.webp 670->278",
+    "ealuite-team.webp 670->278",
+    "varun.webp 670->278",
+    "sanjay.webp 670->278",
+    "ramshad.webp 670->278",
+    "ramsankar.webp 670->278",
+    "ramshad-1.webp 670->278",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage",
+   "words": 283,
+   "ogImage": "business-person-looking-finance-graphs-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 3347,
+    "mobile-390": 4791
+   },
+   "loadMs": 1044,
+   "h2": 9,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/how-to-choose-erp-uae/",
+   "status": 200,
+   "title": "كيف تختار نظام ERP لشركة نامية في الإمارات | EalSuite",
+   "tl": 53,
+   "dl": 162,
+   "h1": 1,
+   "h1text": "كيف تختار نظام ERP لشركة نامية في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1019,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5515,
+    "mobile-390": 9180
+   },
+   "loadMs": 1097,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/month-end-close-checklist-uae/",
+   "status": 200,
+   "title": "قائمة تحقق لإقفال نهاية الشهر للمنشآت الصغيرة والمتوسطة في الإمارات | EalSuite",
+   "tl": 78,
+   "dl": 167,
+   "h1": 1,
+   "h1text": "قائمة تحقق لإقفال نهاية الشهر للمنشآت الصغيرة والمتوسطة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1419,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5335,
+    "mobile-390": 9720
+   },
+   "loadMs": 1591,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/stock-count-inventory-valuation-uae/",
+   "status": 200,
+   "title": "جرد المخزون وتقييمه للشركات التجارية في الإمارات | EalSuite",
+   "tl": 59,
+   "dl": 160,
+   "h1": 1,
+   "h1text": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1467,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5758,
+    "mobile-390": 10114
+   },
+   "loadMs": 1314,
+   "h2": 14,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/tally-to-cloud-erp-migration-checklist/",
+   "status": 200,
+   "title": "الانتقال من Tally إلى نظام ERP سحابي: قائمة تحقق عملية | EalSuite",
+   "tl": 65,
+   "dl": 166,
+   "h1": 1,
+   "h1text": "الانتقال من Tally إلى نظام ERP سحابي: قائمة تحقق عملية",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1056,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5267,
+    "mobile-390": 9075
+   },
+   "loadMs": 1053,
+   "h2": 17,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/uae-corporate-tax-records-small-business/",
+   "status": 200,
+   "title": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد | EalSuite",
+   "tl": 81,
+   "dl": 150,
+   "h1": 1,
+   "h1text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1355,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5769,
+    "mobile-390": 10041
+   },
+   "loadMs": 1044,
+   "h2": 14,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/uae-e-invoicing-guide/",
+   "status": 200,
+   "title": "الفوترة الإلكترونية في الإمارات: ما تحتاج الشركات إلى معرفته | EalSuite",
+   "tl": 71,
+   "dl": 161,
+   "h1": 1,
+   "h1text": "الفوترة الإلكترونية في الإمارات: ما تحتاج الشركات إلى معرفته",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1360,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5887,
+    "mobile-390": 10313
+   },
+   "loadMs": 1189,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/uae-vat-return-guide/",
+   "status": 200,
+   "title": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية | EalSuite",
+   "tl": 76,
+   "dl": 157,
+   "h1": 1,
+   "h1text": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1207,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5618,
+    "mobile-390": 9800
+   },
+   "loadMs": 1081,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/blog/",
+   "status": 200,
+   "title": "مدونة ERP: أدلة وأخبار المنتج للشركات في الإمارات | EalSuite",
+   "tl": 60,
+   "dl": 148,
+   "h1": 1,
+   "h1text": "أدلة ERP وأخبار المنتج",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage",
+   "words": 426,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 2323,
+    "mobile-390": 4609
+   },
+   "loadMs": 996,
+   "h2": 12,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/construction-projects-erp-uae/",
+   "status": 200,
+   "title": "نظام ERP للمقاولات والمشاريع في الإمارات | EalSuite",
+   "tl": 51,
+   "dl": 152,
+   "h1": 1,
+   "h1text": "نظام ERP للمقاولات والمشاريع في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 7,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 5,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "project-list.webp 1800->684"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 301,
+   "ogImage": "man-wearing-hard-hat-is-pointing-computer-screen-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5452,
+    "mobile-390": 6066
+   },
+   "loadMs": 1048,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/contact/",
+   "status": 200,
+   "title": "اتصل بنا واحجز عرضًا توضيحيًا لنظام ERP في الإمارات | EalSuite",
+   "tl": 62,
+   "dl": 155,
+   "h1": 1,
+   "h1text": "احجز عرضًا توضيحيًا لـ EalSuite",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage",
+   "words": 121,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 2134,
+    "mobile-390": 3342
+   },
+   "loadMs": 3721,
+   "h2": 5,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com",
+    "app.cal.com"
+   ]
+  },
+  {
+   "path": "/ar/erp-for-financial-services-uae/",
+   "status": 200,
+   "title": "نظام ERP لشركات الخدمات المالية في الإمارات | EalSuite",
+   "tl": 54,
+   "dl": 140,
+   "h1": 1,
+   "h1text": "نظام ERP لشركات الخدمات المالية في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 300,
+   "ogImage": "businessman-comparing-analytics-data-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5682,
+    "mobile-390": 6375
+   },
+   "loadMs": 1019,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/erp-for-retail-uae/",
+   "status": 200,
+   "title": "نظام ERP للتجزئة في الإمارات للمخزون والمبيعات | EalSuite",
+   "tl": 57,
+   "dl": 146,
+   "h1": 1,
+   "h1text": "نظام ERP لقطاع التجزئة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 292,
+   "ogImage": "midsection-man-using-mobile-phone-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5221,
+    "mobile-390": 6325
+   },
+   "loadMs": 977,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/erp-software-for-large-businesses-in-uae/",
+   "status": 200,
+   "title": "نظام ERP للشركات الكبيرة في الإمارات | EalSuite",
+   "tl": 47,
+   "dl": 127,
+   "h1": 1,
+   "h1text": "نظام ERP للشركات الكبيرة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "dashboard.webp 1800->588"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 398,
+   "ogImage": "presentation-saudi-arabic-businessman-traditional-wear-billboard.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 6985,
+    "mobile-390": 7132
+   },
+   "loadMs": 1140,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/erp-software-for-medium-businesses-in-uae/",
+   "status": 200,
+   "title": "نظام ERP للشركات المتوسطة في الإمارات | EalSuite",
+   "tl": 48,
+   "dl": 145,
+   "h1": 1,
+   "h1text": "نظام ERP للشركات المتوسطة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 410,
+   "ogImage": "representation-user-experience-interface-design-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 7289,
+    "mobile-390": 7964
+   },
+   "loadMs": 1075,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/erp-software-for-smes-in-uae/",
+   "status": 200,
+   "title": "نظام ERP للشركات الصغيرة والمتوسطة مع فوترة ضريبية | EalSuite",
+   "tl": 61,
+   "dl": 221,
+   "h1": 1,
+   "h1text": "نظام ERP للشركات الصغيرة والمتوسطة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 420,
+   "ogImage": "ERP-Software-for-SMEs-in-UAE.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 7466,
+    "mobile-390": 8296
+   },
+   "loadMs": 1060,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/erp-software-for-startups-in-uae/",
+   "status": 200,
+   "title": "نظام ERP سحابي للشركات الناشئة في الإمارات | EalSuite",
+   "tl": 53,
+   "dl": 153,
+   "h1": 1,
+   "h1text": "نظام ERP سحابي للشركات الناشئة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 435,
+   "ogImage": "Best-ERP-for-Startups-in-the-UAE.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 6825,
+    "mobile-390": 7377
+   },
+   "loadMs": 1057,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/features/",
+   "status": 200,
+   "title": "ميزات ووحدات نظام ERP السحابي للشركات في الإمارات | EalSuite",
+   "tl": 60,
+   "dl": 178,
+   "h1": 1,
+   "h1text": "ميزات نظام ERP السحابي للشركات في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 11,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 9,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "dashboard.webp 1800->588"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 540,
+   "ogImage": "portrait-business-partners-greeting-one-another-by-handshaking-way.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 8562,
+    "mobile-390": 8313
+   },
+   "loadMs": 1657,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/manufacturing-erp-uae/",
+   "status": 200,
+   "title": "نظام ERP للتصنيع في الإمارات للإنتاج والمخزون | EalSuite",
+   "tl": 56,
+   "dl": 148,
+   "h1": 1,
+   "h1text": "نظام ERP للتصنيع في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 7,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 5,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "dashboard.webp 1800->588"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 289,
+   "ogImage": "photovoltaics-factory-engineer-shows-manager-facility-plans-cad.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5590,
+    "mobile-390": 6034
+   },
+   "loadMs": 1027,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/privacy-policy/",
+   "status": 200,
+   "title": "سياسة الخصوصية: كيف نحمي بياناتك | EalSuite",
+   "tl": 43,
+   "dl": 139,
+   "h1": 1,
+   "h1text": "سياسة الخصوصية",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage",
+   "words": 916,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 3129,
+    "mobile-390": 5393
+   },
+   "loadMs": 1043,
+   "h2": 4,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/product-tour/",
+   "status": 200,
+   "title": "جولة المنتج: نظام EalSuite السحابي أثناء العمل | EalSuite",
+   "tl": 57,
+   "dl": 185,
+   "h1": 1,
+   "h1text": "EalSuite أثناء العمل",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 16,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,VideoObject,WebPage",
+   "words": 644,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 15384,
+    "mobile-390": 12217
+   },
+   "loadMs": 1749,
+   "h2": 23,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 5,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/professional-services-erp-uae/",
+   "status": 200,
+   "title": "نظام ERP لشركات الخدمات المهنية في الإمارات | EalSuite",
+   "tl": 54,
+   "dl": 134,
+   "h1": 1,
+   "h1text": "نظام ERP لشركات الخدمات المهنية في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 7,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 5,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "project-dashboard.webp 1800->684"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 315,
+   "ogImage": "pretty-concentrated-female-boss-leader-meeting-together-with-her.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5451,
+    "mobile-390": 6161
+   },
+   "loadMs": 1057,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/real-estate/",
+   "status": 200,
+   "title": "نظام ERP لشركات العقارات في الإمارات | EalSuite",
+   "tl": 47,
+   "dl": 152,
+   "h1": 1,
+   "h1text": "نظام ERP لشركات العقارات في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 237,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 4988,
+    "mobile-390": 5236
+   },
+   "loadMs": 1010,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/saas-subscription-erp-uae/",
+   "status": 200,
+   "title": "نظام ERP لفوترة الاشتراكات وشركات SaaS في الإمارات | EalSuite",
+   "tl": 61,
+   "dl": 158,
+   "h1": 1,
+   "h1text": "نظام ERP لفوترة الاشتراكات لشركات SaaS في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 6,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 4,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 302,
+   "ogImage": "erp-enterprise-resource-planning-software-modish-business-plan.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 4901,
+    "mobile-390": 6273
+   },
+   "loadMs": 1129,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/support/",
+   "status": 200,
+   "title": "دعم العملاء ومركز المساعدة لمستخدمي نظام ERP | EalSuite",
+   "tl": 55,
+   "dl": 158,
+   "h1": 1,
+   "h1text": "دعم EalSuite",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage",
+   "words": 611,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 4720,
+    "mobile-390": 7101
+   },
+   "loadMs": 1317,
+   "h2": 18,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/terms-of-service/",
+   "status": 200,
+   "title": "شروط الخدمة لاستخدام EalSuite | EalSuite",
+   "tl": 40,
+   "dl": 145,
+   "h1": 1,
+   "h1text": "شروط الخدمة",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage",
+   "words": 4023,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 9733,
+    "mobile-390": 17552
+   },
+   "loadMs": 1103,
+   "h2": 4,
+   "skips": [
+    "H1->H3 \"أجزاء هذه الاتفاقية\""
+   ],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/trading-and-wholesale-distribution-erp-uae/",
+   "status": 200,
+   "title": "نظام ERP للتجارة والتوزيع بالجملة في الإمارات | EalSuite",
+   "tl": 56,
+   "dl": 175,
+   "h1": 1,
+   "h1text": "نظام ERP للتجارة والتوزيع بالجملة في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 9,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 7,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "warehouse-stock.webp 1800->677"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,FAQPage",
+   "words": 353,
+   "ogImage": "technological-futuristic-holograms-logistics-means-transport-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 6607,
+    "mobile-390": 6778
+   },
+   "loadMs": 1002,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/why-ealsuite/",
+   "status": 200,
+   "title": "لماذا تختار EalSuite: نظام ERP سحابي لشركات الإمارات | EalSuite",
+   "tl": 63,
+   "dl": 164,
+   "h1": 1,
+   "h1text": "لماذا تختار الشركات في الإمارات EalSuite",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,FAQPage",
+   "words": 500,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 3977,
+    "mobile-390": 6960
+   },
+   "loadMs": 1323,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/ar/",
+   "status": 200,
+   "title": "برنامج ERP سحابي في الإمارات لجميع القطاعات | EalSuite",
+   "tl": 54,
+   "dl": 179,
+   "h1": 1,
+   "h1text": "برنامج ERP سحابي للشركات في الإمارات",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "ar",
+   "imgs": 35,
+   "noAlt": 0,
+   "emptyAlt": 19,
+   "noDims": 2,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->63",
+    "intro-logo-end.webp 1080->43",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,SoftwareApplication,WebPage,FAQPage",
+   "words": 900,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 9399,
+    "mobile-390": 12287
+   },
+   "loadMs": 11357,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 1,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com",
+    "app.cal.com"
+   ]
+  },
+  {
+   "path": "/blog/how-to-choose-erp-uae/",
+   "status": 200,
+   "title": "How to choose an ERP for a growing UAE business | EalSuite",
+   "tl": 58,
+   "dl": 151,
+   "h1": 1,
+   "h1text": "How to choose an ERP for a growing UAE business",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1032,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5481,
+    "laptop-1366": 5481,
+    "tablet-768": 5980,
+    "mobile-390": 9136,
+    "smallmobile-360": 9690
+   },
+   "loadMs": 1018,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/month-end-close-checklist-uae/",
+   "status": 200,
+   "title": "A month-end close checklist for UAE SMEs | EalSuite",
+   "tl": 51,
+   "dl": 154,
+   "h1": 1,
+   "h1text": "A month-end close checklist for UAE SMEs",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1464,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5215,
+    "laptop-1366": 5215,
+    "tablet-768": 5679,
+    "mobile-390": 9756,
+    "smallmobile-360": 10752
+   },
+   "loadMs": 1471,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/stock-count-inventory-valuation-uae/",
+   "status": 200,
+   "title": "Stock counts and inventory valuation for UAE traders | EalSuite",
+   "tl": 63,
+   "dl": 151,
+   "h1": 1,
+   "h1text": "Stock counts and inventory valuation for UAE traders",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1519,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5759,
+    "laptop-1366": 5759,
+    "tablet-768": 6343,
+    "mobile-390": 10094,
+    "smallmobile-360": 11127
+   },
+   "loadMs": 1155,
+   "h2": 14,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/tally-to-cloud-erp-migration-checklist/",
+   "status": 200,
+   "title": "Moving from Tally to a cloud ERP: a checklist | EalSuite",
+   "tl": 56,
+   "dl": 157,
+   "h1": 1,
+   "h1text": "Moving from Tally to a cloud ERP: a checklist",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1125,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5232,
+    "laptop-1366": 5232,
+    "tablet-768": 5702,
+    "mobile-390": 9027,
+    "smallmobile-360": 9732
+   },
+   "loadMs": 995,
+   "h2": 17,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/uae-corporate-tax-records-small-business/",
+   "status": 200,
+   "title": "UAE Corporate Tax for SMEs: records and deadlines | EalSuite",
+   "tl": 60,
+   "dl": 147,
+   "h1": 1,
+   "h1text": "UAE Corporate Tax for SMEs: records and deadlines",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1419,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5601,
+    "laptop-1366": 5601,
+    "tablet-768": 6251,
+    "mobile-390": 9767,
+    "smallmobile-360": 10581
+   },
+   "loadMs": 1053,
+   "h2": 14,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/uae-e-invoicing-guide/",
+   "status": 200,
+   "title": "UAE e-invoicing: what businesses need to know | EalSuite",
+   "tl": 56,
+   "dl": 158,
+   "h1": 1,
+   "h1text": "UAE e-invoicing: what businesses need to know",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1382,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5791,
+    "laptop-1366": 5791,
+    "tablet-768": 6409,
+    "mobile-390": 10348,
+    "smallmobile-360": 11251
+   },
+   "loadMs": 1154,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/uae-vat-return-guide/",
+   "status": 200,
+   "title": "UAE VAT returns: a practical guide for finance teams | EalSuite",
+   "tl": 63,
+   "dl": 154,
+   "h1": 1,
+   "h1text": "UAE VAT returns: a practical guide for finance teams",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,BlogPosting,BreadcrumbList",
+   "words": 1255,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5533,
+    "laptop-1366": 5533,
+    "tablet-768": 6003,
+    "mobile-390": 9501,
+    "smallmobile-360": 10262
+   },
+   "loadMs": 999,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/blog/",
+   "status": 200,
+   "title": "ERP Blog: Guides and Product News for UAE Firms | EalSuite",
+   "tl": 58,
+   "dl": 155,
+   "h1": 1,
+   "h1text": "ERP guides and product news",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,CollectionPage",
+   "words": 391,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 2180,
+    "laptop-1366": 2177,
+    "tablet-768": 2796,
+    "mobile-390": 3864,
+    "smallmobile-360": 4192
+   },
+   "loadMs": 993,
+   "h2": 12,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/construction-projects-erp-uae/",
+   "status": 200,
+   "title": "Construction & Project ERP Software in UAE | EalSuite",
+   "tl": 53,
+   "dl": 160,
+   "h1": 1,
+   "h1text": "Construction and project ERP for the UAE",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 7,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 5,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "project-list.webp 1800->684"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 323,
+   "ogImage": "man-wearing-hard-hat-is-pointing-computer-screen-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5241,
+    "laptop-1366": 5093,
+    "tablet-768": 5385,
+    "mobile-390": 5847,
+    "smallmobile-360": 6051
+   },
+   "loadMs": 969,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/contact/",
+   "status": 200,
+   "title": "Contact Us and Book an ERP Demo in the UAE | EalSuite",
+   "tl": 53,
+   "dl": 156,
+   "h1": 1,
+   "h1text": "Book an EalSuite demo",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,Article",
+   "words": 120,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 2080,
+    "laptop-1366": 2077,
+    "tablet-768": 2519,
+    "mobile-390": 3175,
+    "smallmobile-360": 3220
+   },
+   "loadMs": 4554,
+   "h2": 5,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com",
+    "app.cal.com"
+   ]
+  },
+  {
+   "path": "/erp-for-financial-services-uae/",
+   "status": 200,
+   "title": "ERP Software for Financial Services Firms in UAE | EalSuite",
+   "tl": 59,
+   "dl": 152,
+   "h1": 1,
+   "h1text": "ERP software for UAE financial services firms",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 309,
+   "ogImage": "businessman-comparing-analytics-data-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5553,
+    "laptop-1366": 5396,
+    "tablet-768": 6262,
+    "mobile-390": 6254,
+    "smallmobile-360": 6351
+   },
+   "loadMs": 1136,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/erp-for-retail-uae/",
+   "status": 200,
+   "title": "Retail ERP Software in UAE for Stock and Sales | EalSuite",
+   "tl": 57,
+   "dl": 154,
+   "h1": 1,
+   "h1text": "Retail ERP software for the UAE",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 310,
+   "ogImage": "midsection-man-using-mobile-phone-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5117,
+    "laptop-1366": 4980,
+    "tablet-768": 6134,
+    "mobile-390": 6176,
+    "smallmobile-360": 6281
+   },
+   "loadMs": 945,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/erp-software-for-large-businesses-in-uae/",
+   "status": 200,
+   "title": "ERP Software for Large Businesses in UAE | EalSuite",
+   "tl": 51,
+   "dl": 158,
+   "h1": 1,
+   "h1text": "ERP software for large UAE businesses",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "dashboard.webp 1800->588"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 406,
+   "ogImage": "presentation-saudi-arabic-businessman-traditional-wear-billboard.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 6878,
+    "laptop-1366": 6773,
+    "tablet-768": 6701,
+    "mobile-390": 7162,
+    "smallmobile-360": 7342
+   },
+   "loadMs": 1004,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/erp-software-for-medium-businesses-in-uae/",
+   "status": 200,
+   "title": "ERP Software for Medium Businesses in UAE | EalSuite",
+   "tl": 52,
+   "dl": 160,
+   "h1": 1,
+   "h1text": "ERP software for medium-sized UAE businesses",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 422,
+   "ogImage": "representation-user-experience-interface-design-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 7115,
+    "laptop-1366": 7010,
+    "tablet-768": 7109,
+    "mobile-390": 7803,
+    "smallmobile-360": 8026
+   },
+   "loadMs": 1251,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/erp-software-for-smes-in-uae/",
+   "status": 200,
+   "title": "ERP Software for SMEs in UAE with VAT Invoicing | EalSuite",
+   "tl": 58,
+   "dl": 159,
+   "h1": 1,
+   "h1text": "ERP software for SMEs in the UAE",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 438,
+   "ogImage": "ERP-Software-for-SMEs-in-UAE.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 7292,
+    "laptop-1366": 7178,
+    "tablet-768": 7476,
+    "mobile-390": 8062,
+    "smallmobile-360": 8298
+   },
+   "loadMs": 1042,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/erp-software-for-startups-in-uae/",
+   "status": 200,
+   "title": "Cloud ERP Software for Startups in the UAE | EalSuite",
+   "tl": 53,
+   "dl": 160,
+   "h1": 1,
+   "h1text": "Cloud ERP software for UAE startups",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 452,
+   "ogImage": "Best-ERP-for-Startups-in-the-UAE.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 6586,
+    "laptop-1366": 6479,
+    "tablet-768": 6592,
+    "mobile-390": 7228,
+    "smallmobile-360": 7410
+   },
+   "loadMs": 1039,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/features/",
+   "status": 200,
+   "title": "Cloud ERP Features and Modules for UAE Businesses | EalSuite",
+   "tl": 60,
+   "dl": 156,
+   "h1": 1,
+   "h1text": "Cloud ERP features for UAE businesses",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 11,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 9,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "dashboard.webp 1800->588"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 555,
+   "ogImage": "portrait-business-partners-greeting-one-another-by-handshaking-way.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 8413,
+    "laptop-1366": 8185,
+    "tablet-768": 7588,
+    "mobile-390": 7902,
+    "smallmobile-360": 7945
+   },
+   "loadMs": 20126,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/",
+   "status": 200,
+   "title": "Cloud ERP Software in UAE for All Industries | EalSuite",
+   "tl": 55,
+   "dl": 168,
+   "h1": 1,
+   "h1text": "Cloud ERP software for UAE businesses",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 35,
+   "noAlt": 0,
+   "emptyAlt": 19,
+   "noDims": 2,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->63",
+    "intro-logo-end.webp 1080->43",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,SoftwareApplication,FAQPage",
+   "words": 902,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 9117,
+    "laptop-1366": 9089,
+    "tablet-768": 10430,
+    "mobile-390": 11899,
+    "smallmobile-360": 12408
+   },
+   "loadMs": 11873,
+   "h2": 15,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 1,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com",
+    "app.cal.com"
+   ]
+  },
+  {
+   "path": "/manufacturing-erp-uae/",
+   "status": 200,
+   "title": "Manufacturing ERP in UAE for Production & Stock | EalSuite",
+   "tl": 58,
+   "dl": 157,
+   "h1": 1,
+   "h1text": "Manufacturing ERP software for the UAE",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 7,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 5,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "dashboard.webp 1800->588"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 309,
+   "ogImage": "photovoltaics-factory-engineer-shows-manager-facility-plans-cad.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5553,
+    "laptop-1366": 5432,
+    "tablet-768": 5767,
+    "mobile-390": 6004,
+    "smallmobile-360": 6186
+   },
+   "loadMs": 1031,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/privacy-policy/",
+   "status": 200,
+   "title": "Privacy Policy: How We Protect Your Data | EalSuite",
+   "tl": 51,
+   "dl": 159,
+   "h1": 1,
+   "h1text": "Privacy Policy",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,Article",
+   "words": 1032,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 3308,
+    "laptop-1366": 3308,
+    "tablet-768": 3718,
+    "mobile-390": 5798,
+    "smallmobile-360": 6179
+   },
+   "loadMs": 1091,
+   "h2": 4,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/product-tour/",
+   "status": 200,
+   "title": "Product Tour: EalSuite Cloud ERP in Action | EalSuite",
+   "tl": 53,
+   "dl": 160,
+   "h1": 1,
+   "h1text": "EalSuite in action",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 16,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,ImageObject,VideoObject",
+   "words": 684,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 14978,
+    "laptop-1366": 14919,
+    "tablet-768": 13291,
+    "mobile-390": 11651,
+    "smallmobile-360": 11645
+   },
+   "loadMs": 2630,
+   "h2": 23,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 5,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/professional-services-erp-uae/",
+   "status": 200,
+   "title": "Professional Services ERP Software in UAE | EalSuite",
+   "tl": 52,
+   "dl": 156,
+   "h1": 1,
+   "h1text": "ERP for UAE professional services firms",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 7,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 5,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "project-dashboard.webp 1800->684"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 335,
+   "ogImage": "pretty-concentrated-female-boss-leader-meeting-together-with-her.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 5313,
+    "laptop-1366": 5184,
+    "tablet-768": 5702,
+    "mobile-390": 6046,
+    "smallmobile-360": 6120
+   },
+   "loadMs": 965,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/real-estate/",
+   "status": 200,
+   "title": "Real Estate ERP Software for UAE Property Firms | EalSuite",
+   "tl": 58,
+   "dl": 156,
+   "h1": 1,
+   "h1text": "ERP software for UAE real estate firms",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 8,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 6,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 250,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 4843,
+    "laptop-1366": 4706,
+    "tablet-768": 5163,
+    "mobile-390": 5058,
+    "smallmobile-360": 5186
+   },
+   "loadMs": 1051,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/saas-subscription-erp-uae/",
+   "status": 200,
+   "title": "SaaS and Subscription Billing ERP in UAE | EalSuite",
+   "tl": 51,
+   "dl": 155,
+   "h1": 1,
+   "h1text": "Subscription billing ERP for UAE SaaS businesses",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 6,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 4,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 325,
+   "ogImage": "erp-enterprise-resource-planning-software-modish-business-plan.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 4797,
+    "laptop-1366": 4698,
+    "tablet-768": 5719,
+    "mobile-390": 6062,
+    "smallmobile-360": 6217
+   },
+   "loadMs": 978,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/support/",
+   "status": 200,
+   "title": "Customer Support and Help Centre for ERP Users | EalSuite",
+   "tl": 57,
+   "dl": 146,
+   "h1": 1,
+   "h1text": "EalSuite support",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "Ealsuit-Logo.webp 372->81"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,Article",
+   "words": 613,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 4468,
+    "laptop-1366": 4458,
+    "tablet-768": 5170,
+    "mobile-390": 6688,
+    "smallmobile-360": 7104
+   },
+   "loadMs": 1307,
+   "h2": 18,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/terms-of-service/",
+   "status": 200,
+   "title": "Terms of Service for Our Cloud ERP Platform | EalSuite",
+   "tl": 54,
+   "dl": 156,
+   "h1": 1,
+   "h1text": "Terms of Service",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,Article",
+   "words": 4529,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 11166,
+    "laptop-1366": 11166,
+    "tablet-768": 11652,
+    "mobile-390": 20484,
+    "smallmobile-360": 22306
+   },
+   "loadMs": 1061,
+   "h2": 4,
+   "skips": [
+    "H1->H3 \"Parts of this Agreement\""
+   ],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/trading-and-wholesale-distribution-erp-uae/",
+   "status": 200,
+   "title": "Trading & Wholesale Distribution ERP in UAE | EalSuite",
+   "tl": 54,
+   "dl": 154,
+   "h1": 1,
+   "h1text": "Trading and wholesale distribution ERP for the UAE",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 9,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 7,
+   "oversized": [
+    "intro-logo-end.webp 1080->48",
+    "warehouse-stock.webp 1800->677"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,ImageObject,WebPage,Article,FAQPage",
+   "words": 350,
+   "ogImage": "technological-futuristic-holograms-logistics-means-transport-scaled.jpg",
+   "ogType": "article",
+   "heights": {
+    "desktop-1440": 6467,
+    "laptop-1366": 6252,
+    "tablet-768": 6466,
+    "mobile-390": 6485,
+    "smallmobile-360": 6577
+   },
+   "loadMs": 1000,
+   "h2": 11,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  },
+  {
+   "path": "/why-ealsuite/",
+   "status": 200,
+   "title": "Why Choose EalSuite: Cloud ERP for UAE Businesses | EalSuite",
+   "tl": 60,
+   "dl": 156,
+   "h1": 1,
+   "h1text": "Why UAE businesses choose EalSuite",
+   "canonicalOk": true,
+   "hreflang": 3,
+   "lang": "en-US",
+   "imgs": 2,
+   "noAlt": 0,
+   "emptyAlt": 1,
+   "noDims": 0,
+   "oversized": [
+    "intro-logo-end.webp 1080->48"
+   ],
+   "broken": 0,
+   "schema": "Organization,WebSite,WebPage,FAQPage",
+   "words": 542,
+   "ogImage": "ealsuite-default.jpg",
+   "ogType": "website",
+   "heights": {
+    "desktop-1440": 3822,
+    "laptop-1366": 3803,
+    "tablet-768": 5045,
+    "mobile-390": 6673,
+    "smallmobile-360": 7108
+   },
+   "loadMs": 1269,
+   "h2": 10,
+   "skips": [],
+   "smallTargets": 15,
+   "videos": 0,
+   "scripts": [
+    "ealsuiteweb.vercel.app",
+    "analytics.ahrefs.com"
+   ]
+  }
+ ],
+ "issues": {
+  "console": [],
+  "failed": [
+   "/ar/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/ar/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/product-tour/ [desktop-1440] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED",
+   "/product-tour/ [laptop-1366] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/product-tour/ [laptop-1366] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/product-tour/ [laptop-1366] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/product-tour/ [laptop-1366] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/product-tour/ [laptop-1366] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED",
+   "/product-tour/ [tablet-768] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED",
+   "/product-tour/ [tablet-768] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/product-tour/ [tablet-768] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/product-tour/ [tablet-768] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/product-tour/ [tablet-768] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/product-tour/ [mobile-390] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED",
+   "/product-tour/ [smallmobile-360] https://ealsuiteweb.vercel.app/media/demos/purchase-to-pay.mp4 net::ERR_ABORTED",
+   "/product-tour/ [smallmobile-360] https://ealsuiteweb.vercel.app/media/demos/lead-to-customer.mp4 net::ERR_ABORTED",
+   "/product-tour/ [smallmobile-360] https://ealsuiteweb.vercel.app/media/demos/quote-to-cash.mp4 net::ERR_ABORTED",
+   "/product-tour/ [smallmobile-360] https://ealsuiteweb.vercel.app/media/demos/full-walkthrough.mp4 net::ERR_ABORTED",
+   "/product-tour/ [smallmobile-360] https://ealsuiteweb.vercel.app/media/demos/intro-tour.mp4 net::ERR_ABORTED"
+  ],
+  "http": [],
+  "overflow": [
+   {
+    "url": "/construction-projects-erp-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-for-financial-services-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-for-retail-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-software-for-large-businesses-in-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-software-for-medium-businesses-in-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-software-for-smes-in-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-software-for-startups-in-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/erp-software-for-startups-in-uae/",
+    "vp": "smallmobile-360",
+    "sw": 364,
+    "cw": 360,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 364
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne",
+      "left": 0,
+      "right": 364
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne",
+      "left": 0,
+      "right": 364
+     }
+    ]
+   },
+   {
+    "url": "/features/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/manufacturing-erp-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/professional-services-erp-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/professional-services-erp-uae/",
+    "vp": "smallmobile-360",
+    "sw": 377,
+    "cw": 360,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 377
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne",
+      "left": 0,
+      "right": 377
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne",
+      "left": 0,
+      "right": 377
+     }
+    ]
+   },
+   {
+    "url": "/real-estate/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/saas-subscription-erp-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/trading-and-wholesale-distribution-erp-uae/",
+    "vp": "tablet-768",
+    "sw": 777,
+    "cw": 768,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header ",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne\nBook a demo",
+      "left": 0,
+      "right": 777
+     }
+    ]
+   },
+   {
+    "url": "/trading-and-wholesale-distribution-erp-uae/",
+    "vp": "smallmobile-360",
+    "sw": 379,
+    "cw": 360,
+    "off": [
+     {
+      "tag": "DIV",
+      "cls": "page-bg",
+      "text": "",
+      "left": 0,
+      "right": 379
+     },
+     {
+      "tag": "HEADER",
+      "cls": "Mg1eeW_header Mg1eeW_scrolled",
+      "text": "E\na\nl\nS\nu\ni\nt\ne",
+      "left": 0,
+      "right": 379
+     },
+     {
+      "tag": "NAV",
+      "cls": "Mg1eeW_bar",
+      "text": "E\na\nl\nS\nu\ni\nt\ne",
+      "left": 0,
+      "right": 379
+     }
+    ]
+   }
+  ],
+  "pageErr": []
+ },
+ "dupTitles": [],
+ "dupDescs": []
+}

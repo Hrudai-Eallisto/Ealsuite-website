@@ -1,0 +1,71 @@
+{
+ "url": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+   "count": 16,
+   "nodes": [
+    {
+     "target": ".Mg1eeW_actions > .Mg1eeW_cta[href$=\"contact/\"]",
+     "html": "<a class=\"Mg1eeW_cta\" href=\"/ar/contact/\">احجز عرضًا توضيحيًا</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_crumbs > span:nth-child(2)",
+     "html": "<span>جولة المنتج</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8a8580, background color: #ffffff, font size: 10.1pt (13.5px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "._8IguOG_heroCopy > ._8IguOG_buttons > ._8IguOG_btnPrimary[href$=\"contact/\"]",
+     "html": "<a class=\"_8IguOG_btnPrimary\" href=\"/ar/contact/\">احجز عرضًا توضيحيًا</a>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.08 (foreground color: #ffffff, background color: #48a09e, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".xHlK6a_overview > div > .xHlK6a_length[dir=\"ltr\"]",
+     "html": "<span class=\"xHlK6a_length\" dir=\"ltr\">1:14</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": "#workflows > ._8IguOG_wrap > ._8IguOG_head > ._8IguOG_eyebrow",
+     "html": "<span class=\"_8IguOG_eyebrow\">دورات العمل</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".xHlK6a_card:nth-child(1) > .xHlK6a_cardTop > .xHlK6a_length[dir=\"ltr\"]",
+     "html": "<span class=\"xHlK6a_length\" dir=\"ltr\">2:03</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".xHlK6a_card:nth-child(2) > .xHlK6a_cardTop > .xHlK6a_length[dir=\"ltr\"]",
+     "html": "<span class=\"xHlK6a_length\" dir=\"ltr\">1:26</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+    },
+    {
+     "target": ".xHlK6a_card:nth-child(3) > .xHlK6a_cardTop > .xHlK6a_length[dir=\"ltr\"]",
+     "html": "<span class=\"xHlK6a_length\" dir=\"ltr\">1:27</span>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.25 (foreground color: #c25f05, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+    }
+   ]
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 34
+  },
+  {
+   "id": "video-caption",
+   "count": 5
+  }
+ ],
+ "passes": 44
+}

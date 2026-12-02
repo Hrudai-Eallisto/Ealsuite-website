@@ -1,0 +1,1090 @@
+{
+ "generated": "2026-12-02T07:02:53.039Z",
+ "tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa",
+  "best-practice"
+ ],
+ "scans": 87,
+ "byRule": {
+  "color-contrast": {
+   "impact": "serious",
+   "pages": 87,
+   "nodes": 1142,
+   "urls": [
+    "/ (desktop-1440)",
+    "/ar/ (desktop-1440)",
+    "/ (mobile-390)",
+    "/why-ealsuite/ (desktop-1440)",
+    "/ar/why-ealsuite/ (desktop-1440)",
+    "/why-ealsuite/ (mobile-390)",
+    "/features/ (desktop-1440)",
+    "/features/ (mobile-390)",
+    "/ar/features/ (desktop-1440)",
+    "/product-tour/ (mobile-390)",
+    "/product-tour/ (desktop-1440)",
+    "/ar/product-tour/ (desktop-1440)",
+    "/about/ (desktop-1440)",
+    "/about/ (mobile-390)",
+    "/ar/about/ (desktop-1440)",
+    "/contact/ (desktop-1440)",
+    "/contact/ (mobile-390)",
+    "/ar/contact/ (desktop-1440)",
+    "/support/ (desktop-1440)",
+    "/support/ (mobile-390)",
+    "/ar/support/ (desktop-1440)",
+    "/blog/ (desktop-1440)",
+    "/blog/ (mobile-390)",
+    "/ar/blog/ (desktop-1440)",
+    "/ar/privacy-policy/ (desktop-1440)",
+    "/privacy-policy/ (mobile-390)",
+    "/terms-of-service/ (desktop-1440)",
+    "/terms-of-service/ (mobile-390)",
+    "/ar/terms-of-service/ (desktop-1440)",
+    "/erp-software-for-startups-in-uae/ (desktop-1440)",
+    "/erp-software-for-startups-in-uae/ (mobile-390)",
+    "/ar/erp-software-for-startups-in-uae/ (desktop-1440)",
+    "/erp-software-for-smes-in-uae/ (desktop-1440)",
+    "/privacy-policy/ (desktop-1440)",
+    "/erp-software-for-smes-in-uae/ (mobile-390)",
+    "/erp-software-for-medium-businesses-in-uae/ (desktop-1440)",
+    "/ar/erp-software-for-smes-in-uae/ (desktop-1440)",
+    "/erp-software-for-medium-businesses-in-uae/ (mobile-390)",
+    "/erp-software-for-large-businesses-in-uae/ (desktop-1440)",
+    "/ar/erp-software-for-medium-businesses-in-uae/ (desktop-1440)",
+    "/erp-software-for-large-businesses-in-uae/ (mobile-390)",
+    "/trading-and-wholesale-distribution-erp-uae/ (desktop-1440)",
+    "/ar/erp-software-for-large-businesses-in-uae/ (desktop-1440)",
+    "/trading-and-wholesale-distribution-erp-uae/ (mobile-390)",
+    "/manufacturing-erp-uae/ (desktop-1440)",
+    "/manufacturing-erp-uae/ (mobile-390)",
+    "/ar/trading-and-wholesale-distribution-erp-uae/ (desktop-1440)",
+    "/ar/manufacturing-erp-uae/ (desktop-1440)",
+    "/professional-services-erp-uae/ (desktop-1440)",
+    "/professional-services-erp-uae/ (mobile-390)",
+    "/construction-projects-erp-uae/ (desktop-1440)",
+    "/ar/professional-services-erp-uae/ (desktop-1440)",
+    "/construction-projects-erp-uae/ (mobile-390)",
+    "/ar/construction-projects-erp-uae/ (desktop-1440)",
+    "/erp-for-financial-services-uae/ (desktop-1440)",
+    "/erp-for-financial-services-uae/ (mobile-390)",
+    "/ar/erp-for-financial-services-uae/ (desktop-1440)",
+    "/erp-for-retail-uae/ (desktop-1440)",
+    "/erp-for-retail-uae/ (mobile-390)",
+    "/ar/erp-for-retail-uae/ (desktop-1440)"
+   ]
+  },
+  "heading-order": {
+   "impact": "moderate",
+   "pages": 3,
+   "nodes": 3,
+   "urls": [
+    "/terms-of-service/ (desktop-1440)",
+    "/terms-of-service/ (mobile-390)",
+    "/ar/terms-of-service/ (desktop-1440)"
+   ]
+  },
+  "link-name": {
+   "impact": "serious",
+   "pages": 3,
+   "nodes": 3,
+   "urls": [
+    "/terms-of-service/ (desktop-1440)",
+    "/terms-of-service/ (mobile-390)",
+    "/ar/terms-of-service/ (desktop-1440)"
+   ]
+  }
+ },
+ "perPage": [
+  {
+   "url": "https://ealsuiteweb.vercel.app/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 66
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 32
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 64
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/why-ealsuite/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/why-ealsuite/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 13
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/features/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/features/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/features/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 18
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/product-tour/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/product-tour/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/product-tour/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/about/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/about/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/about/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/contact/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/contact/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/contact/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/support/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/support/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/support/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 31
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 29
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/privacy-policy/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/privacy-policy/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/terms-of-service/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "count": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/terms-of-service/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "count": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/terms-of-service/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 6
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "count": 1
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-startups-in-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/erp-software-for-startups-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/privacy-policy/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-smes-in-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/erp-software-for-smes-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-medium-businesses-in-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/erp-software-for-medium-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-software-for-large-businesses-in-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/erp-software-for-large-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/trading-and-wholesale-distribution-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/manufacturing-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/trading-and-wholesale-distribution-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/professional-services-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/professional-services-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/construction-projects-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/construction-projects-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-for-financial-services-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/erp-for-financial-services-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/erp-for-retail-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/erp-for-retail-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 17
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/saas-subscription-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/saas-subscription-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/real-estate/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/real-estate/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/real-estate/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/month-end-close-checklist-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/month-end-close-checklist-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/stock-count-inventory-valuation-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/stock-count-inventory-valuation-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/stock-count-inventory-valuation-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/uae-e-invoicing-guide/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/uae-e-invoicing-guide/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/uae-e-invoicing-guide/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/uae-vat-return-guide/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/uae-vat-return-guide/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 13
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/uae-vat-return-guide/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/tally-to-cloud-erp-migration-checklist/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 13
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/month-end-close-checklist-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/tally-to-cloud-erp-migration-checklist/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/tally-to-cloud-erp-migration-checklist/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/how-to-choose-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 14
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/ar/blog/how-to-choose-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "url": "https://ealsuiteweb.vercel.app/blog/how-to-choose-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "count": 12
+    }
+   ]
+  }
+ ]
+}

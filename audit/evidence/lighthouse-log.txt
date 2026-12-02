@@ -1,0 +1,21 @@
+/ mobile {"performance":88,"accessibility":97,"best-practices":77,"seo":100,"agentic-browsing":100} LCP 2763
+/ desktop {"performance":94,"accessibility":97,"best-practices":77,"seo":100,"agentic-browsing":100} LCP 680
+/features/ mobile {"performance":94,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 2969
+/features/ desktop {"performance":100,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 700
+/product-tour/ mobile {"performance":82,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 4638
+/product-tour/ desktop {"performance":97,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 1246
+/contact/ mobile {"performance":72,"accessibility":96,"best-practices":77,"seo":100,"agentic-browsing":100} LCP 991
+/contact/ desktop {"performance":85,"accessibility":96,"best-practices":77,"seo":100,"agentic-browsing":100} LCP 410
+/manufacturing-erp-uae/ mobile {"performance":54,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 4365
+/manufacturing-erp-uae/ desktop {"performance":72,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 1105
+/why-ealsuite/ mobile {"performance":73,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 974
+/why-ealsuite/ desktop {"performance":100,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 311
+/about/ mobile {"performance":70,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 1051
+/about/ desktop {"performance":80,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 441
+/blog/ mobile {"performance":72,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 986
+/blog/ desktop {"performance":91,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 415
+/blog/how-to-choose-erp-uae/ mobile {"performance":72,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":67} LCP 988
+/blog/how-to-choose-erp-uae/ desktop {"performance":88,"accessibility":96,"best-practices":100,"seo":100,"agentic-browsing":100} LCP 439
+/ar/ mobile {"performance":57,"accessibility":97,"best-practices":77,"seo":100,"agentic-browsing":100} LCP 2634
+/ar/ desktop {"performance":66,"accessibility":97,"best-practices":77,"seo":100,"agentic-browsing":100} LCP 801
+DONE

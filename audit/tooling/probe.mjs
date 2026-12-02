@@ -1,0 +1,20 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ channel: 'chrome' });
+const c = await b.newContext({ viewport: { width: 1440, height: 900 } });
+await c.addInitScript(() => { try { sessionStorage.setItem('ealsuite-visited', '1'); } catch (e) {} });
+const p = await c.newPage();
+await p.goto('https://ealsuiteweb.vercel.app/', { waitUntil: 'load' });
+const info = await p.evaluate(() => {
+  const t = [...document.querySelectorAll('*')].find(e => e.childElementCount === 0 && /Trusted by businesses/.test(e.textContent));
+  const sec = t?.closest('section') || t?.parentElement?.parentElement;
+  const imgs = sec ? [...sec.querySelectorAll('img')].map(i => ({ src: i.src.split('/').pop(), alt: i.alt, w: i.getBoundingClientRect().width, op: getComputedStyle(i).opacity, filter: getComputedStyle(i).filter })) : [];
+  const cal = document.querySelector('#my-cal-inline');
+  return { trustedTag: t?.tagName, imgs: imgs.slice(0, 15), cal: !!cal, calH: cal?.getBoundingClientRect().height };
+});
+console.log(JSON.stringify(info, null, 1));
+const t = p.getByText('Trusted by businesses', { exact: false }).first();
+await t.scrollIntoViewIfNeeded(); await p.waitForTimeout(2500);
+await p.screenshot({ path: '../screenshots/_interactions/home-logo-strip-and-booking.jpg', type: 'jpeg', quality: 75 });
+await p.mouse.wheel(0, 700); await p.waitForTimeout(6000);
+await p.screenshot({ path: '../screenshots/_interactions/home-booking-embed-after-6s.jpg', type: 'jpeg', quality: 75 });
+await b.close();
