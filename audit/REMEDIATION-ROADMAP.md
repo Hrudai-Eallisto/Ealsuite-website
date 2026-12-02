@@ -78,3 +78,40 @@ Nothing here has been implemented; this audit changed no website code.
 | P0-2 | **Fixed** | Hero text blocks get a soft paper "clearing" (`.heroCopy::before`, 92 % paper with a 40px feathered edge) in `ui.module.css` and `home.module.css`; sections over the ribbon now cover it 90–92 % (`.white`, `.alt`, `.peach`, `.cta`, home `.section`/`.bookSection`, why `.section`/`.numbers`, footer 94 %); translucent cards raised to 94–96 % (blog cards/article, tour tabs, in-page nav card); logo-strip caption on a paper pill. The ribbon stays at full strength around the hero text and in the margins. | Screenshots `evidence/p0-verification/after__*.jpg` (compare with `screenshots/_interactions/product-tour-tax-invoice-section.jpg`, `screenshots/contact/mobile-390-full.jpg`) |
 | P0-3 | **Fixed against docs** | Checked docs.ealsuite.com: Manufacturing is documented (BOMs with raw materials, expenses and cost ratio; manufacturing orders In-Process/Completed/Cancelled; scrap; bulk expense update), production scheduling is not; nothing documents leases/rent. Added a Manufacturing section to `/features/` (en + ar, docs link); manufacturing page: "Production scheduling" (finance dashboard image) replaced by "Bills of materials" and "Manufacturing orders", "UAE tax compliance" replaced by a concrete "UAE VAT" row with the VAT 201 screen; real-estate menu note/flow changed from "Units, leases and rent" to "Projects, accounts and VAT" (en + ar). The blog's generic "ERP requirements by industry" list was left as is (buyer guidance, not a product claim). | `tsc --noEmit` passes; pages render (`after__features-manufacturing-desktop.jpg`, `after__manufacturing-capabilities-desktop.jpg`) |
 | P0-4 | **Open (your action)** | Cutover is a deployment step: follow `DEPLOYMENT.md` steps 4–8 and check OG images, legacy redirects, `/ar/` and 404s on staging. | — |
+
+## Status update — P1 fixes applied (2 December 2026, not yet committed or deployed)
+
+Content decisions confirmed by the owner on 2 December 2026: metric label "Invoices issued"; the Let's Talk quote shows role and company only;
+About H1 "built for the UAE"; P1-8 limited to fixing screenshot mismatches (longer industry copy is a later content task).
+
+| ID | Status | What changed |
+|---|---|---|
+| P1-1 | **Fixed (needs a Vercel redeploy)** | New `vercel.json` sends `X-Robots-Tag: noindex, nofollow` on every preview URL. Production (cPanel) ignores the file. |
+| P1-2 | **Fixed** | "Book a demo" stays in the mobile header (compact 36px button); hidden only below 340px. |
+| P1-3 | **Fixed** | Booking box grows with cal.com's iframe (no fixed height, no inner scrollbar). A fallback enquiry form was not added (static site, no form backend); email/phone/WhatsApp are on the same page. |
+| P1-4 | **Fixed (privacy text open)** | Home page loads cal.com only when the booking section is within ~1,000px of the viewport (`CalEmbed lazy`). Mentioning cal.com's cookies in the privacy policy is left for whoever owns the legal copy. |
+| P1-5 | **Fixed** | WebGL ribbon is not started on touch devices, ≤4-core machines or Save-Data (the SSR still frame stays); on desktop it starts after idle and is capped at ~30 fps. |
+| P1-6 | **Fixed** | Escape returns focus to the menu trigger / burger; menus close when focus leaves them; page behind the mobile sheet is `inert` and focus moves into the sheet. |
+| P1-7 | **Fixed** | Blueprint captions ellipsize instead of overflowing; `.site { overflow-x: clip }` as a safety net. |
+| P1-8 | **Partly fixed (as agreed)** | 10 mismatched screenshots on size/industry pages dropped or swapped (en + ar). Thin copy remains a content task. Note: the SaaS page still claims churn and customer-lifetime-value analytics, which no screenshot or doc shows — verify. |
+| P1-9 | **Fixed** | `Seo.tsx` removes `Article` schema, `article:*` meta and "Time to read" labels outside blog posts, sets og:type `website`, and makes schema `@id`/`url` absolute. |
+| P1-10 | **Fixed** | Intro shortened (hold 2.6 s → 1.7 s, glide 1.15 s → 0.75 s, faster wordmark) with a visible "Skip intro" button (Arabic: "تخطي المقدمة"); a click anywhere also skips. |
+| P1-11 | **Fixed** | "1.5M+ Invoices issued" (ar: "فاتورة صادرة"); role-only attribution for the unnamed quote (logo kept); About H1 "built for the UAE" (ar: "مصمَّم للإمارات"). |
+
+### Verification (production build `next build`, served locally by `scripts/preview.mjs`, no compression)
+
+- `tooling/verify-p1.mjs` → `evidence/p1-verification/results.json`: Escape returns focus to the trigger; menus hidden after tabbing out; mobile sheet keeps focus (0 escapes in 40 Tabs), page inert while open; CTA visible in the bar at 390 and 360px, menu button not clipped; no horizontal scroll on the 6 previously failing page/width pairs; home makes **0 cal.com requests before scrolling** (80 after); contact booking has no nested scroll (box = iframe height); intro finishes **2.8 s** after navigation (was 5–6 s), Skip ends it in 0.9 s; ribbon canvas not running on a touch phone, running on desktop; schema checks pass on 5 pages.
+- axe (`tooling/verify-p0.mjs` on the same build): **0 violations on 24 scans** (12 pages × desktop/mobile), 0 overflow, 0 page errors.
+- Lighthouse mobile, same machine and server, baseline build (commit `04287b4`) vs fixed build:
+
+| Page (mobile) | Perf before → after | TBT before → after | Main thread before → after | Bytes before → after |
+|---|---|---|---|---|
+| `/` | 67 → 72 | 167 → 25 ms | 4.1 → 2.1 s | 3,135 → 1,134 KB |
+| `/` (desktop) | 91 → 96 | 12 → 50 ms | 0.9 → 0.7 s | 3,521 → 1,520 KB |
+| `/features/` | 72 → 75 | 186 → 20 ms | 1.7 → 0.7 s | — |
+| `/manufacturing-erp-uae/` | 70 → 76 | 270 → 27 ms | 2.3 → 0.9 s | — |
+| `/about/` | 94 → 99 | 207 → 14 ms | 2.4 → 1.5 s | — |
+| `/blog/` | 95 → 98 | 227 → 30 ms | 1.5 → 0.6 s | — |
+| `/contact/` | 96 → 98 | 168 → 23 ms | 1.8 → 0.8 s | — (one outlier run at 74 was re-run twice: 98, 98) |
+
+Mobile LCP on screenshot-led pages (features, manufacturing, home: 6.3–6.9 s on this uncompressed local server) is unchanged — that is P2-4/P2-5.

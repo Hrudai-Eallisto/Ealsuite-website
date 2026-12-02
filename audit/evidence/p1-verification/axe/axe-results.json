@@ -1,0 +1,198 @@
+{
+ "base": "http://localhost:3102",
+ "generated": "2026-12-02T10:32:46.566Z",
+ "results": [
+  {
+   "page": "/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 72,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 81,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/features/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 68,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/features/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 59,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 41,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 37,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/real-estate/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 42,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/real-estate/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 41,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/product-tour/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 90,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/product-tour/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 90,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/contact/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 12,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/contact/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 12,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/about/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 39,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/about/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 39,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/blog/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 12,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/blog/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 12,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/why-ealsuite/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 18,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/why-ealsuite/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 10,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 37,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 39,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/features/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 27,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/features/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 23,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 21,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/manufacturing-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 20,
+   "overflowPx": 0,
+   "errors": []
+  }
+ ]
+}

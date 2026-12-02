@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const BASE = process.env.AUDIT_BASE ?? 'http://localhost:3000';
 const ROOT = path.resolve(import.meta.dirname, '..');
-const OUT = path.join(ROOT, 'evidence', 'p0-verification');
+const OUT = process.env.AUDIT_OUT ? path.resolve(process.env.AUDIT_OUT) : path.join(ROOT, 'evidence', 'p0-verification');
 fs.mkdirSync(OUT, { recursive: true });
 const PAGES = ['/', '/features/', '/manufacturing-erp-uae/', '/real-estate/', '/product-tour/', '/contact/', '/about/', '/blog/', '/why-ealsuite/', '/ar/', '/ar/features/', '/ar/manufacturing-erp-uae/'];
 const VPS = [{ name: 'desktop-1440', width: 1440, height: 900, mobile: false }, { name: 'mobile-390', width: 390, height: 844, mobile: true }];

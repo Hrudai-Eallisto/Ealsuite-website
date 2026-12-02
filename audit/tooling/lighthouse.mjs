@@ -2,14 +2,14 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-const BASE = 'https://ealsuiteweb.vercel.app';
+const BASE = process.env.AUDIT_BASE ?? 'https://ealsuiteweb.vercel.app';
 const ROOT = path.resolve(import.meta.dirname, '..');
-const OUT = path.join(ROOT, 'lighthouse'); fs.mkdirSync(OUT, { recursive: true });
-const PAGES = ['/', '/features/', '/product-tour/', '/contact/', '/manufacturing-erp-uae/', '/why-ealsuite/', '/about/', '/blog/', '/blog/how-to-choose-erp-uae/', '/ar/'];
+const OUT = process.env.AUDIT_LH_OUT ? path.resolve(process.env.AUDIT_LH_OUT) : path.join(ROOT, 'lighthouse'); fs.mkdirSync(OUT, { recursive: true });
+const PAGES = process.env.AUDIT_PAGES ? process.env.AUDIT_PAGES.split(',') : ['/', '/features/', '/product-tour/', '/contact/', '/manufacturing-erp-uae/', '/why-ealsuite/', '/about/', '/blog/', '/blog/how-to-choose-erp-uae/', '/ar/'];
 const slug = p => p === '/' ? 'home' : p === '/ar/' ? 'ar-home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '--');
 const lh = path.join(import.meta.dirname, 'node_modules', 'lighthouse', 'cli', 'index.js');
 const summary = [];
-for (const p of PAGES) for (const form of ['mobile', 'desktop']) {
+for (const p of PAGES) for (const form of (process.env.AUDIT_FORMS ?? 'mobile,desktop').split(',')) {
   const base = path.join(OUT, `${slug(p)}-${form}`);
   const args = [lh, BASE + p, '--output=json', '--output=html', `--output-path=${base}`, '--quiet', '--chrome-flags=--headless=new --no-first-run', '--max-wait-for-load=60000'];
   if (form === 'desktop') args.push('--preset=desktop');

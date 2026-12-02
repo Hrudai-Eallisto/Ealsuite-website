@@ -1,0 +1,46 @@
+{
+ "lighthouse": "13.6.0",
+ "generated": "2026-12-02T10:26:25.795Z",
+ "host": "http://localhost:3101",
+ "summary": [
+  {
+   "page": "/contact/",
+   "form": "mobile",
+   "scores": {
+    "performance": 96,
+    "accessibility": 100,
+    "best-practices": 77,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1803.8653454253563,
+   "LCP": 1803.8653454253563,
+   "TBT": 174.5,
+   "CLS": 0,
+   "SI": 2626.2342003487374,
+   "TTI": 7002.298018138034,
+   "lcpElement": null,
+   "totalBytes": 2852083,
+   "requests": 113,
+   "bootupMs": 1108.4160000000004,
+   "mainThreadMs": 1982.8400000000001,
+   "failing": [
+    "first-contentful-paint (1.8 s)",
+    "max-potential-fid (360 ms)",
+    "interactive (7.0 s)",
+    "third-party-cookies (3 cookies found)",
+    "total-byte-weight (Total size was 2,785 KiB)",
+    "unused-css-rules (Est savings of 61 KiB)",
+    "unused-javascript (Est savings of 184 KiB)",
+    "inspector-issues",
+    "cache-insight (Est savings of 670 KiB)",
+    "document-latency-insight (Est savings of 74 KiB)",
+    "forced-reflow-insight",
+    "image-delivery-insight (Est savings of 38 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 530 ms)"
+   ]
+  }
+ ]
+}

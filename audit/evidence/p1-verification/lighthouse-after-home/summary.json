@@ -1,0 +1,80 @@
+{
+ "lighthouse": "13.6.0",
+ "generated": "2026-12-02T10:25:14.416Z",
+ "host": "http://localhost:3102",
+ "summary": [
+  {
+   "page": "/",
+   "form": "mobile",
+   "scores": {
+    "performance": 72,
+    "accessibility": 97,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 2252.45615462995,
+   "LCP": 6404.298270602412,
+   "TBT": 25,
+   "CLS": 0,
+   "SI": 4356.737673852809,
+   "TTI": 6501.859674468162,
+   "lcpElement": null,
+   "totalBytes": 1160871,
+   "requests": 26,
+   "bootupMs": 267.03599999999955,
+   "mainThreadMs": 2111.6680000000024,
+   "failing": [
+    "first-contentful-paint (2.3 s)",
+    "largest-contentful-paint (6.4 s)",
+    "speed-index (4.4 s)",
+    "interactive (6.5 s)",
+    "mainthread-work-breakdown (2.1 s)",
+    "color-contrast",
+    "unused-css-rules (Est savings of 44 KiB)",
+    "unused-javascript (Est savings of 174 KiB)",
+    "bf-cache (1 failure reason)",
+    "cache-insight (Est savings of 947 KiB)",
+    "document-latency-insight (Est savings of 120 KiB)",
+    "image-delivery-insight (Est savings of 55 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 590 ms)"
+   ]
+  },
+  {
+   "page": "/",
+   "form": "desktop",
+   "scores": {
+    "performance": 96,
+    "accessibility": 97,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 482.27060000000006,
+   "LCP": 1003.4059000000001,
+   "TBT": 50.43234999999993,
+   "CLS": 0,
+   "SI": 1642.2074463330162,
+   "TTI": 1007.4059000000001,
+   "lcpElement": null,
+   "totalBytes": 1556809,
+   "requests": 28,
+   "bootupMs": 87.57700000000006,
+   "mainThreadMs": 694.4819999999959,
+   "failing": [
+    "speed-index (1.6 s)",
+    "color-contrast",
+    "unused-css-rules (Est savings of 44 KiB)",
+    "unused-javascript (Est savings of 174 KiB)",
+    "cache-insight (Est savings of 1,333 KiB)",
+    "document-latency-insight (Est savings of 120 KiB)",
+    "image-delivery-insight (Est savings of 93 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 110 ms)"
+   ]
+  }
+ ]
+}

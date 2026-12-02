@@ -1,0 +1,190 @@
+{
+ "menus": {
+  "escapeReturnsFocusTo": "menu-products",
+  "panelAfterEscape": "hidden",
+  "solutionsAfterTabbingOut": {
+   "focusInHeader": false,
+   "panel": "hidden"
+  }
+ },
+ "header_390": {
+  "ctaInBar": {
+   "w": 116,
+   "h": 36,
+   "right": 332
+  },
+  "burgerRight": 382,
+  "viewport": 390
+ },
+ "mobileSheet": {
+  "focusAfterOpen": "inside sheet",
+  "focusEscapedSheetIn40Tabs": false,
+  "mainInertWhileOpen": true,
+  "afterEscape": {
+   "focused": "Open menu",
+   "expanded": "false",
+   "mainInert": false
+  }
+ },
+ "header_360": {
+  "ctaInBar": {
+   "w": 116,
+   "h": 36,
+   "right": 302
+  },
+  "burgerRight": 352,
+  "viewport": 360
+ },
+ "overflow": [
+  {
+   "url": "/trading-and-wholesale-distribution-erp-uae/",
+   "width": 360,
+   "scrollWidth": 360,
+   "clientWidth": 360,
+   "innerWidth": 360,
+   "ok": true
+  },
+  {
+   "url": "/professional-services-erp-uae/",
+   "width": 360,
+   "scrollWidth": 360,
+   "clientWidth": 360,
+   "innerWidth": 360,
+   "ok": true
+  },
+  {
+   "url": "/erp-software-for-startups-in-uae/",
+   "width": 360,
+   "scrollWidth": 360,
+   "clientWidth": 360,
+   "innerWidth": 360,
+   "ok": true
+  },
+  {
+   "url": "/features/",
+   "width": 768,
+   "scrollWidth": 768,
+   "clientWidth": 768,
+   "innerWidth": 768,
+   "ok": true
+  },
+  {
+   "url": "/manufacturing-erp-uae/",
+   "width": 768,
+   "scrollWidth": 768,
+   "clientWidth": 768,
+   "innerWidth": 768,
+   "ok": true
+  },
+  {
+   "url": "/",
+   "width": 390,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "innerWidth": 390,
+   "ok": true
+  }
+ ],
+ "homeBooking": {
+  "calRequestsBeforeScroll": 0,
+  "calRequestsAfterScroll": 80,
+  "iframe": true
+ },
+ "contactBooking_mobile": {
+  "iframeH": 2228,
+  "boxH": 2228,
+  "cardScroll": 0,
+  "boxScroll": 0,
+  "nestedScroll": false
+ },
+ "contactBooking_desktop": {
+  "iframeH": 570,
+  "boxH": 570,
+  "cardScroll": 0,
+  "boxScroll": 0,
+  "nestedScroll": false
+ },
+ "intro": {
+  "msUntilDone": 2834,
+  "skipButtonShown": true,
+  "msFromSkipClickToDone": 866
+ },
+ "ribbon_touch phone": {
+  "liveCanvasRunning": false
+ },
+ "ribbon_desktop": {
+  "liveCanvasRunning": true
+ },
+ "schema": {
+  "/": {
+   "types": [
+    "Organization",
+    "WebSite",
+    "ImageObject",
+    "WebPage",
+    "SoftwareApplication",
+    "FAQPage"
+   ],
+   "relativeUrls": 0,
+   "ogType": "website",
+   "timeToRead": null,
+   "articleMeta": 0
+  },
+  "/manufacturing-erp-uae/": {
+   "types": [
+    "Organization",
+    "WebSite",
+    "ImageObject",
+    "WebPage",
+    "FAQPage"
+   ],
+   "relativeUrls": 0,
+   "ogType": "website",
+   "timeToRead": null,
+   "articleMeta": 0
+  },
+  "/about/": {
+   "types": [
+    "Organization",
+    "WebSite",
+    "ImageObject",
+    "WebPage"
+   ],
+   "relativeUrls": 0,
+   "ogType": "website",
+   "timeToRead": null,
+   "articleMeta": 0
+  },
+  "/blog/how-to-choose-erp-uae/": {
+   "types": [
+    "Organization",
+    "BlogPosting",
+    "BreadcrumbList"
+   ],
+   "relativeUrls": 0,
+   "ogType": "article",
+   "timeToRead": null,
+   "articleMeta": 2
+  },
+  "/ar/features/": {
+   "types": [
+    "Organization",
+    "WebSite",
+    "ImageObject",
+    "WebPage",
+    "FAQPage"
+   ],
+   "relativeUrls": 0,
+   "ogType": "website",
+   "timeToRead": null,
+   "articleMeta": 0
+  }
+ },
+ "content": {
+  "metric": true,
+  "oldMetric": false,
+  "letsTalk": "LT Managing Director Let's Talk Corporate Service",
+  "aboutH1": "Cloud ERP software built for the UAE",
+  "startupsScreenshotCount": 4
+ }
+}
