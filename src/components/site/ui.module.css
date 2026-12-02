@@ -191,7 +191,7 @@
 .contactPaths b { color: var(--c-ink); font-weight: 600; }
 .contactPaths span { color: var(--c-muted); }
 .contactPaths a { color: var(--c-orange-dark); font-weight: 500; text-decoration: none; }
-.calCard { background: #fff; border: 1px solid var(--c-line); border-radius: 8px; box-shadow: 0 24px 60px -30px rgba(0, 0, 0, .25); height: 640px; overflow: hidden; padding: 6px; }
+.calCard { background: #fff; border: 1px solid var(--c-line); border-radius: 8px; box-shadow: 0 24px 60px -30px rgba(0, 0, 0, .25); min-height: 600px; overflow: hidden; padding: 6px; }
 
 .supportContacts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr 2fr; gap: 14px; }
 .supportContacts li { display: grid; gap: 4px; padding: 18px 20px; border-radius: 8px; background: #fff; border: 1px solid var(--c-line); align-content: start; }
@@ -240,7 +240,7 @@
 @media (max-width: 560px) {
   .team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .offices, .supportContacts { grid-template-columns: minmax(0, 1fr); }
-  .calCard { height: 900px; }
+  .calCard { min-height: 880px; }
 }
 
 /* Screens beside text stay compact so the copy keeps a comfortable width.

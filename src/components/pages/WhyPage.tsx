@@ -123,7 +123,7 @@ export default function WhyPage({ locale }: { locale: Locale }) {
                   {q.metric && <p className={s.metric}><b>{q.metric.value}</b> {q.metric.label}</p>}
                   <blockquote>“{q.quote}”</blockquote>
                   {q.original && <QuoteOriginal label={t.quoteOriginal} text={q.original} />}
-                  <figcaption><span><b>{q.name}</b>{q.role ? `${locale === "ar" ? "،" : ","} ${q.role}` : ""}</span><span><bdi>{q.company}</bdi></span></figcaption>
+                  <figcaption><span>{q.name ? <><b>{q.name}</b>{q.role ? `${locale === "ar" ? "،" : ","} ${q.role}` : ""}</> : q.role}</span><span><bdi>{q.company}</bdi></span></figcaption>
                 </figure>
               ))}
             </div>

@@ -1,6 +1,6 @@
 /* Home page logo intro. --m is the on-screen height of the logo mark; everything scales from it
    using the proportions of the official lockup (mark : cap height = 1.6, gap = 0.25 of the mark).
-   Sequence: the mark swirls in (Blender video), the wordmark rises, then after a 1.5 s hold the
+   Sequence: the mark swirls in (Blender video), the wordmark rises, then after a short hold the
    lockup glides in a straight line into the header logo while the white cover clears.
    Proportions must match src/components/brand/brand.module.css (the header logo). */
 .intro {
@@ -44,8 +44,17 @@
 .text { flex: none; display: grid; gap: calc(var(--m) * .07); position: relative; z-index: 1; }
 .word { display: flex; overflow: hidden; font-size: calc(var(--m) * .88); line-height: 1.12; color: #0b0b0c; letter-spacing: -.005em; padding: 0 .02em .02em; }
 .word span { display: inline-block; transform: translateY(112%); }
-.go .word span { animation: letterUp .7s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(.95s + var(--i) * 45ms); }   /* as the swirl settles */
-.still.go .word span { animation-delay: calc(.35s + var(--i) * 45ms); }
+.go .word span { animation: letterUp .6s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(.75s + var(--i) * 35ms); }   /* as the swirl settles */
+.still.go .word span { animation-delay: calc(.3s + var(--i) * 35ms); }
+/* Visible way out of the intro (Escape and a click anywhere also skip it). */
+.skip {
+  position: absolute; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); left: 50%; translate: -50% 0;
+  padding: 8px 16px; border: 1px solid var(--c-line, #ebe5df); border-radius: 999px; background: #fff;
+  font: 500 14px/1.2 var(--f-body, system-ui, sans-serif); color: var(--c-ink, #0b0b0c); cursor: pointer;
+  opacity: 0; animation: skipIn .3s .4s forwards;
+}
+.skip:hover { border-color: var(--c-soft, #6e6a65); }
+@keyframes skipIn { to { opacity: 1; } }
 @keyframes letterUp { to { transform: none; } }
 
 /* Invisible: matches the header logo's spacer so the word sits at exactly the same height. */

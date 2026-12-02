@@ -43,13 +43,11 @@ export const solutionPages: ArSolutionPage[] = [
     "capabilities": [
       {
         "title": "تكلفة مناسبة من اليوم الأول",
-        "text": "المالية والموارد البشرية والمخزون بتكلفة أقل.",
-        "crop": "cashCards"
+        "text": "المالية والموارد البشرية والمخزون بتكلفة أقل."
       },
       {
         "title": "تشغيل سريع",
-        "text": "ابدأ العمل بسرعة وبأقل قدر من التعطيل.",
-        "crop": "sidebar"
+        "text": "ابدأ العمل بسرعة وبأقل قدر من التعطيل."
       },
       {
         "title": "منصة واحدة",
@@ -158,8 +156,7 @@ export const solutionPages: ArSolutionPage[] = [
     "capabilities": [
       {
         "title": "سير عمل وتقارير قابلة للتخصيص",
-        "text": "كيّف سير العمل والتقارير والشاشات وفق طريقة عملك.",
-        "crop": "sidebar"
+        "text": "كيّف سير العمل والتقارير والشاشات وفق طريقة عملك."
       },
       {
         "title": "قرارات أفضل",
@@ -276,13 +273,11 @@ export const solutionPages: ArSolutionPage[] = [
     "capabilities": [
       {
         "title": "سير عمل مترابط",
-        "text": "اربط المالية والمخزون والمبيعات، وادمجها مع أدواتك الحالية.",
-        "crop": "sidebar"
+        "text": "اربط المالية والمخزون والمبيعات، وادمجها مع أدواتك الحالية."
       },
       {
         "title": "أتمتة بين الأقسام",
-        "text": "أتمت العمل بين الأقسام وأزل الحواجز بينها.",
-        "crop": "dashboard"
+        "text": "أتمت العمل بين الأقسام وأزل الحواجز بينها."
       },
       {
         "title": "الأتمتة المالية",
@@ -387,12 +382,11 @@ export const solutionPages: ArSolutionPage[] = [
       {
         "title": "عمليات مركزية",
         "text": "أدر جميع الأقسام من نظام واحد.",
-        "crop": "dashboard"
+        "crop": "sidebar"
       },
       {
         "title": "أتمتة الإجراءات",
-        "text": "أتمت الإجراءات وامنح الفرق في كل موقع وصولًا فوريًا إلى المعلومات.",
-        "crop": "sidebar"
+        "text": "أتمت الإجراءات وامنح الفرق في كل موقع وصولًا فوريًا إلى المعلومات."
       },
       {
         "title": "تحليلات على مستوى المؤسسة",
@@ -411,7 +405,7 @@ export const solutionPages: ArSolutionPage[] = [
       {
         "title": "شؤون مالية معقدة",
         "text": "أدر الشؤون المالية المعقدة وحافظ على الامتثال.",
-        "crop": "cashFlow"
+        "crop": "balanceSheet"
       }
     ],
     "modules": [
@@ -833,7 +827,7 @@ export const solutionPages: ArSolutionPage[] = [
       {
         "title": "فوترة آلية",
         "text": "أصدر فواتير العملاء تلقائيًا من بيانات المشروع.",
-        "crop": "pdcCheques"
+        "crop": "taxInvoice"
       }
     ],
     "flow": [
@@ -915,8 +909,7 @@ export const solutionPages: ArSolutionPage[] = [
     "capabilities": [
       {
         "title": "بيانات العملاء في مكان واحد",
-        "text": "بيانات العملاء والنشاط المالي والإجراءات التنظيمية معًا.",
-        "crop": "balances"
+        "text": "بيانات العملاء والنشاط المالي والإجراءات التنظيمية معًا."
       },
       {
         "title": "إدارة علاقات العملاء (CRM) متكاملة",

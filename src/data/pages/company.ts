@@ -115,7 +115,7 @@ export const aboutSeo: Seo = {
 export const aboutContent: AboutContent = {
   hero: {
     eyebrow: "About EalSuite",
-    title: "Cloud ERP software built in the UAE",
+    title: "Cloud ERP software built for the UAE",
     lead: "EalSuite brings accounting, projects, inventory and HR together in one cloud system for UAE businesses.",
   },
   story: [

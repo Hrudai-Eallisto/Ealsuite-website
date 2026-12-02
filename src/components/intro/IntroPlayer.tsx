@@ -10,8 +10,8 @@ const MEDIA = "/media/intro-logo";
 // shows over the page) and used as the still if the video can't play. The header logo uses it too.
 const END_STILL = "/media/intro-logo-end.webp";
 const SWIRL_MS = 1130;            // video: pop + one swirl, lands flat at frame 34 of 54 (30 fps)
-const HOLD_MS = SWIRL_MS + 1500;  // stay on the finished lockup for 1.5 s after the swirl stops
-const GLIDE_MS = 1150;            // straight glide into the header logo
+const HOLD_MS = SWIRL_MS + 600;   // hold just long enough for the wordmark to finish rising (whole intro ~2.5 s)
+const GLIDE_MS = 750;             // straight glide into the header logo
 const STEPS = 48;                 // keyframes along the glide
 
 /** Ease-in-out (cubic): gentle start, gentle landing. */
@@ -26,11 +26,14 @@ export default function IntroPlayer() {
   const [phase, setPhase] = useState<Phase>("wait");
   const [still, setStill] = useState(false);
   const [alive, setAlive] = useState(false);   // script is running: switch off the CSS safety timer
+  const [skipLabel, setSkipLabel] = useState("Skip intro");
+  const finishRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     const root = document.documentElement;
     if (root.dataset.intro !== "on") { setPhase("gone"); return; }
     setAlive(true);
+    if (root.lang === "ar") setSkipLabel("تخطي المقدمة");
     const v = video.current;
     const timers: number[] = [];
     const later = (fn: () => void, ms: number) => timers.push(window.setTimeout(fn, ms));
@@ -82,7 +85,8 @@ export default function IntroPlayer() {
       // AbortError just means a newer load replaced this one; only a real refusal falls back.
       v.play().catch((e: DOMException) => { if (e?.name !== "AbortError") fallBack(); });
     }
-    later(fallBack, 1200);
+    later(fallBack, 900);
+    finishRef.current = finish;
 
     const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") finish(); };
     window.addEventListener("keydown", onKey);
@@ -96,7 +100,8 @@ export default function IntroPlayer() {
 
   if (phase === "gone") return null;
   return (
-    <div className={`${s.intro} ${phase === "wait" ? "" : s.go} ${phase === "glide" ? s.glide : ""} ${still ? s.still : ""} ${alive ? s.alive : ""}`}>
+    // A click or tap anywhere, Escape, or the Skip button ends the intro straight away.
+    <div className={`${s.intro} ${phase === "wait" ? "" : s.go} ${phase === "glide" ? s.glide : ""} ${still ? s.still : ""} ${alive ? s.alive : ""}`} onClick={() => finishRef.current()}>
       <div className={s.lockup} ref={lockupRef} role="img" aria-label="EalSuite">
         <div className={s.mark} ref={markRef}>
           <video ref={video} muted playsInline preload="auto" />
@@ -111,6 +116,7 @@ export default function IntroPlayer() {
           <div className={s.spacer} />
         </div>
       </div>
+      {alive && phase !== "glide" && <button type="button" className={s.skip} onClick={(e) => { e.stopPropagation(); finishRef.current(); }}>{skipLabel}</button>}
     </div>
   );
 }

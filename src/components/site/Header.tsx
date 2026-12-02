@@ -51,11 +51,26 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
   const openRef = useRef<MenuId | null>(null);
   const pointerType = useRef("keyboard");
   useEffect(() => { openRef.current = open; }, [open]);
+  const sheetRef = useRef<HTMLDivElement>(null);
+  const burgerRef = useRef<HTMLButtonElement>(null);
+  const sheetOpen = useRef(false);
+  useEffect(() => { sheetOpen.current = sheet; }, [sheet]);
   const navRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
-    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") { setOpen(null); setSheet(false); } };
+    // Escape closes the open menu or the mobile sheet and puts keyboard focus back on the button that opened it,
+    // instead of dropping it on <body> when the focused link disappears.
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      const id = openRef.current;
+      if (id) {
+        const button = navRef.current?.querySelector<HTMLButtonElement>(`[aria-controls="menu-${id}"]`);
+        if (button && button.parentElement?.contains(document.activeElement)) button.focus();
+        setOpen(null);
+      }
+      if (sheetOpen.current) { setSheet(false); burgerRef.current?.focus(); }
+    };
     const onClick = (e: MouseEvent) => { if (navRef.current && !navRef.current.contains(e.target as Node)) setOpen(null); };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -63,7 +78,13 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
     document.addEventListener("click", onClick);
     return () => { window.removeEventListener("scroll", onScroll); window.removeEventListener("keydown", onKey); document.removeEventListener("click", onClick); };
   }, []);
-  useEffect(() => { document.body.style.overflow = sheet ? "hidden" : ""; }, [sheet]);
+  // While the full-screen mobile sheet is open, the page behind it is inert (no focus, no screen-reader access)
+  // and focus moves to the first item in the sheet.
+  useEffect(() => {
+    document.body.style.overflow = sheet ? "hidden" : "";
+    document.querySelectorAll(".site > main, .site > footer, .skip-link").forEach((el) => el.toggleAttribute("inert", sheet));
+    if (sheet) sheetRef.current?.querySelector<HTMLElement>("summary, a")?.focus();
+  }, [sheet]);
 
   // Hover intent, so quick or diagonal cursor movement doesn't make menus flicker:
   // - a short wait before opening, so sweeping across the bar doesn't open anything;
@@ -93,7 +114,12 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
   };
 
   const trigger = (id: MenuId, label: string) => (
-    <li onPointerEnter={(e) => e.pointerType === "mouse" && enter(id)} onPointerLeave={(e) => e.pointerType === "mouse" && leave()}>
+    <li
+      onPointerEnter={(e) => e.pointerType === "mouse" && enter(id)}
+      onPointerLeave={(e) => e.pointerType === "mouse" && leave()}
+      // Close when keyboard focus moves to something outside this menu, so an open panel never covers the focused element.
+      onBlur={(e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget as Node) && openRef.current === id) setOpen(null); }}
+    >
       <button type="button" className={`${s.navItem} ${open === id ? s.navOpen : ""}`} aria-expanded={open === id} aria-controls={`menu-${id}`} onPointerDown={(e) => { pointerType.current = e.pointerType; }} onClick={() => press(id)}>
         {label}
         <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5L5 6.5L8 3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
@@ -125,7 +151,7 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
         <div className={s.actions}>
           <LanguageSwitch locale={locale} label={t.language} />
           <a className={s.cta} href={contact}>{t.bookDemo}</a>
-          <button type="button" className={s.burger} aria-label={sheet ? t.closeMenu : t.openMenu} aria-expanded={sheet} onClick={() => setSheet(!sheet)}>
+          <button ref={burgerRef} type="button" className={s.burger} aria-label={sheet ? t.closeMenu : t.openMenu} aria-expanded={sheet} onClick={() => setSheet(!sheet)}>
             <span /><span />
           </button>
         </div>
@@ -133,7 +159,7 @@ export default function Header({ locale, panels, t }: { locale: Locale; panels: 
       {/* Brand line in the four logo colours. */}
       <span className={s.brandRule} aria-hidden="true" />
 
-      <div className={`${s.sheet} ${sheet ? s.sheetOpen : ""}`} aria-hidden={!sheet}>
+      <div ref={sheetRef} className={`${s.sheet} ${sheet ? s.sheetOpen : ""}`} aria-hidden={!sheet}>
         <div className={s.sheetInner}>
           {(Object.keys(panels) as MenuId[]).flatMap((id) => panels[id]).map((g) => (
             <details key={g.title} className={s.sheetGroup}>

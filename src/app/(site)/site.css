@@ -39,6 +39,7 @@ body {
   --f-mono: var(--font-body), "Segoe UI", system-ui, sans-serif;   /* figures: the body face, tabular digits (below) */
   --f-arabic: var(--font-arabic), "Segoe UI", Tahoma, sans-serif;
   font: 400 16px/1.6 var(--f-body);
+  overflow-x: clip;   /* safety net: nothing inside the page can make it scroll sideways */
 }
 img, svg, video, canvas { display: block; max-width: 100%; }
 /* Even-width digits wherever figures are set (numbers, amounts, document numbers). */

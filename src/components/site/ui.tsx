@@ -137,13 +137,13 @@ export function Faq({ items }: { items: FaqItem[] }) {
   );
 }
 
-export function Quote({ quote, name, company, original }: { quote: string; name: string; company: string; original?: string }) {
+export function Quote({ quote, name, role, company, original }: { quote: string; name: string; role?: string; company: string; original?: string }) {
   const { t } = content(getLocale());
   return (
     <figure className={s.quote}>
       <blockquote>“{quote}”</blockquote>
       {original && <QuoteOriginal label={t.quoteOriginal} text={original} />}
-      <figcaption><b>{name}</b> · <bdi>{company}</bdi></figcaption>
+      <figcaption>{name ? <b>{name}</b> : role} · <bdi>{company}</bdi></figcaption>
     </figure>
   );
 }

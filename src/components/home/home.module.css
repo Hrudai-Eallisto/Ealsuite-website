@@ -198,7 +198,7 @@
 /* Calendar runs full width under its heading, so the month and time slots fit side by side. */
 .book { display: grid; gap: 28px; }
 .book .head { margin: 0 auto; text-align: center; justify-items: center; }
-.calBox { background: #fff; border: 1px solid var(--c-line); border-radius: 8px; height: 640px; overflow: hidden; padding: 6px; }
+.calBox { background: #fff; border: 1px solid var(--c-line); border-radius: 8px; min-height: 640px; overflow: hidden; padding: 6px; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 980px) {
@@ -215,7 +215,7 @@
   .invPaper { padding: 18px; }
   .invMeta { grid-template-columns: minmax(0, 1fr); }
   .invTotals { min-width: 0; justify-self: stretch; }
-  .calBox { height: 900px; }
+  .calBox { min-height: 900px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .marqueeTrack { animation: none; }

@@ -98,7 +98,7 @@ function solutionPages(locale: Locale): SolutionPage[] {
     const ar = arSolutions.find((p) => p.slug === en.slug);
     if (!ar) throw new Error(`Missing Arabic solution page ${en.slug}`);
     const { seo, ...rest } = ar;
-    const testimonials = en.testimonials?.map((q) => ({ ...translateQuote(q), name: quoteLabels.role[q.name] ?? q.name }));
+    const testimonials = en.testimonials?.map((q) => ({ ...translateQuote(q), name: quoteLabels.role[q.name] ?? q.name, role: q.role && (quoteLabels.role[q.role] ?? q.role) }));
     return { ...en, ...rest, slug: en.slug, seo: localizeSeo(en.seo, "ar", seo), testimonials };
   });
 }

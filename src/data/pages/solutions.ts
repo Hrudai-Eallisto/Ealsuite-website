@@ -8,7 +8,8 @@ const sizeTestimonials: NonNullable<SolutionPage["testimonials"]> = [
   {
     quote:
       "Thanks to EalSuite, who helps us to deliver and win customers without sending engineers on site. The Project Feature enables us to provide enterprise-level management, a huge differentiator to win more business",
-    name: "Managing Director",
+    name: "",
+    role: "Managing Director",
     company: "Let's Talk Corporate Service",
   },
   {
@@ -139,8 +140,8 @@ export const solutionPages: SolutionPage[] = [
       { title: "Outgrowing your tools", text: "Tools that work today may not scale with you." },
     ],
     capabilities: [
-      { title: "Cost-effective from day one", text: "Core finance, HR and inventory at a lower cost.", crop: "cashCards" },
-      { title: "Rapid deployment", text: "Go live quickly with minimal disruption.", crop: "sidebar" },
+      { title: "Cost-effective from day one", text: "Core finance, HR and inventory at a lower cost." },
+      { title: "Rapid deployment", text: "Go live quickly with minimal disruption." },
       { title: "One platform", text: "Inventory, sales and accounting in one place, with less manual work.", crop: "salesPurchases" },
       { title: "Real-time data", text: "Accurate, current figures for timely decisions.", crop: "dashboard" },
       { title: "Automated finance", text: "Automated financial processes for cash flow, budgets and compliance.", crop: "cashFlow" },
@@ -288,7 +289,7 @@ export const solutionPages: SolutionPage[] = [
       { title: "Project resourcing", text: "Allocating people and resources across projects is difficult." },
     ],
     capabilities: [
-      { title: "Customizable workflows and reports", text: "Fit workflows, reports and screens to the way you work.", crop: "sidebar" },
+      { title: "Customizable workflows and reports", text: "Fit workflows, reports and screens to the way you work." },
       { title: "Better decisions", text: "Centralized data for standard processes and KPI tracking.", crop: "dashboard" },
       { title: "Simpler compliance", text: "Automated tracking and reporting cut manual effort and errors." },
       { title: "Financial tracking", text: "Automated financial tracking and clearer cash flow.", crop: "cashFlow" },
@@ -438,8 +439,8 @@ export const solutionPages: SolutionPage[] = [
       { title: "Workforce productivity", text: "A larger workforce takes more effort to manage." },
     ],
     capabilities: [
-      { title: "Connected workflows", text: "Link finance, inventory and sales, and integrate your existing tools.", crop: "sidebar" },
-      { title: "Cross-department automation", text: "Automate work across departments and break down silos.", crop: "dashboard" },
+      { title: "Connected workflows", text: "Link finance, inventory and sales, and integrate your existing tools." },
+      { title: "Cross-department automation", text: "Automate work across departments and break down silos." },
       { title: "Financial automation", text: "Automated accounting, invoicing and reporting, with a clear view of cash flow.", crop: "cashFlow" },
       { title: "Real-time analytics", text: "Live reports and dashboards for faster decisions.", crop: "profitLoss" },
       { title: "Built-in CRM", text: "Manage customer engagement on the same platform.", crop: "leadKpis" },
@@ -583,12 +584,12 @@ export const solutionPages: SolutionPage[] = [
       { title: "Distributed teams", text: "Managing teams across locations needs better tools." },
     ],
     capabilities: [
-      { title: "Centralized operations", text: "Run every department from one system.", crop: "dashboard" },
-      { title: "Process automation", text: "Automate processes and give teams in every location live access to information.", crop: "sidebar" },
+      { title: "Centralized operations", text: "Run every department from one system.", crop: "sidebar" },
+      { title: "Process automation", text: "Automate processes and give teams in every location live access to information." },
       { title: "Enterprise analytics", text: "Real-time reporting to track performance and spot trends.", crop: "profitLoss" },
       { title: "Global collaboration", text: "Teams in different locations share information and coordinate in real time." },
       { title: "Multi-currency and regional compliance", text: "Multi-currency support, regional compliance options and one point of data access.", crop: "vat201" },
-      { title: "Complex finances", text: "Manage complex finances and stay compliant.", crop: "cashFlow" },
+      { title: "Complex finances", text: "Manage complex finances and stay compliant.", crop: "balanceSheet" },
     ],
     modules: ["Sales", "Purchase", "Inventory", "Accounting", "HRM", "Reports"],
     benefits: [
@@ -1177,7 +1178,7 @@ export const solutionPages: SolutionPage[] = [
       { title: "Resource management", text: "Plan labor, materials and machinery to avoid waste and shortages." },
       { title: "Accurate estimates", text: "Estimate on the same platform as costing and billing." },
       { title: "Procurement", text: "Control purchasing across every project.", crop: "purchaseOrder" },
-      { title: "Automated billing", text: "Bill clients automatically from project data.", crop: "pdcCheques" },
+      { title: "Automated billing", text: "Bill clients automatically from project data.", crop: "taxInvoice" },
     ],
     flow: [
       "Estimate the project",
@@ -1321,7 +1322,7 @@ export const solutionPages: SolutionPage[] = [
       { title: "Human error", text: "Manual follow-ups, invoicing and reporting introduce errors." },
     ],
     capabilities: [
-      { title: "Client data in one place", text: "Client data, financial activity and regulatory actions together.", crop: "balances" },
+      { title: "Client data in one place", text: "Client data, financial activity and regulatory actions together." },
       { title: "Integrated CRM", text: "Client needs, preferences and transaction history in one view.", crop: "topCustomers" },
       { title: "Accounting and tax", text: "Accounting, invoicing and tax, with continuous cash flow monitoring.", crop: "vat201" },
       { title: "Automated client billing", text: "Accurate invoices and real-time tracking of cash cycles.", crop: "taxInvoice" },

@@ -116,7 +116,8 @@ export const testimonials: Testimonial[] = [
   {
     // Quotes are verbatim from the customers; don't reword them.
     quote: "Thanks to EalSuite, who helps us to deliver and win customers without sending engineers on site. The Project Feature enables us to provide enterprise-level management, a huge differentiator to win more business.",
-    name: "Managing Director", role: "", company: "Let's Talk Corporate Service", logo: "/images/12.webp",
+    // No person is named for this quote: show the role and company only.
+    name: "", role: "Managing Director", company: "Let's Talk Corporate Service", logo: "/images/12.webp",
   },
   {
     quote: "I learned with EalSuite how to embrace success all the way. The product works flawlessly and the support is excellent. We’re getting a very good service from them.",
@@ -126,7 +127,7 @@ export const testimonials: Testimonial[] = [
 
 /** Key figures, as published on the original ealsuite.com home page. Update them here. */
 export const metrics = [
-  { value: "1.5M+", label: "E-invoices processed" },
+  { value: "1.5M+", label: "Invoices issued" },
   { value: "2,860+", label: "Projects managed" },
   { value: "4.4K+", label: "Employees onboarded" },
   { value: "834", label: "Total users" },

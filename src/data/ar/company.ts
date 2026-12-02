@@ -7,7 +7,7 @@ import type { SeoText } from "../pages/types";
 export const aboutContent: AboutContent = {
   "hero": {
     "eyebrow": "عن EalSuite",
-    "title": "برنامج ERP سحابي طُوِّر في الإمارات",
+    "title": "برنامج ERP سحابي مصمَّم للإمارات",
     "lead": "يجمع EalSuite المحاسبة والمشاريع والمخزون والموارد البشرية في نظام سحابي واحد للشركات في الإمارات."
   },
   "story": [

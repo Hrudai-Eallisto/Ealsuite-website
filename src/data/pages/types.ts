@@ -37,7 +37,7 @@ export type SolutionPage = {
   benefits: (Item & { value?: string })[];
   faqs: Faq[];
   /** Verbatim customer quotes from the old page, if any. */
-  testimonials?: { quote: string; name: string; company: string; /** Verbatim English, when `quote` is a translation. */ original?: string }[];
+  testimonials?: { quote: string; name: string; role?: string; company: string; /** Verbatim English, when `quote` is a translation. */ original?: string }[];
 };
 
 export type FeatureModule = {

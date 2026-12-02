@@ -62,15 +62,28 @@ void main() {
 export default function RibbonCanvas() {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
+    // Phones, tablets and low-end machines keep the server-rendered still frame: the shader loop costs 0.6-1.6 s of
+    // main-thread time on a mid-range phone (Lighthouse, Dec 2026), which delays the first tap.
+    const nav = navigator as Navigator & { connection?: { saveData?: boolean } };
+    if (matchMedia("(pointer: coarse)").matches || (nav.hardwareConcurrency || 8) <= 4 || nav.connection?.saveData) return;
+    let stop = () => {};
+    // Start once the page has settled, so the ribbon never competes with hydration and first input.
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1200));
+    const cic = window.cancelIdleCallback ?? window.clearTimeout;
+    const idle = ric(() => { stop = start(); }, { timeout: 2500 });
+    return () => { cic(idle); stop(); };
+  }, []);
+
+  const start = (): (() => void) => {
     const cv = ref.current;
     const gl = cv?.getContext("webgl", { antialias: false, alpha: false, powerPreference: "low-power" });
-    if (!cv || !gl) return;   // no WebGL: the server-rendered still frame stays
+    if (!cv || !gl) return () => {};   // no WebGL: the server-rendered still frame stays
     const sh = (type: number, src: string) => { const s = gl.createShader(type)!; gl.shaderSource(s, src); gl.compileShader(s); return s; };
     const prog = gl.createProgram()!;
     gl.attachShader(prog, sh(gl.VERTEX_SHADER, VERT));
     gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FRAG));
     gl.linkProgram(prog);
-    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { console.warn("RibbonCanvas:", gl.getProgramInfoLog(prog), gl.getShaderInfoLog(gl.getAttachedShaders(prog)![1])); return; }
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { console.warn("RibbonCanvas:", gl.getProgramInfoLog(prog), gl.getShaderInfoLog(gl.getAttachedShaders(prog)![1])); return () => {}; }
     gl.useProgram(prog);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
@@ -105,10 +118,13 @@ export default function RibbonCanvas() {
     addEventListener("pointermove", onMove, { passive: true });
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const t0 = performance.now();
-    let raf = 0, first = true;
-    const draw = () => {
-      m.x += (m.tx - m.x) * 0.04; m.y += (m.ty - m.y) * 0.04;
-      sc += (window.scrollY / innerHeight - sc) * 0.08;
+    let raf = 0, first = true, last = 0;
+    // About 30 frames a second: the ribbon moves slowly, so this halves the GPU and main-thread work without visible change.
+    const draw = (now = performance.now()) => {
+      if (!first && now - last < 32) { raf = requestAnimationFrame(draw); return; }
+      last = now;
+      m.x += (m.tx - m.x) * 0.08; m.y += (m.ty - m.y) * 0.08;
+      sc += (window.scrollY / innerHeight - sc) * 0.16;
       gl.uniform1f(uTime, reduce ? WAVE_T0 : WAVE_T0 + (performance.now() - t0) / 1000);
       gl.uniform1f(uScroll, sc);
       gl.uniform2f(uMouse, m.x, m.y);
@@ -125,6 +141,6 @@ export default function RibbonCanvas() {
       removeEventListener("pointermove", onMove);
       document.removeEventListener("visibilitychange", onVis);
     };
-  }, []);
+  };
   return <canvas ref={ref} style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />;
 }

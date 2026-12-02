@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 
 // cal.com inline booking calendar (same embed code the WordPress pages used).
 declare global {
@@ -31,8 +31,21 @@ function loadCal() {
 // The site uses plain <a> links (full page loads), so this mounts once per page load.
 // Don't switch the site to next/link without re-testing: cal.com's embed renders wrongly
 // when it is initialised a second time in the same page session.
-export default function CalEmbed() {
+//
+// `lazy`: wait until the calendar is about a screen away before loading cal.com (its embed pulls ~1.8 MB, ~90 requests
+// and third-party cookies), for pages where the calendar sits far down, like the home page.
+export default function CalEmbed({ lazy = false }: { lazy?: boolean }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(!lazy);
   useEffect(() => {
+    if (near || !box.current) return;
+    if (!("IntersectionObserver" in window)) { setNear(true); return; }
+    const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { setNear(true); io.disconnect(); } }, { rootMargin: "1000px 0px" });
+    io.observe(box.current);
+    return () => io.disconnect();
+  }, [near]);
+  useEffect(() => {
+    if (!near) return;
     loadCal();
     const Cal = window.Cal;
     Cal("init", "enquiry", { origin: "https://cal.com" });
@@ -50,6 +63,7 @@ export default function CalEmbed() {
     const toConfirmation = () => { if (sent) return; sent = true; window.location.assign(confirmation); };
     Cal.ns.enquiry("on", { action: "bookingSuccessfulV2", callback: toConfirmation });
     Cal.ns.enquiry("on", { action: "bookingSuccessful", callback: toConfirmation });
-  }, []);
-  return <div style={{ width: "100%", height: "100%", overflow: "scroll" }} id="my-cal-inline"></div>;
+  }, [near]);
+  // cal.com sizes its iframe to the calendar's content, so the box grows with it: no inner scroll area.
+  return <div ref={box} style={{ width: "100%" }} id="my-cal-inline"></div>;
 }

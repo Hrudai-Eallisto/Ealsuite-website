@@ -258,7 +258,7 @@ export const offices: { city: string; country: string; name: string; address: st
 export const metrics: { value: string; label: string }[] = [
   {
     "value": "1.5M+",
-    "label": "فاتورة إلكترونية معالَجة"
+    "label": "فاتورة صادرة"
   },
   {
     "value": "2,860+",

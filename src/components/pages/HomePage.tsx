@@ -194,9 +194,9 @@ export default function HomePage({ locale }: { locale: Locale }) {
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={q.logo} alt="" width={48} height={48} loading="lazy" />
                     ) : (
-                      <span className={s.initials} aria-hidden="true">{q.name.split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
+                      <span className={s.initials} aria-hidden="true">{(q.name || q.company).split(" ").map((w) => w[0]).slice(0, 2).join("")}</span>
                     )}
-                    <span><b>{q.name}</b>{q.role ? `${locale === "ar" ? "،" : ","} ${q.role}` : ""}<br /><bdi>{q.company}</bdi></span>
+                    <span>{q.name ? <><b>{q.name}</b>{q.role ? `${locale === "ar" ? "،" : ","} ${q.role}` : ""}</> : q.role}<br /><bdi>{q.company}</bdi></span>
                   </figcaption>
                 </figure>
               ))}
@@ -222,7 +222,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
               <h2 className={s.h2}>{h.book.title}</h2>
               <p className={s.lead}>{h.book.lead}</p>
             </div>
-            <div className={s.calBox}><CalEmbed /></div>
+            <div className={s.calBox}><CalEmbed lazy /></div>
           </div>
         </section>
       </main>

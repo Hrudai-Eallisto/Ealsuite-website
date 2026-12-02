@@ -31,6 +31,7 @@ npm start          # serves ./out like the live server does
 | Fonts | `public/fonts/` (Raleway and Open Sans, self-hosted) |
 | Server rules (redirects, caching, security headers) | `public/.htaccess` |
 | Sitemap / robots.txt | `src/app/sitemap.ts`, `src/app/robots.ts` |
+| Vercel preview (ealsuiteweb.vercel.app) | `vercel.json` sends `X-Robots-Tag: noindex` so the preview never appears in search; the production server ignores this file |
 
 Internal links are plain `<a href="/about/">` links (a full page load, as on the WordPress site). That's
 on purpose: the cal.com booking calendar breaks when a page is swapped in client-side, so don't switch to
