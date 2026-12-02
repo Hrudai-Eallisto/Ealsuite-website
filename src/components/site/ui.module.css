@@ -24,14 +24,12 @@
 .btnSecondary:hover { border-color: var(--c-soft); }
 
 /* ---------- hero ---------- */
-.hero { padding: calc(104px + env(safe-area-inset-top, 0px)) 0 clamp(20px, 2.6vw, 32px); background: transparent; }
+.hero { padding: calc(104px + env(safe-area-inset-top, 0px)) 0 clamp(20px, 2.6vw, 32px); background: #fff; }
 .heroSplit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 620px); gap: clamp(28px, 4vw, 56px); align-items: center; }
 .heroVisual { max-width: 620px; }
 .heroCenter { display: grid; justify-items: center; text-align: center; }
 .heroCenter .heroCopy { justify-items: center; max-width: 780px; }
-.heroCopy { display: grid; gap: 16px; justify-items: start; position: relative; isolation: isolate; }
-/* A soft paper clearing behind the hero text, so the ribbon never runs under words (it stays visible around it). */
-.heroCopy::before { content: ""; position: absolute; inset: -8px -16px; z-index: -1; border-radius: 24px; background: rgba(251, 249, 246, .92); box-shadow: 0 0 40px 32px rgba(251, 249, 246, .92); pointer-events: none; }
+.heroCopy { display: grid; gap: 16px; justify-items: start; }
 .heroLead { font-size: clamp(1.05rem, 1.3vw, 1.18rem); line-height: 1.6; color: var(--c-muted); max-width: 54ch; }
 .heroCopy .buttons { margin-top: 6px; }
 .heroVisual { position: relative; }
@@ -301,11 +299,6 @@
 .teamPhoto { aspect-ratio: 1; margin-bottom: 8px; }
 .team .teamPhoto img { margin: 0; border-radius: 0; aspect-ratio: auto; background: none; }
 .aboutMap { margin-top: 12px; max-width: 520px; }
-/* The full-page ribbon shows through only faintly behind text sections: at 90 %+ cover, grey and orange text keep
-   4.5:1 contrast even over the darkest band. The ribbon shows at full strength in the hero, around the text. */
-:global(html[data-bg]) .white { background-color: rgba(251, 249, 246, .9); }
-:global(html[data-bg]) .alt { background-color: rgba(250, 248, 246, .92); }
-:global(html[data-bg]) .peach, :global(html[data-bg]) .cta { background-color: rgba(255, 239, 228, .92); }
 
 /* Arabic (RTL) pages */
 :global(.site[dir="rtl"]) .flow li:not(:last-child)::after { content: "←"; }

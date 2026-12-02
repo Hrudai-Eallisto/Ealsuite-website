@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { Readex_Pro } from "next/font/google";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
-import PageBackground from "@/components/site/PageBackground";
 import { content } from "@/i18n/content";
 import { dir, htmlLang, localePath, type Locale } from "@/i18n/locales";
 import type { Panels } from "@/components/site/Header";
@@ -39,7 +38,6 @@ export default function SiteShell({ children, locale = "en" }: { children: React
   };
   return (
     <div className={`site ${body.variable} ${arabic.variable}`} lang={htmlLang(locale)} dir={dir(locale)}>
-      <PageBackground />
       <a className="skip-link" href="#main">{t.skip}</a>
       <Header locale={locale} panels={panels} t={n} />
       {children}

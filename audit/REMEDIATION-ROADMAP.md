@@ -115,3 +115,11 @@ About H1 "built for the UAE"; P1-8 limited to fixing screenshot mismatches (long
 | `/contact/` | 96 → 98 | 168 → 23 ms | 1.8 → 0.8 s | — (one outlier run at 74 was re-run twice: 98, 98) |
 
 Mobile LCP on screenshot-led pages (features, manufacturing, home: 6.3–6.9 s on this uncompressed local server) is unchanged — that is P2-4/P2-5.
+
+## Status update — ribbon background removed (2 December 2026)
+
+At the owner's request the full-page "Bold wave" ribbon background was removed (`PageBackground.tsx`, `RibbonCanvas.tsx`, `wave.ts`
+deleted; `html[data-bg]` and all translucency overrides removed; heroes and sections use solid white / `--c-alt` / `--c-peach`).
+This supersedes the P0-2 legibility workaround (hero "paper clearing", 90 % section cover) and the P1-5 ribbon throttling.
+Verification on the production build: axe **0 violations on 24 scans** (12 pages × desktop/mobile), no horizontal overflow, no page errors
+(`evidence/no-background/`). Contrast "needs review" items fell from 1,757 (audit) to 826 (remaining ones are text over gradients and screenshots).

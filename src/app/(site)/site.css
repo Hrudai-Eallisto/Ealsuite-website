@@ -72,9 +72,3 @@ p { margin: 0; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
-
-/* Bold wave page background: a fixed layer behind all page content. */
-.page-bg { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-/* The static first frame (in the HTML) gives way to the live canvas once it has drawn the same frame. */
-.page-bg[data-live] .page-bg-still { display: none; }
-html[data-bg] .site > main, html[data-bg] .site > footer { position: relative; z-index: 1; }

@@ -25,15 +25,13 @@
 .textLink:hover { text-decoration: underline; }
 
 /* ---------- hero ---------- */
-.hero { position: relative; overflow-x: clip; padding: calc(104px + env(safe-area-inset-top, 0px)) 0 clamp(24px, 3vw, 40px); background: transparent; }
+.hero { position: relative; overflow-x: clip; padding: calc(104px + env(safe-area-inset-top, 0px)) 0 clamp(24px, 3vw, 40px); background: #fff; }
 .hero > .wrap { position: relative; z-index: 1; }
 /* Blender logo loop, rendered with a transparent background: no blend modes or masks needed. */
 .heroLoop { position: absolute; z-index: 0; top: 14px; inset-inline-end: max(0px, calc((100vw - 1440px) / 2)); width: min(42vw, 588px); aspect-ratio: 4 / 3; pointer-events: none; }
 .heroLoop video, .heroLoop img { width: 100%; height: 100%; object-fit: cover; display: block; }
 @media (max-width: 899px) { .heroLoop { display: none; } }
-.heroCopy { display: grid; gap: 12px; justify-items: start; text-align: start; max-width: 760px; position: relative; isolation: isolate; }
-/* A soft paper clearing behind the hero text, so the ribbon never runs under words (it stays visible around it). */
-.heroCopy::before { content: ""; position: absolute; inset: -8px -16px; z-index: -1; border-radius: 24px; background: rgba(251, 249, 246, .92); box-shadow: 0 0 40px 32px rgba(251, 249, 246, .92); pointer-events: none; }
+.heroCopy { display: grid; gap: 12px; justify-items: start; text-align: start; max-width: 760px; }
 .heroTitle { font-size: clamp(2.3rem, 4.4vw, 3.6rem); font-weight: 700; line-height: 1.04; letter-spacing: -.02em; }
 .heroLead { font-size: clamp(1.05rem, 1.4vw, 1.2rem); line-height: 1.55; color: var(--c-muted); max-width: 56ch; }
 .heroCtas { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 10px; margin-top: 2px; }
@@ -65,7 +63,7 @@
 
 /* ---------- logos ---------- */
 .logos { padding-bottom: clamp(20px, 3vw, 32px); display: grid; gap: 14px; }
-.logosTitle { justify-self: center; text-align: center; font-size: 14px; color: var(--c-muted); padding: 4px 16px; border-radius: 999px; background: rgba(251, 249, 246, .94); }
+.logosTitle { text-align: center; font-size: 14px; color: var(--c-muted); padding: 0 20px; }
 .marquee { display: flex; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
 .marqueeTrack { list-style: none; margin: 0; padding: 0; display: flex; gap: 48px; padding-inline-end: 48px; flex: none; animation: marquee 50s linear infinite; }
 .marquee:hover .marqueeTrack { animation-play-state: paused; }
@@ -300,10 +298,6 @@
 }
 @media (max-width: 560px) {
 }
-/* The full-page ribbon shows through only faintly behind text sections (90 %+ cover keeps 4.5:1 text contrast). */
-:global(html[data-bg]) .section { background-color: rgba(251, 249, 246, .9); }
-:global(html[data-bg]) .alt { background-color: rgba(250, 248, 246, .92); }
-:global(html[data-bg]) .bookSection { background-color: rgba(255, 239, 228, .92); }
 
 /* Arabic (RTL) pages */
 :global(.site[dir="rtl"]) .storyTimer { transform-origin: right; }

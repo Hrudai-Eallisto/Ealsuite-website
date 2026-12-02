@@ -10,8 +10,7 @@ export const viewport: Viewport = { width: "device-width", initialScale: 1, them
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     // suppressHydrationWarning: the boot script sets data-intro (and lang/dir on Arabic pages) before React hydrates.
-    // data-bg: the Bold wave page background is on (sections above it go translucent).
-    <html lang="en-US" prefix="og: https://ogp.me/ns#" data-bg="wave" suppressHydrationWarning>
+    <html lang="en-US" prefix="og: https://ogp.me/ns#" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: introBoot }} />
         <link rel="icon" href="/favicon.ico" sizes="any" />

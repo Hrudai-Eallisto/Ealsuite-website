@@ -30,7 +30,6 @@
   .top { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-:global(html[data-bg]) .footer { background-color: rgba(250, 248, 246, .94); }
 
 .phone { font-size: 14px; color: var(--c-muted); }
 .phone a { color: var(--c-ink); font-weight: 600; text-decoration: none; }
