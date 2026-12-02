@@ -874,11 +874,12 @@ export const solutionPages: SolutionPage[] = [
       { title: "Cost and tax tracking", text: "Tracking costs, expenses and UAE tax takes manual effort." },
     ],
     capabilities: [
-      { title: "Production scheduling", text: "Monitor production schedules with real-time data.", crop: "dashboard" },
+      { title: "Bills of materials", text: "Set the raw materials, quantities and expenses for each finished product, with a cost ratio for dividing manufacturing cost." },
+      { title: "Manufacturing orders", text: "Start each order from a bill of materials and follow it from In-Process to Completed, with scrap and shared expenses recorded against it." },
       { title: "Inventory control", text: "Monitor materials and stock, with automatic reorder points.", crop: "stockAlert" },
       { title: "Procurement and orders", text: "Plan production around customer orders, from raw materials to finished goods.", crop: "purchaseOrder" },
       { title: "Cost and expense tracking", text: "Costs, expenses and invoicing in one place.", crop: "profitLoss" },
-      { title: "UAE tax compliance", text: "Built-in compliance with UAE tax rules." },
+      { title: "UAE VAT", text: "Tax invoices with your TRN and VAT on every line, and the figures for your VAT return.", crop: "vat201" },
     ],
     flow: [
       "Receive the customer order",

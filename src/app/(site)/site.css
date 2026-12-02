@@ -7,15 +7,15 @@
   --c-ink: #0b0b0c;
   --c-charcoal: #313131;
   --c-muted: #5e5e5e;
-  --c-soft: #8a8580;
+  --c-soft: #6e6a65;        /* secondary text: 4.5:1+ on white, alt and peach */
   --c-line: #ebe5df;
-  --c-orange: #e4740a;
-  --c-orange-dark: #c25f05;
+  --c-orange: #e4740a;       /* accents, borders, large figures only: 3.1:1 on white, too light for small text */
+  --c-orange-dark: #ad5305;  /* orange text at any size: 4.6:1+ on white and peach */
   --c-peach: #ffefe4;
   --c-teal: #0ea09e;
   --c-teal-light: #5fd4d1;
-  --c-green: #48a09e;        /* the logo teal-green: primary buttons */
-  --c-green-dark: #3a8886;
+  --c-green: #357876;        /* primary buttons: the logo teal-green (#48a09e) darkened so white text reaches 5.1:1 */
+  --c-green-dark: #2f6b69;   /* button hover: 6.1:1 */
   --c-alt: #faf8f6;
 
   --w-page: 1200px;
@@ -50,7 +50,7 @@ p { margin: 0; }
 :focus-visible { outline: 2px solid var(--c-orange); outline-offset: 3px; }
 ::selection { background: var(--c-peach); color: var(--c-ink); }
 
-.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--c-orange); color: #fff; padding: 10px 14px; border-radius: 8px; text-decoration: none; }
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--c-orange-dark); color: #fff; padding: 10px 14px; border-radius: 8px; text-decoration: none; }
 .skip-link:focus { top: 12px; }
 
 /* Arabic pages: Arabic typeface first (it carries Latin too), natural letter spacing

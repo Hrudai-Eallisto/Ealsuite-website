@@ -1,7 +1,9 @@
 /* "Why EalSuite?" page. Uses the tokens from site.css. */
 .wrap { max-width: var(--w-page); margin: 0 auto; padding-inline: var(--gutter); }
 .section { padding: clamp(28px, 3.4vw, 48px) 0; position: relative; }
-.alt { background: rgba(250, 248, 246, .78); }
+/* 90 %+ cover over the page ribbon keeps grey and orange text at 4.5:1. */
+:global(html[data-bg]) .section, :global(html[data-bg]) .numbers { background-color: rgba(251, 249, 246, .9); }
+.alt, :global(html[data-bg]) .alt { background-color: rgba(250, 248, 246, .92); }
 .head { display: grid; gap: 10px; max-width: 720px; margin-bottom: clamp(28px, 4vw, 44px); }
 .h2 { font: 700 clamp(1.8rem, 3.2vw, 2.6rem)/1.12 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
 .lead { font-size: 1.08rem; line-height: 1.65; color: var(--c-muted); max-width: 60ch; }

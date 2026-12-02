@@ -51,7 +51,7 @@ export const industries: (Link & { flow: string[] })[] = [
   { label: "Financial services", href: "/erp-for-financial-services-uae/", note: "Audit trails and approvals", flow: ["Request", "Approval", "Posting", "Audit log"] },
   { label: "Retail", href: "/erp-for-retail-uae/", note: "Counter sales, stock and VAT", flow: ["Purchase", "Stock", "Retail invoice", "VAT return"] },
   { label: "SaaS & subscription", href: "/saas-subscription-erp-uae/", note: "Recurring billing", flow: ["Plan", "Subscription", "Invoice", "Renewal"] },
-  { label: "Real estate", href: "/real-estate/", note: "Units, leases and rent", flow: ["Unit", "Lease", "Rent roll", "Collection"] },
+  { label: "Real estate", href: "/real-estate/", note: "Projects, accounts and VAT", flow: ["Project", "Costs", "Invoice", "VAT return"] },
 ];
 
 /** Modules, linking to their sections on the Features page. */

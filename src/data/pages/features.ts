@@ -142,6 +142,18 @@ export const featureModules: FeatureModule[] = [
     docs: "inventory/overview",
   },
   {
+    id: "manufacturing",
+    name: "Manufacturing",
+    summary: "Turn raw materials into finished goods with bills of materials and manufacturing orders.",
+    features: [
+      { title: "Bills of materials", text: "Set the raw materials, quantities and expenses for each finished product, with a cost ratio for dividing manufacturing cost." },
+      { title: "Manufacturing orders", text: "Start an order from a bill of materials; raw material quantities follow its ratios, and each order is In-Process, Completed or Cancelled." },
+      { title: "Scrap", text: "Record scrap materials and their value against manufacturing orders." },
+      { title: "Shared expenses", text: "Spread one expense, such as an electricity bill, across several manufacturing orders at once." },
+    ],
+    docs: "manufacturing",
+  },
+  {
     id: "accounting",
     name: "Accounting & Finance",
     summary: "Every transaction, payment and invoice in one ledger.",
