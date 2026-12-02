@@ -26,7 +26,7 @@ export function BilingualInvoice({ label = "Invoice language", start = "en" }: {
         <div className={s.invHead}>
           <span className={s.invTitle}>{t.title}</span>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/Ealsuit-Logo.webp" alt="" width={92} height={24} />
+          <img src="/images/Ealsuit-Logo-248.webp" alt="" width={92} height={24} />
         </div>
         <dl className={s.invMeta}>
           <div><dt>{t.no}</dt><dd>INV-2026-04812</dd></div>

@@ -1,0 +1,145 @@
+{
+ "tabs /": {
+  "afterArrow": {
+   "focusedIndex": 1,
+   "selectedIndex": 1,
+   "tabStops": 1
+  },
+  "afterEnd": {
+   "selectedIndex": 5,
+   "of": 6,
+   "panelLabelledBySelected": true,
+   "controls": true
+  }
+ },
+ "tabs /ar/": {
+  "afterArrow": {
+   "focusedIndex": 1,
+   "selectedIndex": 1,
+   "tabStops": 1
+  },
+  "afterEnd": {
+   "selectedIndex": 5,
+   "of": 6,
+   "panelLabelledBySelected": true,
+   "controls": true
+  }
+ },
+ "legal": {
+  "/terms-of-service/": {
+   "headings": {
+    "H1": 1,
+    "H2": 29
+   },
+   "wpClasses": 0,
+   "inlineStyles": 0,
+   "emptyLinks": 0
+  },
+  "/ar/terms-of-service/": {
+   "headings": {
+    "H1": 1,
+    "H2": 29
+   },
+   "wpClasses": 0,
+   "inlineStyles": 0,
+   "emptyLinks": 0
+  },
+  "/privacy-policy/": {
+   "headings": {
+    "H1": 1
+   },
+   "wpClasses": 0,
+   "inlineStyles": 0,
+   "emptyLinks": 0
+  }
+ },
+ "images": {
+  "mobile 390 @2x": {
+   "heroScreenshot": {
+    "src": "dashboard-960.webp",
+    "fetchpriority": "high",
+    "natural": 389,
+    "rendered": 348
+   },
+   "headerLogo": "intro-logo-end-192.webp",
+   "teamPhotos": [
+    "waseem.webp",
+    "varun.webp",
+    "sanjay.webp"
+   ]
+  },
+  "desktop 1440 @1x": {
+   "heroScreenshot": {
+    "src": "dashboard-960.webp",
+    "fetchpriority": "high",
+    "natural": 620,
+    "rendered": 588
+   },
+   "headerLogo": "intro-logo-end-192.webp",
+   "teamPhotos": [
+    "waseem-560.webp",
+    "1-560.webp",
+    "ealuite-team-560.webp"
+   ]
+  },
+  "desktop 1440 @2x": {
+   "heroScreenshot": {
+    "src": "dashboard.webp",
+    "fetchpriority": "high",
+    "natural": 619,
+    "rendered": 588
+   },
+   "headerLogo": "intro-logo-end-192.webp",
+   "teamPhotos": [
+    "waseem-560.webp",
+    "1-560.webp",
+    "ealuite-team-560.webp"
+   ]
+  }
+ },
+ "tourPosterPreload": [
+  "/media/demos/intro-tour.jpg high",
+  "/media/intro-logo-end-192.webp null",
+  "null null"
+ ],
+ "seo": {
+  "arHomeRawHtml": "<html lang=\"ar\" dir=\"rtl\" prefix=\"og: https://ogp.me/ns#\">",
+  "enHomeRawHtml": "<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">",
+  "breadcrumbsManufacturing": 1,
+  "breadcrumbsArSmes": 1,
+  "arLongPostTitle": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد",
+  "enPostTitle": "How to choose an ERP for a growing UAE business | EalSuite"
+ },
+ "productsMenu": [
+  "Sales",
+  "Purchase",
+  "Inventory",
+  "Manufacturing",
+  "Accounting",
+  "Projects",
+  "HR & payroll",
+  "Leads",
+  "Reports",
+  "API & integrations",
+  "All features",
+  "Product tour"
+ ],
+ "styles": {
+  "textLinkColor": "rgb(53, 120, 118)",
+  "bookDemoHeights": [
+   40,
+   46
+  ],
+  "h2Sizes": [
+   "41.6px"
+  ],
+  "rootTokens": {
+   "fsH2": "clamp(1.8rem, 3.2vw, 2.6rem)",
+   "action": "#357876"
+  }
+ },
+ "homeH2Sizes": [
+  "41.6px",
+  "25.6px"
+ ]
+}

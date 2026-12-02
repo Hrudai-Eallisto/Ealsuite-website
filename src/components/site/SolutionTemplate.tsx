@@ -3,7 +3,7 @@ import Seo from "@/components/Seo";
 import InPageNav from "@/components/site/InPageNav";
 import { Cards, Chips, CtaBand, Faq, FeatureRows, Flow, Head, PageHero, Quote, Section } from "@/components/site/ui";
 import { content } from "@/i18n/content";
-import type { Locale } from "@/i18n/locales";
+import { SITE_URL, type Locale } from "@/i18n/locales";
 import { setLocale } from "@/i18n/server";
 import s from "./ui.module.css";
 
@@ -30,9 +30,19 @@ export default function SolutionTemplate({ slug, locale = "en" }: { slug: string
     { id: "modules", label: sec.modules },
     ...(page.faqs.length ? [{ id: "faq", label: sec.faq }] : []),
   ];
+  // Breadcrumb structured data matching the visible trail (the middle level has no page of its own, so it is left out).
+  const breadcrumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: t.home, item: SITE_URL + L("/") },
+      { "@type": "ListItem", position: 2, name: page.hero.title, item: SITE_URL + here },
+    ],
+  };
   return (
     <>
       <Seo {...page.seo} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
       <main id="main">
         <PageHero
           crumbs={[{ label: t.home, href: L("/") }, { label: isIndustry ? t.solution.industries : t.solution.businessSize }, { label: name }]}

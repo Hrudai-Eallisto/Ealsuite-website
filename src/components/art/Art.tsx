@@ -148,7 +148,7 @@ export function IsoMap({ labels = ["Warehouse", "Office", "Shop", "Delivery"], a
       {/* The EalSuite mark standing on the office roof, gently rising and settling. It sits over the drawing as its own
           GPU layer (placed in the drawing's viewBox units) so the motion is sub-pixel smooth, not snapped to whole pixels. */}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className={s.logoFloat} src="/media/intro-logo-end.webp" alt="" aria-hidden="true" width={60} height={60}
+      <img className={s.logoFloat} src="/media/intro-logo-end-192.webp" alt="" aria-hidden="true" width={60} height={60}
         style={{ left: `${((lx - 30 + 470) / 940) * 100}%`, top: `${((ly - 38 + 80) / 570) * 100}%`, width: `${(60 / 940) * 100}%` }} />
     </div>
   );
@@ -204,11 +204,11 @@ export function Drafted({ label, side, children }: { label: string; side?: strin
 
 /* ---------- Duotone photography ---------- */
 /** A photo toned in charcoal and peach so it sits inside the palette. */
-export function Duotone({ src, alt = "", className = "" }: { src: string; alt?: string; className?: string }) {
+export function Duotone({ src, alt = "", className = "", srcSet, sizes }: { src: string; alt?: string; className?: string; srcSet?: string; sizes?: string }) {
   return (
     <figure className={`${s.duo} ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} alt={alt} loading="lazy" decoding="async" />
+      <img src={src} srcSet={srcSet} sizes={sizes} alt={alt} loading="lazy" decoding="async" />
     </figure>
   );
 }

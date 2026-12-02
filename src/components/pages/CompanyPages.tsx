@@ -1,4 +1,5 @@
 // About, Contact, Support, Confirmation and Product tour pages, in English or Arabic.
+import { preload } from "react-dom";
 import Seo from "@/components/Seo";
 import CalEmbed from "@/components/CalEmbed";
 import { Cards, CtaBand, Head, PageHero, Section } from "@/components/site/ui";
@@ -55,7 +56,7 @@ export function AboutPage({ locale }: { locale: Locale }) {
           <ul className={s.team}>
             {c.team.map((m) => (
               <li key={m.name}>
-                {m.image && <Duotone src={m.image} alt={m.name} className={s.teamPhoto} />}
+                {m.image && <Duotone src={m.image} srcSet={`${m.image.replace(/\.webp$/, "-560.webp")} 560w, ${m.image} 670w`} sizes="(max-width: 560px) calc(100vw - 40px), 280px" alt={m.name} className={s.teamPhoto} />}
                 <b>{m.name}</b>
                 <span className={s.teamRole}>{m.role}</span>
                 <p>{m.bio}</p>
@@ -228,6 +229,8 @@ export function TourPage({ locale }: { locale: Locale }) {
   const x = tt.text;
   const { videoText: vt, videos } = tt;
   const { overview, walkthrough, workflows } = videos;
+  // The overview video's poster is the largest thing on screen when the page opens: fetch it first.
+  preload(`/media/demos/${overview.id}.jpg`, { as: "image", fetchPriority: "high" });
   return (
     <>
       <Seo {...tt.seo} />

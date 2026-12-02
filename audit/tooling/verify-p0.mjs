@@ -9,7 +9,7 @@ const BASE = process.env.AUDIT_BASE ?? 'http://localhost:3000';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = process.env.AUDIT_OUT ? path.resolve(process.env.AUDIT_OUT) : path.join(ROOT, 'evidence', 'p0-verification');
 fs.mkdirSync(OUT, { recursive: true });
-const PAGES = ['/', '/features/', '/manufacturing-erp-uae/', '/real-estate/', '/product-tour/', '/contact/', '/about/', '/blog/', '/why-ealsuite/', '/ar/', '/ar/features/', '/ar/manufacturing-erp-uae/'];
+const PAGES = process.env.AUDIT_PAGES ? process.env.AUDIT_PAGES.split(',') : ['/', '/features/', '/manufacturing-erp-uae/', '/real-estate/', '/product-tour/', '/contact/', '/about/', '/blog/', '/why-ealsuite/', '/ar/', '/ar/features/', '/ar/manufacturing-erp-uae/'];
 const VPS = [{ name: 'desktop-1440', width: 1440, height: 900, mobile: false }, { name: 'mobile-390', width: 390, height: 844, mobile: true }];
 const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
 const slug = p => p === '/' ? 'home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '--');

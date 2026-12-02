@@ -156,9 +156,24 @@ export const products: Link[] = [
     "note": "المستودعات والدفعات والأرقام التسلسلية"
   },
   {
+    "label": "التصنيع",
+    "href": "/features/#manufacturing",
+    "note": "قوائم المواد وأوامر التصنيع"
+  },
+  {
     "label": "المحاسبة",
     "href": "/features/#accounting",
     "note": "دفاتر الأستاذ والبنوك والشيكات"
+  },
+  {
+    "label": "المشاريع",
+    "href": "/features/#projects",
+    "note": "الميزانيات والمهام والتقدم"
+  },
+  {
+    "label": "الموارد البشرية والرواتب",
+    "href": "/features/#hr",
+    "note": "سجلات الموظفين والإجازات والرواتب"
   },
   {
     "label": "العملاء المحتملون",

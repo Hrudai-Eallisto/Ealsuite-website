@@ -103,7 +103,7 @@
 /* ---------- Technical drawing ---------- */
 .bp { position: relative; padding: 30px 0 0 30px; }
 .bpShot { position: relative; }
-.dimTop, .dimSide { position: absolute; display: grid; place-items: center; font: 500 11.5px var(--f-mono); color: var(--c-soft); }
+.dimTop, .dimSide { position: absolute; display: grid; place-items: center; font: 500 var(--fs-xs) var(--f-mono); color: var(--c-muted); }
 .dimTop { left: 30px; right: 0; top: 6px; height: 12px; border-inline: 1px solid #c4bcb4; }
 .dimTop::before, .dimSide::before { content: ""; position: absolute; background: #c4bcb4; }
 .dimTop::before { left: 0; right: 0; top: 50%; height: 1px; }

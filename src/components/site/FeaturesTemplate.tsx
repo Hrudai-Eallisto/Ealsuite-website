@@ -36,7 +36,7 @@ export default function FeaturesTemplate({ locale = "en" }: { locale?: Locale })
                   </ul>
                   {m.docs && <a className={s.textLink} href={`${DOCS}${m.docs}`} target="_blank" rel="noopener">{locale === "ar" ? `${t.docsSuffix}: ${m.name}` : `${m.name} ${t.docsSuffix}`} <span aria-hidden="true">↗</span></a>}
                 </div>
-                {m.crop && <div className={s.moduleShot}><Shot id={m.crop} /></div>}
+                {m.crop && <div className={s.moduleShot}><Shot id={m.crop} fit={960} /></div>}
               </div>
             </div>
           </section>

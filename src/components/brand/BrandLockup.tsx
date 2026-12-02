@@ -13,7 +13,7 @@ export default function BrandLockup({ m }: { m: string }) {
     <span className={s.lockup} style={{ "--m": m } as CSSProperties} lang="en" dir="ltr">
       <span className={s.mark} data-brand-mark>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/media/intro-logo-end.webp" alt="" width={1080} height={1080} />
+        <img src="/media/intro-logo-end-192.webp" alt="" width={192} height={192} />
       </span>
       <span className={s.text}>
         {/* Letters as separate inline blocks, exactly like the intro, so spacing matches. */}

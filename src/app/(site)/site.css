@@ -3,7 +3,6 @@
    Layout: one 1200px column; full-bleed black bands for product moments, white for reading. */
 :root {
   --c-white: #ffffff;
-  --c-black: #000000;
   --c-ink: #0b0b0c;
   --c-charcoal: #313131;
   --c-muted: #5e5e5e;
@@ -13,10 +12,43 @@
   --c-orange-dark: #ad5305;  /* orange text at any size: 4.6:1+ on white and peach */
   --c-peach: #ffefe4;
   --c-teal: #0ea09e;
-  --c-teal-light: #5fd4d1;
   --c-green: #357876;        /* primary buttons: the logo teal-green (#48a09e) darkened so white text reaches 5.1:1 */
   --c-green-dark: #2f6b69;   /* button hover: 6.1:1 */
   --c-alt: #faf8f6;
+
+  /* One action colour: buttons and text links share the green; orange is for accents, numbers and rules. */
+  --c-action: var(--c-green);
+  --c-action-hover: var(--c-green-dark);
+
+  /* Type scale. Headings: h1/h2 weight 700, h3/h4 weight 650. */
+  --fs-display: clamp(2.3rem, 4.4vw, 3.6rem);  /* home hero */
+  --fs-h1: clamp(2.2rem, 4.4vw, 3.5rem);
+  --fs-h2: clamp(1.8rem, 3.2vw, 2.6rem);
+  --fs-h3: clamp(1.3rem, 2vw, 1.6rem);
+  --fs-h4: 1.15rem;                             /* card and list titles */
+  --fs-lead: clamp(1.05rem, 1.3vw, 1.18rem);
+  --fs-body: 16px;
+  --fs-md: 15px;
+  --fs-sm: 14px;
+  --fs-xs: 13px;
+  --fs-2xs: 12px;
+
+  /* Spacing (8-based) */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 96px;
+  --section-pad: clamp(28px, 3.4vw, 48px);
+
+  /* Radius and elevation */
+  --r-sm: 4px; --r-md: 6px; --r-lg: 8px; --r-xl: 12px; --r-pill: 999px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, .12);
+  --shadow-md: 0 1px 2px rgba(0, 0, 0, .04), 0 20px 48px -28px rgba(0, 0, 0, .28);
+  --shadow-lg: 0 30px 70px -36px rgba(49, 49, 49, .45), 0 8px 20px -12px rgba(0, 0, 0, .16);
+
+  /* Buttons: two sizes */
+  --btn-h: 46px; --btn-pad: 0 22px;
+  --btn-h-sm: 40px; --btn-pad-sm: 0 16px;
+
+  /* Breakpoints used in the modules (CSS variables can't be used in media queries):
+     1060 header compact · 980 tablet layout · 920 mobile header · 899 hero art · 760 narrow tablet · 560 phone · 420/340 small phone */
 
   --w-page: 1200px;
   --gutter: max(20px, env(safe-area-inset-left, 0px));

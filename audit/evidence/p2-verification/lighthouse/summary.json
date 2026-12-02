@@ -1,0 +1,183 @@
+{
+ "lighthouse": "13.6.0",
+ "generated": "2026-12-02T11:47:26.740Z",
+ "host": "http://localhost:3001",
+ "summary": [
+  {
+   "page": "/",
+   "form": "mobile",
+   "scores": {
+    "performance": 74,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 2104.3163775343255,
+   "LCP": 6170.553660685069,
+   "TBT": 19,
+   "CLS": 0,
+   "SI": 4132.990233012743,
+   "TTI": 6279.222581589247,
+   "lcpElement": null,
+   "totalBytes": 1135079,
+   "requests": 27,
+   "bootupMs": 235.52000000000055,
+   "mainThreadMs": 1819.644000000002,
+   "failing": [
+    "first-contentful-paint (2.1 s)",
+    "largest-contentful-paint (6.2 s)",
+    "speed-index (4.1 s)",
+    "interactive (6.3 s)",
+    "unused-css-rules (Est savings of 44 KiB)",
+    "unused-javascript (Est savings of 174 KiB)",
+    "bf-cache (1 failure reason)",
+    "cache-insight (Est savings of 940 KiB)",
+    "document-latency-insight (Est savings of 107 KiB)",
+    "image-delivery-insight (Est savings of 48 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 630 ms)"
+   ]
+  },
+  {
+   "page": "/features/",
+   "form": "mobile",
+   "scores": {
+    "performance": 77,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1803.2315063719752,
+   "LCP": 6091.847259557964,
+   "TBT": 18.5,
+   "CLS": 0,
+   "SI": 1803.2315063719752,
+   "TTI": 6151.847259557964,
+   "lcpElement": null,
+   "totalBytes": 994256,
+   "requests": 24,
+   "bootupMs": 171.0640000000004,
+   "mainThreadMs": 661.9239999999993,
+   "failing": [
+    "first-contentful-paint (1.8 s)",
+    "largest-contentful-paint (6.1 s)",
+    "interactive (6.2 s)",
+    "unused-css-rules (Est savings of 42 KiB)",
+    "unused-javascript (Est savings of 184 KiB)",
+    "cache-insight (Est savings of 831 KiB)",
+    "document-latency-insight (Est savings of 88 KiB)",
+    "image-delivery-insight (Est savings of 83 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 540 ms)"
+   ]
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "form": "mobile",
+   "scores": {
+    "performance": 78,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1804.0005348103014,
+   "LCP": 5803.0008022154525,
+   "TBT": 23.5,
+   "CLS": 0,
+   "SI": 1804.0005348103014,
+   "TTI": 5833.0008022154525,
+   "lcpElement": null,
+   "totalBytes": 873037,
+   "requests": 23,
+   "bootupMs": 196.68800000000033,
+   "mainThreadMs": 708.3039999999995,
+   "failing": [
+    "first-contentful-paint (1.8 s)",
+    "largest-contentful-paint (5.8 s)",
+    "interactive (5.8 s)",
+    "unused-css-rules (Est savings of 39 KiB)",
+    "unused-javascript (Est savings of 184 KiB)",
+    "cache-insight (Est savings of 727 KiB)",
+    "document-latency-insight (Est savings of 79 KiB)",
+    "image-delivery-insight (Est savings of 12 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 530 ms)"
+   ]
+  },
+  {
+   "page": "/about/",
+   "form": "mobile",
+   "scores": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1803.8665210943268,
+   "LCP": 1803.8665210943268,
+   "TBT": 26,
+   "CLS": 0,
+   "SI": 1803.8665210943268,
+   "TTI": 6086.363074942432,
+   "lcpElement": null,
+   "totalBytes": 940073,
+   "requests": 27,
+   "bootupMs": 194.28000000000014,
+   "mainThreadMs": 1340.4200000000003,
+   "failing": [
+    "first-contentful-paint (1.8 s)",
+    "interactive (6.1 s)",
+    "unused-css-rules (Est savings of 43 KiB)",
+    "unused-javascript (Est savings of 183 KiB)",
+    "cache-insight (Est savings of 797 KiB)",
+    "document-latency-insight (Est savings of 76 KiB)",
+    "image-delivery-insight (Est savings of 104 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 540 ms)"
+   ]
+  },
+  {
+   "page": "/product-tour/",
+   "form": "mobile",
+   "scores": {
+    "performance": 74,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1954.8152466046809,
+   "LCP": 8801.630493209363,
+   "TBT": 21,
+   "CLS": 0,
+   "SI": 1954.8152466046809,
+   "TTI": 8846.630493209363,
+   "lcpElement": null,
+   "totalBytes": 1454377,
+   "requests": 37,
+   "bootupMs": 193.63599999999997,
+   "mainThreadMs": 999.0879999999996,
+   "failing": [
+    "first-contentful-paint (2.0 s)",
+    "largest-contentful-paint (8.8 s)",
+    "interactive (8.8 s)",
+    "unused-css-rules (Est savings of 44 KiB)",
+    "unused-javascript (Est savings of 184 KiB)",
+    "cache-insight (Est savings of 1,272 KiB)",
+    "document-latency-insight (Est savings of 93 KiB)",
+    "image-delivery-insight (Est savings of 557 KiB)",
+    "legacy-javascript-insight (Est savings of 43 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 530 ms)"
+   ]
+  }
+ ]
+}

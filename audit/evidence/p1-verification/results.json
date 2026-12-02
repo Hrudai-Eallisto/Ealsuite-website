@@ -87,7 +87,7 @@
  ],
  "homeBooking": {
   "calRequestsBeforeScroll": 0,
-  "calRequestsAfterScroll": 80,
+  "calRequestsAfterScroll": 90,
   "iframe": true
  },
  "contactBooking_mobile": {
@@ -105,15 +105,15 @@
   "nestedScroll": false
  },
  "intro": {
-  "msUntilDone": 2834,
+  "msUntilDone": 2765,
   "skipButtonShown": true,
-  "msFromSkipClickToDone": 866
+  "msFromSkipClickToDone": 849
  },
  "ribbon_touch phone": {
   "liveCanvasRunning": false
  },
  "ribbon_desktop": {
-  "liveCanvasRunning": true
+  "liveCanvasRunning": false
  },
  "schema": {
   "/": {
@@ -136,6 +136,7 @@
     "WebSite",
     "ImageObject",
     "WebPage",
+    "BreadcrumbList",
     "FAQPage"
    ],
    "relativeUrls": 0,
@@ -183,7 +184,7 @@
  "content": {
   "metric": true,
   "oldMetric": false,
-  "letsTalk": "LT Managing Director Let's Talk Corporate Service",
+  "letsTalk": "Managing Director Let's Talk Corporate Service",
   "aboutH1": "Cloud ERP software built for the UAE",
   "startupsScreenshotCount": 4
  }

@@ -123,3 +123,27 @@ deleted; `html[data-bg]` and all translucency overrides removed; heroes and sect
 This supersedes the P0-2 legibility workaround (hero "paper clearing", 90 % section cover) and the P1-5 ribbon throttling.
 Verification on the production build: axe **0 violations on 24 scans** (12 pages × desktop/mobile), no horizontal overflow, no page errors
 (`evidence/no-background/`). Contrast "needs review" items fell from 1,757 (audit) to 826 (remaining ones are text over gradients and screenshots).
+
+## Status update — P2 fixes applied (2 December 2026)
+
+Owner decisions: one action colour (green); screenshot contacts are fictional demo data (keep); trust/security/pricing pages skipped
+until verified facts exist; home-page section removal (P2-10) explained and left as is unless the owner decides otherwise.
+
+| ID | Status | What changed |
+|---|---|---|
+| P2-1 | **Fixed** | `site.css` tokens: type scale (`--fs-display/h1/h2/h3/h4/lead/body/md/sm/xs/2xs`), 8-based spacing + `--section-pad`, radius (`--r-sm…--r-pill`), elevation (`--shadow-sm/md/lg`), two button sizes (`--btn-h` 46px, `--btn-h-sm` 40px). Modules moved onto them: 79 font sizes, 15 font shorthands, 56 radii, 16 shadows, all section H2s on one size (measured 41.6px on desktop), H3/H4 on the scale. Near-duplicate breakpoints folded (960/1000 → 980, 600 → 560). Unused `--c-black`, `--c-teal-light` removed. Spacing tokens exist but most paddings/gaps are still literals. |
+| P2-2 | **Fixed** | Legal pages (en/ar terms, privacy): all `wp-block-*` classes and inline styles removed, 29 H3 → H2 (no level skip), empty `mailto:triage@` link removed, `target=_blank` dropped from mailto links; `legal.module.css` rewritten without `!important`. |
+| P2-3 | **Fixed** | Home module tabs follow the WAI-ARIA tabs pattern: roving tabindex, Arrow keys (mirrored on RTL), Home/End, `aria-controls` / `aria-labelledby`, focusable panel. |
+| P2-4 | **Fixed** | Hero screenshot gets `fetchpriority="high"`; product-tour poster preloaded with high priority. |
+| P2-5 | **Fixed** | `Shot` serves `srcset` (960px + full) with a `sizes` hint per layout (`fit`), so phones and 1× desktops get the 960px file and 2× screens the full one. New variants: header logo mark 192px (22 KB → 3 KB, used on every page), footer/invoice logo 248px, team photos 560px. |
+| P2-6 | **Fixed** | `BreadcrumbList` JSON-LD on all 12 size/industry pages (en + ar). |
+| P2-7 | **Fixed** | `postbuild` step (`scripts/arabic-html-lang.mjs`) writes `<html lang="ar" dir="rtl">` into the 31 Arabic HTML files; long blog titles drop the " \| EalSuite" suffix when it would push them past 65 characters. The Arabic 404 title is already handled on production by `public/ar/.htaccess`; only the Vercel preview shows the English 404. |
+| P2-8 | **Partly fixed** | Products menu (en + ar) now lists Manufacturing, Projects and HR & payroll. Separate module pages not built. |
+| P2-9 | **Skipped (owner)** | Needs verified facts. |
+| P2-10 | **Open (owner's call)** | Nothing removed. |
+| P2-11 | **No change needed** | Owner confirmed the demo contacts are fictional. |
+| P2-12 | **Fixed (style)** | Blueprint captions 13px in `--c-muted`; captions remain the crop descriptions. |
+| P2-13 | **Fixed** | `--c-action` (green) for text links, "Read more", tour link, arrows, FAQ "+", footer/breadcrumb hovers; orange kept for eyebrows, numbers, rules and focus ring. |
+
+Verification on the production build (`evidence/p2-verification/`): axe **0 violations on 32 scans** (16 pages × desktop/mobile, incl. legal and an Arabic blog post), no overflow, no page errors; `verify-p2.mjs` checks tabs, legal markup, image selection, Arabic `lang`, breadcrumbs, menu and tokens; `verify-p1.mjs` regression still passes.
+Lighthouse mobile vs the P1 build (same local server): home 72 → 74, features 75 → 77 (1,121 → 971 KB), manufacturing 76 → 78 (1,031 → 853 KB), about 99 → 98. Absolute LCP stays high on this uncompressed local server; compare on Vercel after deploy.

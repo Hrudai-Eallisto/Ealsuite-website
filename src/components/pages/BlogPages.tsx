@@ -96,7 +96,8 @@ export function BlogIndexPage({ locale }: { locale: Locale }) {
 
 function postSeo(post: BlogPost, locale: Locale): SeoT {
   const url = SITE_URL + localePath(locale, `/blog/${post.slug}/`);
-  const title = `${post.title} | EalSuite`;
+  // The brand suffix only when the whole title stays short enough to show in full in search results (long Arabic titles).
+  const title = post.title.length + 11 <= 65 ? `${post.title} | EalSuite` : post.title;
   const modified = post.updated ?? post.date;
   const schema = {
     "@context": "https://schema.org",

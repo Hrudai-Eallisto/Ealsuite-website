@@ -24,8 +24,8 @@
 .links { list-style: none; margin: 0 0 0 8px; padding: 0; display: flex; gap: 2px; flex: 1; }
 .links > li { position: static; }
 .navItem {
-  display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; border-radius: 6px;
-  font-size: 15px; font-weight: 500; color: var(--c-charcoal); text-decoration: none;
+  display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; border-radius: var(--r-md);
+  font-size: var(--fs-md); font-weight: 500; color: var(--c-charcoal); text-decoration: none;
   background: none; border: 0; cursor: pointer; transition: background .2s, color .2s;
 }
 .navItem:hover, .navOpen { background: rgba(0, 0, 0, .05); color: var(--c-ink); }
@@ -33,15 +33,15 @@
 .navOpen svg { transform: rotate(180deg); }
 
 .actions { display: flex; align-items: center; gap: 10px; }
-.lang { display: inline-flex; align-items: center; border: 1px solid var(--c-line); border-radius: 6px; padding: 3px; font-size: 13px; font-weight: 500; }
-.lang > span, .lang > a { padding: 4px 10px; border-radius: 6px; line-height: 1.2; }
+.lang { display: inline-flex; align-items: center; border: 1px solid var(--c-line); border-radius: var(--r-md); padding: 3px; font-size: var(--fs-xs); font-weight: 500; }
+.lang > span, .lang > a { padding: 4px 10px; border-radius: var(--r-md); line-height: 1.2; }
 .langOn { background: var(--c-peach); color: var(--c-orange-dark); }
 .langOff { color: var(--c-muted); text-decoration: none; transition: background-color .15s, color .15s; }
-.langOff:hover { color: var(--c-orange-dark); background: var(--c-peach); }
+.langOff:hover { color: var(--c-action); background: var(--c-alt); }
 .lang [lang="ar"] { font-family: var(--f-arabic); }
 .cta {
-  display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 6px;
-  background: var(--c-green); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap;
+  display: inline-flex; align-items: center; height: var(--btn-h-sm); padding: var(--btn-pad-sm); border-radius: var(--r-md);
+  background: var(--c-green); color: #fff; font-size: var(--fs-md); font-weight: 600; text-decoration: none; white-space: nowrap;
   transition: background .2s;
 }
 .cta:hover { background: var(--c-green-dark); }
@@ -51,8 +51,8 @@
   position: absolute; top: calc(100% + 10px); left: 50%; z-index: 60;
   width: min(560px, calc(100vw - 32px));
   display: grid; grid-auto-flow: column; gap: 28px;
-  padding: 22px 24px; border-radius: 8px; background: #fff;
-  border: 1px solid rgba(0, 0, 0, .06); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .28);
+  padding: 22px 24px; border-radius: var(--r-lg); background: #fff;
+  border: 1px solid rgba(0, 0, 0, .06); box-shadow: var(--shadow-lg);
   opacity: 0; visibility: hidden; transform: translate(-50%, -6px);
   transition: opacity .2s ease, transform .25s var(--ease), visibility 0s .25s;
 }
@@ -60,13 +60,13 @@
 .panel::before { content: ""; position: absolute; inset: -26px 0 100% 0; }
 .panelOpen { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition: opacity .2s ease, transform .25s var(--ease); }
 .group { display: grid; gap: 10px; align-content: start; }
-.groupTitle { font: 500 12px/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-soft); padding: 0 10px; }
+.groupTitle { font: 500 var(--fs-2xs)/1 var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--c-soft); padding: 0 10px; }
 .grid1 { display: grid; gap: 2px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
-.menuLink { display: grid; gap: 2px; padding: 9px 10px; border-radius: 8px; text-decoration: none; transition: background .15s; }
+.menuLink { display: grid; gap: 2px; padding: 9px 10px; border-radius: var(--r-lg); text-decoration: none; transition: background .15s; }
 .menuLink:hover { background: var(--c-peach); }
-.menuLabel { font-size: 15px; font-weight: 600; color: var(--c-ink); }
-.menuNote { font-size: 13px; color: var(--c-muted); line-height: 1.35; }
+.menuLabel { font-size: var(--fs-md); font-weight: 600; color: var(--c-ink); }
+.menuNote { font-size: var(--fs-xs); color: var(--c-muted); line-height: 1.35; }
 
 /* ---------- mobile ---------- */
 .burger { display: none; width: 42px; height: 42px; border: 0; border-radius: 50%; background: rgba(0, 0, 0, .05); position: relative; cursor: pointer; }
@@ -103,7 +103,7 @@
 /* Phones keep "Book a demo" in the bar, in a compact size; only very narrow screens move it into the menu. */
 @media (max-width: 420px) {
   .actions { gap: 8px; }
-  .actions .cta { height: 36px; padding: 0 12px; font-size: 14px; }
+  .actions .cta { height: 36px; padding: 0 12px; font-size: var(--fs-sm); }
 }
 @media (max-width: 340px) {
   .actions .cta { display: none; }

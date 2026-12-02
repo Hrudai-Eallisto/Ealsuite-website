@@ -12,7 +12,7 @@ export default function Footer({ locale }: { locale: Locale }) {
         <div className={s.top}>
           <div className={s.brand}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/Ealsuit-Logo.webp" alt="EalSuite" width={124} height={32} loading="lazy" />
+            <img src="/images/Ealsuit-Logo-248.webp" srcSet="/images/Ealsuit-Logo-248.webp 2x, /images/Ealsuit-Logo.webp 3x" alt="EalSuite" width={124} height={32} loading="lazy" />
             <p>{t.footer.tagline}</p>
             <p className={s.phone}>{t.footer.phone}: <a href={`tel:${PHONE.tel}`} dir="ltr">{PHONE.display}</a></p>
             <div className={s.social}><SocialLinks /></div>

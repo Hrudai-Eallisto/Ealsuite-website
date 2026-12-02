@@ -1,0 +1,262 @@
+{
+ "base": "http://localhost:3001",
+ "generated": "2026-12-02T11:45:27.253Z",
+ "results": [
+  {
+   "page": "/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 67,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 76,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/features/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 62,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/features/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 53,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 36,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 30,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/real-estate/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 35,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/real-estate/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 32,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/product-tour/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 84,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/product-tour/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 84,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/contact/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 2,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/contact/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 2,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/about/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 35,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/about/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 35,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/blog/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 10,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/blog/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 10,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/why-ealsuite/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 12,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/why-ealsuite/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 4,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/terms-of-service/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/terms-of-service/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/privacy-policy/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/privacy-policy/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 35,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 37,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/features/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 24,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/features/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 20,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/terms-of-service/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/terms-of-service/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/ar/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 1,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/blog/how-to-choose-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": [],
+   "contrastNeedsReview": 3,
+   "overflowPx": 0,
+   "errors": []
+  },
+  {
+   "page": "/blog/how-to-choose-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": [],
+   "contrastNeedsReview": 3,
+   "overflowPx": 0,
+   "errors": []
+  }
+ ]
+}

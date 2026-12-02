@@ -41,8 +41,8 @@ export function Buttons({ primary, secondary }: { primary?: { label: string; hre
 }
 
 /** A zoomed-in region of a real EalSuite screenshot, with alt text in the page's language. */
-export function Shot({ id, eager, className }: { id: CropId; eager?: boolean; className?: string }) {
-  return <ShotImage id={id} alt={content(getLocale()).cropAlt(id)} eager={eager} className={className} />;
+export function Shot({ id, eager, className, fit }: { id: CropId; eager?: boolean; className?: string; fit?: number }) {
+  return <ShotImage id={id} alt={content(getLocale()).cropAlt(id)} eager={eager} className={className} fit={fit} />;
 }
 
 export type Crumb = { label: string; href?: string };
@@ -68,7 +68,7 @@ export function PageHero({ eyebrow, title, lead, crop, crumbs, secondary }: {
           <p className={s.heroLead}>{lead}</p>
           <Buttons secondary={secondary ?? { label: t.exploreFeatures, href: L("/features/") }} />
         </div>
-        {crop && <div className={s.heroVisual}><Drafted label={cropAlt(crop)}><Shot id={crop} eager /></Drafted></div>}
+        {crop && <div className={s.heroVisual}><Drafted label={cropAlt(crop)}><Shot id={crop} eager fit={620} /></Drafted></div>}
       </div>
     </section>
   );
@@ -87,7 +87,7 @@ export function FeatureRows({ items }: { items: (Item & { crop?: CropId; bullets
             {it.bullets && <ul className={s.ticks}>{it.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
             {it.link && <a className={s.textLink} href={it.link.href} {...(it.link.href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>{it.link.label} <span aria-hidden="true">→</span></a>}
           </div>
-          {it.crop && <Shot id={it.crop} />}
+          {it.crop && <Shot id={it.crop} fit={crops[it.crop].box[2] > 1000 ? 1200 : 700} />}
         </div>
       ))}
     </div>
