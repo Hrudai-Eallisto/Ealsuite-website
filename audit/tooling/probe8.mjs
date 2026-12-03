@@ -1,0 +1,20 @@
+import { chromium } from 'playwright';
+const BASE = 'http://localhost:3200';
+const b = await chromium.launch({ channel: 'chrome' });
+const c = await b.newContext({ viewport: { width: 1440, height: 900 } });
+await c.addInitScript(() => { try { sessionStorage.setItem('ealsuite-visited', '1'); } catch (e) {} });
+const p = await c.newPage(); await p.goto(BASE + '/', { waitUntil: 'load' }); await p.waitForTimeout(500);
+await p.locator('header button[aria-controls="menu-solutions"]').focus(); await p.keyboard.press('Enter'); await p.waitForTimeout(300);
+for (let i = 0; i < 25; i++) await p.keyboard.press('Tab');
+const immediately = await p.evaluate(() => ({ expanded: document.querySelector('[aria-controls="menu-solutions"]').getAttribute('aria-expanded'), vis: getComputedStyle(document.getElementById('menu-solutions')).visibility }));
+await p.waitForTimeout(400);
+const after = await p.evaluate(() => ({ expanded: document.querySelector('[aria-controls="menu-solutions"]').getAttribute('aria-expanded'), vis: getComputedStyle(document.getElementById('menu-solutions')).visibility }));
+await c.close();
+const m = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+await m.addInitScript(() => { try { sessionStorage.setItem('ealsuite-visited', '1'); } catch (e) {} });
+const q = await m.newPage(); await q.goto(BASE + '/', { waitUntil: 'load' }); await q.waitForTimeout(500);
+await q.locator('header nav button[aria-label]').tap(); await q.waitForTimeout(500);
+const where = new Set();
+for (let i = 0; i < 45; i++) { await q.keyboard.press('Tab'); where.add(await q.evaluate(() => { const e = document.activeElement; return e === document.body ? 'body (browser chrome)' : e.closest('header') ? 'header/sheet' : 'PAGE: ' + e.tagName; })); }
+console.log(JSON.stringify({ menuRightAfterTabs: immediately, menu400msLater: after, mobileFocusLandedOn: [...where] }));
+await b.close();

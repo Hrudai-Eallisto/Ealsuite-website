@@ -8,6 +8,15 @@ Pricing is quoted per company, based on users and modules, after a short call. D
 
 - [Why EalSuite?](https://ealsuite.com/why-ealsuite/): why UAE businesses choose EalSuite, and how setup and go-live work
 - [Features](https://ealsuite.com/features/): every module and what it does
+  - [Sales & CRM](https://ealsuite.com/features/sales/): leads, quotes, pro formas, sales orders, deliveries, VAT invoices, retail invoices, credit notes and payments
+  - [Purchase](https://ealsuite.com/features/purchase/): purchase orders suppliers accept online, goods received notes, receipts, bills with landing cost and reverse charge, debit notes, supplier payments
+  - [Inventory](https://ealsuite.com/features/inventory/): warehouses, transfers, batches, expiry dates, serial numbers, stock alerts, price lists and stock valuation
+  - [Manufacturing](https://ealsuite.com/features/manufacturing/): bills of materials, manufacturing orders, scrap and shared expenses, cost per unit
+  - [Accounting](https://ealsuite.com/features/accounting/): chart of accounts, journals, banking, post-dated cheques, bank reconciliation, period locking, financial reports
+  - [UAE VAT](https://ealsuite.com/features/tax/): TRN, place of supply, reverse charge, tax summary and the VAT Return 201 report
+  - [Projects](https://ealsuite.com/features/projects/): budgets, milestones, tasks, project stock, and sales and purchases linked to each project, with project profit
+  - [Reports](https://ealsuite.com/features/reports/): more than 60 reports across accounts, customers, suppliers, stock, projects, manufacturing and VAT
+  - [API & integrations](https://ealsuite.com/features/integrations/): the documented JSON API and messaging from one place
 - [Product tour](https://ealsuite.com/product-tour/): product videos (overview, full walkthrough, quote to cash, purchase to pay, lead to customer) and the main screens
 - [Documentation](https://docs.ealsuite.com/docs/intro): module guides and reference
 - [Release notes](https://docs.ealsuite.com/docs/release-notes): what changed in each release

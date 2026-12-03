@@ -17,7 +17,7 @@ import * as arShots from "@/data/ar/productShots";
 import * as enVideos from "@/data/tourVideos";
 import * as arVideos from "@/data/ar/tourVideos";
 import { crops } from "@/data/crops";
-import { cropAlts } from "@/data/ar/crops";
+import { cropAlts, cropCaptions } from "@/data/ar/crops";
 import { posts as enPosts } from "@/data/blog";
 import { posts as arPosts } from "@/data/ar/blog";
 import { whyContent as enWhy, whySeo } from "@/data/why";
@@ -137,6 +137,7 @@ function build(locale: Locale) {
       seo: localizeSeo(withVideos(enShots.tourSeo), locale, ar ? arShots.tourSeoText : undefined),
     },
     cropAlt: (id: CropId) => (ar ? cropAlts[id] : crops[id].alt),
+    cropCaption: (id: CropId) => (ar ? cropCaptions[id] : crops[id].caption),
     posts: ar ? arPosts : enPosts,
     why: { c: ar ? arWhy : enWhy, seo: localizeSeo(whySeo, locale, ar ? whySeoText : undefined) },
   };

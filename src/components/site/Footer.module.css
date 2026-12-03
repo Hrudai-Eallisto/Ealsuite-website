@@ -1,22 +1,22 @@
 .footer { background: var(--c-alt); border-top: 1px solid var(--c-line); color: var(--c-muted); padding: 40px var(--gutter) 20px; }
 .inner { max-width: var(--w-page); margin: 0 auto; display: grid; gap: 28px; }
-.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 48px; }
-.brand { display: grid; gap: 14px; align-content: start; }
+.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: var(--sp-7); }
+.brand { display: grid; gap: var(--sp-4); align-content: start; }
 .brand img { height: 28px; width: auto; }
 .brand p { font-size: var(--fs-sm); }
-.social :global(.social-links) { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
+.social :global(.social-links) { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--sp-2); }
 .social :global(.social-links a) { display: grid; place-items: center; width: 34px; height: 34px; border-radius: var(--r-sm); border: 1px solid var(--c-line); background: #fff; color: var(--c-charcoal); transition: color .2s, border-color .2s; }
 .social :global(.social-links a:hover) { color: var(--c-action); border-color: var(--c-action); }
 .social :global(.social-links svg) { width: 15px; height: 15px; fill: currentColor; }
 
 .cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
-.colTitle { font: 600 var(--fs-sm)/1 var(--f-body); color: var(--c-ink); margin-bottom: 14px; letter-spacing: 0; }
+.colTitle { font: 600 var(--fs-sm)/1 var(--f-body); color: var(--c-ink); margin-bottom: var(--sp-4); letter-spacing: 0; }
 .cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 /* Each link is at least 24px tall (WCAG 2.5.8 target size) while keeping the same visual spacing. */
 .cols a { display: inline-block; padding-block: 3px; color: var(--c-muted); text-decoration: none; font-size: var(--fs-sm); line-height: 1.4; transition: color .2s; }
 .cols a:hover { color: var(--c-action); }
 
-.bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: var(--fs-xs); border-top: 1px solid var(--c-line); padding-top: 18px; }
+.bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--sp-2) var(--sp-5); font-size: var(--fs-xs); border-top: 1px solid var(--c-line); padding-top: var(--sp-4); }
 .bottom a { color: var(--c-charcoal); }
 
 .whatsapp {
@@ -28,7 +28,7 @@
 .whatsapp svg { width: 27px; height: 27px; fill: currentColor; }
 
 @media (max-width: 980px) {
-  .top { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .top { grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
   .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 

@@ -1,0 +1,51 @@
+name: Quality checks
+
+# Builds the site and checks it before changes are merged: every sitemap page answers, key pages pass axe
+# (WCAG 2.2 AA + best practice) at desktop and phone width, nothing scrolls sideways and no page throws a
+# JavaScript error. Read-only: it deploys nothing. Scripts live in audit/tooling/.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            audit/tooling/package-lock.json
+
+      - name: Install site dependencies
+        run: npm ci
+
+      - name: Type-check
+        run: npm run lint
+
+      - name: Build static site
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
+          SITE_STAGING: "1"
+
+      - name: Serve the build
+        run: |
+          PORT=3000 node scripts/preview.mjs &
+          for i in $(seq 1 30); do curl -sf http://localhost:3000/ > /dev/null && break; sleep 1; done
+
+      - name: Install audit tools
+        working-directory: audit/tooling
+        run: npm ci
+
+      - name: Run checks
+        working-directory: audit/tooling
+        env:
+          AUDIT_BASE: http://localhost:3000
+        run: node ci-check.mjs ../../out

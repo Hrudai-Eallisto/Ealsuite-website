@@ -1,0 +1,13 @@
+{
+ "url": "http://localhost:3200/features/projects/",
+ "viewport": "mobile-390",
+ "axe": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 33
+  }
+ ],
+ "passes": 45
+}

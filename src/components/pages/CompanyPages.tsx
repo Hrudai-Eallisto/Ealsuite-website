@@ -2,6 +2,7 @@
 import { preload } from "react-dom";
 import Seo from "@/components/Seo";
 import CalEmbed from "@/components/CalEmbed";
+import EnquiryForm from "@/components/site/EnquiryForm";
 import { Cards, CtaBand, Head, PageHero, Section } from "@/components/site/ui";
 import { Duotone, IsoMap } from "@/components/art/Art";
 import { DOCS_URL, RELEASE_NOTES_URL } from "@/data/site";
@@ -101,6 +102,7 @@ export function ContactPage({ locale }: { locale: Locale }) {
               </ul>
             </div>
             <div className={s.calCard}><CalEmbed /></div>
+            <EnquiryForm labels={labels.contact.form} />
           </div>
         </section>
 

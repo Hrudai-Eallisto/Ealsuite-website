@@ -1,0 +1,1666 @@
+[
+ {
+  "url": "http://localhost:3200/ar/blog/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 622,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 2274
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "مدونة ERP: أدلة وأخبار المنتج للشركات في الإمارات | EalSuite",
+   "titleLen": 60,
+   "description": "أخبار وأدلة ومقالات من فريق EalSuite حول أنظمة ERP السحابية والمحاسبة والمخزون وضريبة القيمة المضافة للشركات الصغيرة والمتوسطة والكبيرة في الإمارات.",
+   "descLen": 148,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/ar/blog/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/blog/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/blog/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/blog/"
+    ]
+   ],
+   "og": {
+    "title": "مدونة ERP: أدلة وأخبار المنتج للشركات في الإمارات | EalSuite",
+    "description": "أخبار وأدلة ومقالات من فريق EalSuite حول أنظمة ERP السحابية والمحاسبة والمخزون وضريبة القيمة المضافة للشركات الصغيرة والمتوسطة والكبيرة في الإمارات.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/ar/blog/",
+    "type": "website",
+    "locale": "ar_AE"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "ar",
+   "dir": "rtl",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "أدلة ERP وأخبار المنتج",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارات: السجلات والمواعيد",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "قائمة تحقق لإقفال نهاية الشهر للمنشآت الصغيرة والمتوسطة في الإمارات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الفوترة الإلكترونية في الإمارات: ما تحتاج الشركات إلى معرفته",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الانتقال من Tally إلى نظام ERP سحابي: قائمة تحقق عملية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "كيف تختار نظام ERP لشركة نامية في الإمارات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "See EalSuite with your own data",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المنصة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "القطاعات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشركة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "للعملاء",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "http://localhost:3200/media/intro-logo-end-192.webp",
+     "alt": "",
+     "w": "192",
+     "h": "192",
+     "natural": [
+      192,
+      192
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/Ealsuit-Logo-248.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      124,
+      43
+     ],
+     "rendered": [
+      81,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "http://localhost:3200/ar/blog/#main",
+     "text": "انتقل إلى المحتوى",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/why-ealsuite/",
+     "text": "لماذا EalSuite؟",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "EN",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/",
+     "text": "ضريبة الشركات الضرائب في الإمارات الأعمال الصغيرة ضريبة الشركات للمنشآت الصغيرة ",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/",
+     "text": "المحاسبة إقفال نهاية الشهر ضريبة القيمة المضافة في الإمارات قائمة تحقق لإقفال نه",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/",
+     "text": "المخزون التجارة IFRS جرد المخزون وتقييمه للشركات التجارية في الإمارات دليل عملي ",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/uae-e-invoicing-guide/",
+     "text": "الفوترة الإلكترونية الضرائب في الإمارات الامتثال الفوترة الإلكترونية في الإمارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/uae-vat-return-guide/",
+     "text": "ضريبة القيمة المضافة الضرائب في الإمارات الفرق المالية إقرارات ضريبة القيمة المض",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/",
+     "text": "ترحيل البيانات Tally نظام ERP سحابي الانتقال من Tally إلى نظام ERP سحابي: قائمة ",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/",
+     "text": "اختيار نظام ERP الأعمال في الإمارات نظام ERP سحابي كيف تختار نظام ERP لشركة نامي",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Contact sales",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "الشركات الناشئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "الشركات الصغيرة والمتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "الشركات المتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "الشركات الكبيرة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "التجارة والجملة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "التصنيع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "الخدمات المهنية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "المقاولات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "الخدمات المالية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "التجزئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "البرمجيات والاشتراكات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "العقارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "من نحن",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "اتصل بنا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/privacy-policy/",
+     "text": "سياسة الخصوصية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/terms-of-service/",
+     "text": "شروط الخدمة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "التوثيق ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "ملاحظات الإصدار ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "توثيق API ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "الدعم",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "تحدّث معنا عبر واتساب",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "@id": "https://ealsuite.com/#logo",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp",
+        "caption": "EalSuite"
+       },
+       "sameAs": [
+        "https://www.linkedin.com/company/ealsuite",
+        "https://www.instagram.com/ealsuite",
+        "https://www.youtube.com/@ealsuite",
+        "https://twitter.com/ealsuite"
+       ]
+      },
+      {
+       "@type": "WebSite",
+       "@id": "https://ealsuite.com/#website",
+       "url": "https://ealsuite.com",
+       "name": "EalSuite",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "inLanguage": [
+        "en-US",
+        "ar"
+       ]
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://ealsuite.com/ar/blog/#webpage",
+       "url": "https://ealsuite.com/ar/blog/",
+       "name": "مدونة ERP: أدلة وأخبار المنتج للشركات في الإمارات | EalSuite",
+       "description": "أخبار وأدلة ومقالات من فريق EalSuite حول أنظمة ERP السحابية والمحاسبة والمخزون وضريبة القيمة المضافة للشركات الصغيرة والمتوسطة والكبيرة في الإمارات.",
+       "isPartOf": {
+        "@id": "https://ealsuite.com/#website"
+       },
+       "inLanguage": "ar"
+      }
+     ]
+    }
+   ],
+   "wordCount": 428,
+   "hasMain": true,
+   "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "http://localhost:3200/_next/static/chunks/2d2q3167uqxkm.js",
+    "http://localhost:3200/_next/static/chunks/23e6jep2anmtk.js",
+    "http://localhost:3200/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+    "http://localhost:3200/_next/static/chunks/3qfy96eoyh-ek.js",
+    "http://localhost:3200/_next/static/chunks/3c8ut-vignxfu.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "http://localhost:3200/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+   ],
+   "stylesheets": [
+    "http://localhost:3200/_next/static/chunks/0422q75cbpsyu.css",
+    "http://localhost:3200/_next/static/chunks/2kn5qku48glm_.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/3972092ebe867b96-s.p.3pc31ksexexjr.woff2"
+    ],
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/eae36d76604ca789-s.p.0c2_t2gk2q9t2.woff2"
+    ],
+    [
+     "image",
+     "http://localhost:3200/media/intro-logo-end-192.webp"
+    ],
+    [
+     "script",
+     "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Segoe UI",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "أدلة ERP وأخبار المنتج",
+     "ff": "Readex Pro",
+     "fs": "56px",
+     "fw": "700",
+     "lh": "72.8px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 580
+    }
+   ],
+   "h2": [
+    {
+     "text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة في الإمارا",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 520
+    },
+    {
+     "text": "قائمة تحقق لإقفال نهاية الشهر للمنشآت الصغيرة والم",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 520
+    },
+    {
+     "text": "جرد المخزون وتقييمه للشركات التجارية في الإمارات",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 520
+    },
+    {
+     "text": "الفوترة الإلكترونية في الإمارات: ما تحتاج الشركات ",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 520
+    },
+    {
+     "text": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عمل",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 520
+    },
+    {
+     "text": "الانتقال من Tally إلى نظام ERP سحابي: قائمة تحقق ع",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 520
+    }
+   ],
+   "h3": [],
+   "p": [
+    {
+     "text": "أخبار المنتج وأدلة عملية حول أنظمة ERP السحابية وا",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 613
+    },
+    {
+     "text": "ما تتطلبه ضريبة الشركات في الإمارات من الأعمال الص",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 520
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: 6 دقائق",
+     "ff": "Readex Pro",
+     "fs": "13px",
+     "fw": "400",
+     "lh": "22.75px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 520
+    },
+    {
+     "text": "إقفال عملي في خمسة أيام عمل لفريق مالي صغير في الإ",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 520
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: 6 دقائق",
+     "ff": "Readex Pro",
+     "fs": "13px",
+     "fw": "400",
+     "lh": "22.75px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 520
+    },
+    {
+     "text": "دليل عملي للموزعين في الإمارات حول إجراء الجرد الد",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 520
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "+91 79943 31664",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "600",
+     "lh": "24.5px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 114
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    }
+   ],
+   "buttons": [
+    {
+     "text": "انتقل إلى المحتوى",
+     "h": 50,
+     "w": 163,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(173, 83, 5)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 40,
+     "w": 169,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 169,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "ضريبة الشركات\nالضرائب في الإمارات\nالأعما",
+     "h": 344,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المحاسبة\nإقفال نهاية الشهر\nضريبة القيمة ",
+     "h": 344,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المخزون\nالتجارة\nIFRS\nجرد المخزون وتقييمه",
+     "h": 320,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "الفوترة الإلكترونية\nالضرائب في الإمارات\n",
+     "h": 320,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "ضريبة القيمة المضافة\nالضرائب في الإمارات",
+     "h": 315,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "ترحيل البيانات\nTally\nنظام ERP سحابي\nالان",
+     "h": 315,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "اختيار نظام ERP\nالأعمال في الإمارات\nنظام",
+     "h": 291,
+     "w": 570,
+     "pad": "24px 24px",
+     "radius": "8px",
+     "bg": "rgba(255, 255, 255, 0.95)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 46,
+     "w": 142,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Contact sales",
+     "h": 46,
+     "w": 144,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "_8IguOG_hero",
+     "tag": "SECTION",
+     "pt": "104px",
+     "pb": "32px",
+     "mt": "0px",
+     "h": 285
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white _8IguOG_tight",
+     "tag": "SECTION",
+     "pt": "36px",
+     "pb": "36px",
+     "mt": "0px",
+     "h": 1402
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 172
+    }
+   ],
+   "containerMaxWidths": [
+    "1200px",
+    "780px",
+    "613.276px",
+    "681.418px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "17px",
+      217
+     ],
+     [
+      "13px",
+      97
+     ],
+     [
+      "15px",
+      79
+     ],
+     [
+      "14px",
+      32
+     ],
+     [
+      "12px",
+      27
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "18.4px",
+      7
+     ],
+     [
+      "18.72px",
+      2
+     ],
+     [
+      "56px",
+      1
+     ],
+     [
+      "41.6px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      463
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      6
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(94, 94, 94)",
+      171
+     ],
+     [
+      "rgb(49, 49, 49)",
+      159
+     ],
+     [
+      "rgb(11, 11, 12)",
+      102
+     ],
+     [
+      "rgb(173, 83, 5)",
+      23
+     ],
+     [
+      "rgb(53, 120, 118)",
+      14
+     ],
+     [
+      "rgb(110, 106, 101)",
+      6
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 239, 228)",
+      24
+     ],
+     [
+      "rgb(255, 255, 255)",
+      13
+     ],
+     [
+      "rgba(255, 255, 255, 0.95)",
+      7
+     ],
+     [
+      "rgb(53, 120, 118)",
+      3
+     ],
+     [
+      "rgb(173, 83, 5)",
+      1
+     ],
+     [
+      "rgb(250, 248, 246)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      76
+     ],
+     [
+      "999px",
+      21
+     ],
+     [
+      "6px",
+      15
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(49, 49, 49, 0.45) 0px 30px 70px -36px, rgba(0, 0, 0, 0.16) 0px 8px 20px -12px",
+      4
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      323
+     ],
+     [
+      "600",
+      101
+     ],
+     [
+      "500",
+      38
+     ],
+     [
+      "700",
+      11
+     ],
+     [
+      "650",
+      7
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#6e6a65",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#ad5305",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-green": "#357876",
+    "--c-green-dark": "#2f6b69",
+    "--c-alt": "#faf8f6",
+    "--c-action": "var(--c-green)",
+    "--c-action-hover": "var(--c-green-dark)",
+    "--fs-display": "clamp(2.3rem, 4.4vw, 3.6rem)",
+    "--fs-h1": "clamp(2.2rem, 4.4vw, 3.5rem)",
+    "--fs-h2": "clamp(1.8rem, 3.2vw, 2.6rem)",
+    "--fs-h3": "clamp(1.3rem, 2vw, 1.6rem)",
+    "--fs-h4": "1.15rem",
+    "--fs-lead": "clamp(1.05rem, 1.3vw, 1.18rem)",
+    "--fs-body": "16px",
+    "--fs-md": "15px",
+    "--fs-sm": "14px",
+    "--fs-xs": "13px",
+    "--fs-2xs": "12px",
+    "--sp-1": "4px",
+    "--sp-2": "8px",
+    "--sp-3": "12px",
+    "--sp-4": "16px",
+    "--sp-5": "24px",
+    "--sp-6": "32px",
+    "--sp-7": "48px",
+    "--sp-8": "64px",
+    "--sp-9": "96px",
+    "--section-pad": "clamp(28px, 3.4vw, 48px)",
+    "--r-sm": "4px",
+    "--r-md": "6px",
+    "--r-lg": "8px",
+    "--r-xl": "12px",
+    "--r-pill": "999px",
+    "--shadow-sm": "0 1px 3px #0000001f",
+    "--shadow-md": "0 1px 2px #0000000a, 0 20px 48px -28px #00000047",
+    "--shadow-lg": "0 30px 70px -36px #31313173, 0 8px 20px -12px #00000029",
+    "--btn-h": "46px",
+    "--btn-pad": "0 22px",
+    "--btn-h-sm": "40px",
+    "--btn-pad-sm": "0 16px",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/ar/blog/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 613,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 4519
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "أدلة ERP وأخبار المنتج",
+     "fs": "35.2px",
+     "lh": "45.76px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "ضريبة الشركات للمنشآت الصغيرة والمتوسطة ",
+     "fs": "18.4px",
+     "lh": "23.92px",
+     "fw": "650"
+    },
+    {
+     "text": "قائمة تحقق لإقفال نهاية الشهر للمنشآت ال",
+     "fs": "18.4px",
+     "lh": "23.92px",
+     "fw": "650"
+    },
+    {
+     "text": "جرد المخزون وتقييمه للشركات التجارية في ",
+     "fs": "18.4px",
+     "lh": "23.92px",
+     "fw": "650"
+    }
+   ],
+   "p": [
+    {
+     "text": "أخبار المنتج وأدلة عملية حول أنظمة ERP ا",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    },
+    {
+     "text": "ما تتطلبه ضريبة الشركات في الإمارات من ا",
+     "fs": "17px",
+     "lh": "29.75px",
+     "fw": "400"
+    },
+    {
+     "text": "تاريخ النشر 24 نوفمبر 2026\nمدة القراءة: ",
+     "fs": "13px",
+     "lh": "22.75px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 114,
+     "h": 18
+    }
+   ]
+  }
+ }
+]

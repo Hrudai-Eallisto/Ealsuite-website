@@ -1,0 +1,1787 @@
+[
+ {
+  "url": "http://localhost:3200/ar/features/integrations/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 643,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 2205
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "واجهة API وتكاملات نظام ERP | EalSuite",
+   "titleLen": 38,
+   "description": "واجهة API موثقة بصيغة JSON للمبيعات والمشتريات والمدفوعات والقيود والمستندات، برموز وصول شخصية وصلاحيات التطبيق نفسها.",
+   "descLen": 118,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/ar/features/integrations/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/features/integrations/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/features/integrations/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/features/integrations/"
+    ]
+   ],
+   "og": {
+    "title": "واجهة API وتكاملات نظام ERP | EalSuite",
+    "description": "واجهة API موثقة بصيغة JSON للمبيعات والمشتريات والمدفوعات والقيود والمستندات، برموز وصول شخصية وصلاحيات التطبيق نفسها.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/ar/features/integrations/",
+    "type": "website",
+    "locale": "ar_AE"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "ar",
+   "dir": "rtl",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "واجهة API وتكاملات نظام ERP",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ما يمكنك فعله في واجهة API والتكاملات",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "سجلات المبيعات",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "سجلات المشتريات",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "حركة الأموال",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "المستندات",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "البيانات المرجعية",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "رموز وصول شخصية",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "صلاحيات التطبيق نفسها",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "البحث والتصفح",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "الرسائل من مكان واحد",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الأسئلة الشائعة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "يعمل مع",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "شاهد EalSuite ببيانات شركتك",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المنصة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "القطاعات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشركة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "للعملاء",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "http://localhost:3200/media/intro-logo-end-192.webp",
+     "alt": "",
+     "w": "192",
+     "h": "192",
+     "natural": [
+      192,
+      192
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/Ealsuit-Logo-248.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      124,
+      43
+     ],
+     "rendered": [
+      81,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "http://localhost:3200/ar/features/integrations/#main",
+     "text": "انتقل إلى المحتوى",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/why-ealsuite/",
+     "text": "لماذا EalSuite؟",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/integrations/",
+     "text": "EN",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "الرئيسية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "استكشف الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "توثيق واجهة API والتكاملات ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "المبيعات وإدارة العملاء →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "المشتريات →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "المحاسبة →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "تواصل مع فريق المبيعات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "الشركات الناشئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "الشركات الصغيرة والمتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "الشركات المتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "الشركات الكبيرة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "التجارة والجملة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "التصنيع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "الخدمات المهنية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "المقاولات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "الخدمات المالية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "التجزئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "البرمجيات والاشتراكات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "العقارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "من نحن",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "اتصل بنا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/privacy-policy/",
+     "text": "سياسة الخصوصية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/terms-of-service/",
+     "text": "شروط الخدمة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "التوثيق ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "ملاحظات الإصدار ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "توثيق API ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "الدعم",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "تحدّث معنا عبر واتساب",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp"
+       }
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://ealsuite.com/ar/features/integrations/#webpage",
+       "url": "https://ealsuite.com/ar/features/integrations/",
+       "name": "واجهة API وتكاملات نظام ERP | EalSuite",
+       "description": "واجهة API موثقة بصيغة JSON للمبيعات والمشتريات والمدفوعات والقيود والمستندات، برموز وصول شخصية وصلاحيات التطبيق نفسها.",
+       "inLanguage": "ar",
+       "isPartOf": {
+        "@id": "https://ealsuite.com/#website"
+       },
+       "about": {
+        "@id": "https://ealsuite.com/#software"
+       }
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "الرئيسية",
+         "item": "https://ealsuite.com/ar/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "الميزات",
+         "item": "https://ealsuite.com/ar/features/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "واجهة API والتكاملات",
+         "item": "https://ealsuite.com/ar/features/integrations/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "كيف تتم المصادقة؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "أنشئ رمز وصول شخصيًا من ملفك وأرسله رمزًا من نوع Bearer، مع الفرع الذي تعمل فيه."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "هل تبقى قواعد العمل سارية عبر واجهة API؟",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم. تُطبق أقفال المعاملات وحدود الائتمان والأصناف المعطلة على طلبات واجهة API كما في التطبيق."
+       }
+      }
+     ]
+    }
+   ],
+   "wordCount": 210,
+   "hasMain": true,
+   "landmarks": {
+    "header": 1,
+    "nav": 2,
+    "footer": 1
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "http://localhost:3200/_next/static/chunks/2d2q3167uqxkm.js",
+    "http://localhost:3200/_next/static/chunks/23e6jep2anmtk.js",
+    "http://localhost:3200/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+    "http://localhost:3200/_next/static/chunks/3qfy96eoyh-ek.js",
+    "http://localhost:3200/_next/static/chunks/3c8ut-vignxfu.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "http://localhost:3200/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+   ],
+   "stylesheets": [
+    "http://localhost:3200/_next/static/chunks/0422q75cbpsyu.css",
+    "http://localhost:3200/_next/static/chunks/2kn5qku48glm_.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/3972092ebe867b96-s.p.3pc31ksexexjr.woff2"
+    ],
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/eae36d76604ca789-s.p.0c2_t2gk2q9t2.woff2"
+    ],
+    [
+     "image",
+     "http://localhost:3200/media/intro-logo-end-192.webp"
+    ],
+    [
+     "script",
+     "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Segoe UI",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "واجهة API وتكاملات نظام ERP",
+     "ff": "Readex Pro",
+     "fs": "56px",
+     "fw": "700",
+     "lh": "72.8px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 780
+    }
+   ],
+   "h2": [
+    {
+     "text": "ما يمكنك فعله في واجهة API والتكاملات",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "الأسئلة الشائعة",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "يعمل مع",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "شاهد EalSuite ببيانات شركتك",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "54.08px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 588
+    },
+    {
+     "text": "المنصة",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "600",
+     "lh": "18.2px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 182
+    },
+    {
+     "text": "القطاعات",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "600",
+     "lh": "18.2px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 182
+    }
+   ],
+   "h3": [
+    {
+     "text": "سجلات المبيعات",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 365
+    },
+    {
+     "text": "سجلات المشتريات",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 365
+    },
+    {
+     "text": "حركة الأموال",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 365
+    },
+    {
+     "text": "المستندات",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 365
+    },
+    {
+     "text": "البيانات المرجعية",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 365
+    },
+    {
+     "text": "رموز وصول شخصية",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 365
+    }
+   ],
+   "p": [
+    {
+     "text": "واجهة API موثقة بصيغة JSON للمبيعات والمشتريات وال",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 613
+    },
+    {
+     "text": "أنشئ وحدّث واعرض وشارك الفواتير وأوامر البيع وعروض",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "400",
+     "lh": "21.7px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 365
+    },
+    {
+     "text": "فواتير الشراء وأوامر الشراء والإشعارات المدينة.",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "400",
+     "lh": "21.7px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 365
+    },
+    {
+     "text": "المدفوعات والتحويلات والمصروفات والإيداعات والقيود",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "400",
+     "lh": "21.7px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 365
+    },
+    {
+     "text": "ارفع ملفًا برابط موقّع وأرفقه بفاتورة.",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "400",
+     "lh": "21.7px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 365
+    },
+    {
+     "text": "العملاء والموردون والأصناف والضرائب والعملات والمش",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "400",
+     "lh": "21.7px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 365
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "+91 79943 31664",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "600",
+     "lh": "24.5px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 114
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    }
+   ],
+   "buttons": [
+    {
+     "text": "انتقل إلى المحتوى",
+     "h": 50,
+     "w": 163,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(173, 83, 5)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 40,
+     "w": 169,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 169,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 46,
+     "w": 181,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "استكشف الميزات",
+     "h": 46,
+     "w": 165,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المبيعات وإدارة العملاء\n→",
+     "h": 60,
+     "w": 281,
+     "pad": "16px 16px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المشتريات\n→",
+     "h": 60,
+     "w": 281,
+     "pad": "16px 16px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "المحاسبة\n→",
+     "h": 60,
+     "w": 281,
+     "pad": "16px 16px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 46,
+     "w": 181,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "تواصل مع فريق المبيعات",
+     "h": 46,
+     "w": 217,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "_8IguOG_hero",
+     "tag": "SECTION",
+     "pt": "104px",
+     "pb": "32px",
+     "mt": "0px",
+     "h": 466
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 602
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_white ",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 340
+    },
+    {
+     "cls": "_8IguOG_section _8IguOG_alt _8IguOG_tight",
+     "tag": "SECTION",
+     "pt": "36px",
+     "pb": "36px",
+     "mt": "0px",
+     "h": 210
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 172
+    }
+   ],
+   "containerMaxWidths": [
+    "1200px",
+    "780px",
+    "613.276px",
+    "720px",
+    "860px",
+    "722.33px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "17px",
+      204
+     ],
+     [
+      "15px",
+      87
+     ],
+     [
+      "13px",
+      77
+     ],
+     [
+      "14px",
+      41
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "18.4px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "12px",
+      6
+     ],
+     [
+      "41.6px",
+      4
+     ],
+     [
+      "18.72px",
+      2
+     ],
+     [
+      "16px",
+      2
+     ],
+     [
+      "56px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      433
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      6
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      163
+     ],
+     [
+      "rgb(94, 94, 94)",
+      149
+     ],
+     [
+      "rgb(11, 11, 12)",
+      113
+     ],
+     [
+      "rgb(110, 106, 101)",
+      10
+     ],
+     [
+      "rgb(255, 255, 255)",
+      6
+     ],
+     [
+      "rgb(53, 120, 118)",
+      5
+     ],
+     [
+      "rgb(173, 83, 5)",
+      2
+     ],
+     [
+      "rgb(235, 229, 223)",
+      2
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      17
+     ],
+     [
+      "rgb(53, 120, 118)",
+      4
+     ],
+     [
+      "rgb(255, 239, 228)",
+      3
+     ],
+     [
+      "rgb(250, 248, 246)",
+      3
+     ],
+     [
+      "rgb(173, 83, 5)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      69
+     ],
+     [
+      "6px",
+      20
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(49, 49, 49, 0.45) 0px 30px 70px -36px, rgba(0, 0, 0, 0.16) 0px 8px 20px -12px",
+      4
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      311
+     ],
+     [
+      "600",
+      93
+     ],
+     [
+      "500",
+      23
+     ],
+     [
+      "700",
+      14
+     ],
+     [
+      "650",
+      9
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#6e6a65",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#ad5305",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-green": "#357876",
+    "--c-green-dark": "#2f6b69",
+    "--c-alt": "#faf8f6",
+    "--c-action": "var(--c-green)",
+    "--c-action-hover": "var(--c-green-dark)",
+    "--fs-display": "clamp(2.3rem, 4.4vw, 3.6rem)",
+    "--fs-h1": "clamp(2.2rem, 4.4vw, 3.5rem)",
+    "--fs-h2": "clamp(1.8rem, 3.2vw, 2.6rem)",
+    "--fs-h3": "clamp(1.3rem, 2vw, 1.6rem)",
+    "--fs-h4": "1.15rem",
+    "--fs-lead": "clamp(1.05rem, 1.3vw, 1.18rem)",
+    "--fs-body": "16px",
+    "--fs-md": "15px",
+    "--fs-sm": "14px",
+    "--fs-xs": "13px",
+    "--fs-2xs": "12px",
+    "--sp-1": "4px",
+    "--sp-2": "8px",
+    "--sp-3": "12px",
+    "--sp-4": "16px",
+    "--sp-5": "24px",
+    "--sp-6": "32px",
+    "--sp-7": "48px",
+    "--sp-8": "64px",
+    "--sp-9": "96px",
+    "--section-pad": "clamp(28px, 3.4vw, 48px)",
+    "--r-sm": "4px",
+    "--r-md": "6px",
+    "--r-lg": "8px",
+    "--r-xl": "12px",
+    "--r-pill": "999px",
+    "--shadow-sm": "0 1px 3px #0000001f",
+    "--shadow-md": "0 1px 2px #0000000a, 0 20px 48px -28px #00000047",
+    "--shadow-lg": "0 30px 70px -36px #31313173, 0 8px 20px -12px #00000029",
+    "--btn-h": "46px",
+    "--btn-pad": "0 22px",
+    "--btn-h-sm": "40px",
+    "--btn-pad-sm": "0 16px",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/ar/features/integrations/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 643,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 3417
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "واجهة API وتكاملات نظام ERP",
+     "fs": "35.2px",
+     "lh": "45.76px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "ما يمكنك فعله في واجهة API والتكاملات",
+     "fs": "28.8px",
+     "lh": "37.44px",
+     "fw": "700"
+    },
+    {
+     "text": "الأسئلة الشائعة",
+     "fs": "28.8px",
+     "lh": "37.44px",
+     "fw": "700"
+    },
+    {
+     "text": "يعمل مع",
+     "fs": "28.8px",
+     "lh": "37.44px",
+     "fw": "700"
+    }
+   ],
+   "p": [
+    {
+     "text": "واجهة API موثقة بصيغة JSON للمبيعات والم",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    },
+    {
+     "text": "أنشئ وحدّث واعرض وشارك الفواتير وأوامر ا",
+     "fs": "14px",
+     "lh": "21.7px",
+     "fw": "400"
+    },
+    {
+     "text": "فواتير الشراء وأوامر الشراء والإشعارات ا",
+     "fs": "14px",
+     "lh": "21.7px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "text": "الرئيسية",
+     "w": 48,
+     "h": 16
+    },
+    {
+     "text": "الميزات",
+     "w": 42,
+     "h": 16
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 114,
+     "h": 18
+    }
+   ]
+  }
+ }
+]

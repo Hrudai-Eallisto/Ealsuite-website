@@ -31,6 +31,8 @@ export type SolutionPage = {
   capabilities: (Item & { crop?: CropId })[];
   /** Industry pages: the document flow, 4–5 short steps. */
   flow?: string[];
+  /** How the work runs day to day, step by step, from documented features only (docs.ealsuite.com). */
+  workflow?: { nav: string; title: string; lead: string; steps: Item[] };
   /** Modules this audience typically uses, by name. */
   modules: string[];
   /** Outcomes, 3 items. `value` only when the old page states a real figure. */

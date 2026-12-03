@@ -199,6 +199,9 @@ Redirect 301 /wp-content/uploads/2025/05/waseem.jpg /images/waseem.webp
 	Header always set Referrer-Policy "strict-origin-when-cross-origin"
 	Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 	Header always set Strict-Transport-Security "max-age=31536000"
+	# Content-Security-Policy: only this site, Ahrefs analytics and the cal.com booking calendar may load scripts, frames
+	# and connections. Next.js static pages need inline scripts and styles. Tested with audit/tooling/csp-test.mjs (no violations).
+	Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://analytics.ahrefs.com https://app.cal.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://app.cal.com https://cal.com; font-src 'self' data:; connect-src 'self' https://analytics.ahrefs.com https://app.cal.com https://cal.com; frame-src https://app.cal.com https://cal.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 
 	# (The server is LiteSpeed, which ignores Apache <If> blocks, so caching is set by file type.)
 	# JS/CSS are only ever Next.js build files, whose names change when their content does:

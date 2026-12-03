@@ -1,0 +1,13 @@
+{
+ "url": "http://localhost:3200/ar/blog/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 10
+  }
+ ],
+ "passes": 44
+}

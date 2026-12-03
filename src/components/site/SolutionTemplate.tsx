@@ -26,6 +26,7 @@ export default function SolutionTemplate({ slug, locale = "en" }: { slug: string
   const links = [
     { id: "challenges", label: sec.challenges },
     { id: "features", label: sec.features },
+    ...(page.workflow ? [{ id: "workflow", label: page.workflow.nav }] : []),
     ...(page.flow?.length ? [{ id: "flow", label: sec.flow }] : []),
     { id: "modules", label: sec.modules },
     ...(page.faqs.length ? [{ id: "faq", label: sec.faq }] : []),
@@ -51,7 +52,7 @@ export default function SolutionTemplate({ slug, locale = "en" }: { slug: string
           crop={heroCrop}
         />
         <div className={s.sideLayout}>
-          <InPageNav links={links} title={t.onThisPage} cta={t.bookDemo} ctaHref={L("/contact/")} />
+          <InPageNav links={links} title={t.onThisPage} />
           <div className={s.sideMain}>
 
         <Section tone="alt" id="challenges">
@@ -64,14 +65,21 @@ export default function SolutionTemplate({ slug, locale = "en" }: { slug: string
           <FeatureRows items={page.capabilities} />
         </Section>
 
+        {page.workflow ? (
+          <Section tone="alt" id="workflow">
+            <Head title={page.workflow.title} lead={page.workflow.lead} />
+            <Cards items={page.workflow.steps} columns={page.workflow.steps.length % 3 === 0 ? 3 : 2} numbered />
+          </Section>
+        ) : null}
+
         {page.flow?.length ? (
-          <Section tone="alt" id="flow">
+          <Section tone={page.workflow ? "white" : "alt"} id="flow">
             <Head title={t.solution.flowTitle} lead={t.solution.flowLead} />
             <Flow steps={page.flow} />
           </Section>
         ) : null}
 
-        <Section id="modules" tone={page.flow?.length ? "white" : "alt"}>
+        <Section id="modules" tone={page.flow?.length ? (page.workflow ? "alt" : "white") : page.workflow ? "white" : "alt"}>
           <div className={s.split2}>
             <Head title={t.solution.modulesTitle} />
             <Chips items={page.modules} />

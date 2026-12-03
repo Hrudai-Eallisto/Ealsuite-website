@@ -1,5 +1,7 @@
 # Audit scores
 
+> **Superseded (3 December 2026).** This describes the site before the fixes. Current scores and results are in [re-audit/REPORT.md](re-audit/REPORT.md) (overall 7.7 / 10, was 6.4).
+
 Scale: 10 = best-in-class for an enterprise software site, 7 = solid professional work with clear gaps, 5 = noticeable problems a buyer or
 auditor would find, 3 = broken. Scores are not inflated: a category with a defect on every page cannot score above 6.
 

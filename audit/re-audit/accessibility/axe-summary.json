@@ -1,0 +1,585 @@
+{
+ "generated": "2026-12-03T06:23:55.003Z",
+ "tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa",
+  "best-practice"
+ ],
+ "scans": 114,
+ "byRule": {},
+ "perPage": [
+  {
+   "url": "http://localhost:3200/ar/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/why-ealsuite/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/why-ealsuite/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/why-ealsuite/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/product-tour/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/product-tour/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/product-tour/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/about/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/about/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/about/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/contact/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/contact/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/contact/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/support/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/support/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/support/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/privacy-policy/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/privacy-policy/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/privacy-policy/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/terms-of-service/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/terms-of-service/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-startups-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/terms-of-service/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-startups-in-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-smes-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-smes-in-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/manufacturing-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/professional-services-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/manufacturing-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/professional-services-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/construction-projects-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/professional-services-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/construction-projects-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-for-financial-services-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/construction-projects-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-for-financial-services-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-for-retail-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/erp-for-retail-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/saas-subscription-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-for-retail-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/saas-subscription-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/real-estate/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/real-estate/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/sales/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/real-estate/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/sales/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/sales/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/purchase/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/purchase/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/purchase/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/inventory/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/inventory/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/inventory/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/manufacturing/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/manufacturing/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/manufacturing/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/accounting/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/accounting/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/tax/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/accounting/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/tax/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/projects/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/tax/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/projects/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/projects/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/reports/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/reports/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/integrations/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/reports/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/features/integrations/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/features/integrations/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/month-end-close-checklist-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/month-end-close-checklist-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/stock-count-inventory-valuation-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-e-invoicing-guide/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/stock-count-inventory-valuation-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/uae-e-invoicing-guide/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-vat-return-guide/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-e-invoicing-guide/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/tally-to-cloud-erp-migration-checklist/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/uae-vat-return-guide/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-vat-return-guide/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/tally-to-cloud-erp-migration-checklist/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+   "viewport": "mobile-390",
+   "violations": []
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/",
+   "viewport": "desktop-1440",
+   "violations": []
+  }
+ ]
+}

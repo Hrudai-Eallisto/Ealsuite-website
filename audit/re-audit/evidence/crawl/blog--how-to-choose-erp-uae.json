@@ -1,0 +1,1778 @@
+[
+ {
+  "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 638,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5410
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "How to choose an ERP for a growing UAE business | EalSuite",
+   "titleLen": 58,
+   "description": "How to choose an ERP for a growing UAE business: requirements by size and industry, VAT and e-invoicing needs, questions to ask vendors and total cost.",
+   "descLen": 151,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/blog/how-to-choose-erp-uae/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/blog/how-to-choose-erp-uae/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/blog/how-to-choose-erp-uae/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/blog/how-to-choose-erp-uae/"
+    ]
+   ],
+   "og": {
+    "title": "How to choose an ERP for a growing UAE business | EalSuite",
+    "description": "How to choose an ERP for a growing UAE business: requirements by size and industry, VAT and e-invoicing needs, questions to ask vendors and total cost.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/blog/how-to-choose-erp-uae/",
+    "type": "article",
+    "locale": "en_US"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "en-US",
+   "dir": "",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "How to choose an ERP for a growing UAE business",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "What should an ERP do for a UAE business?",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ERP requirements by business size",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Startups",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Small and medium enterprises",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Medium businesses",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Large businesses and groups",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ERP requirements by industry",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Questions to ask ERP vendors",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Understanding the total cost of an ERP",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "How to plan an ERP implementation",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Warning signs during selection",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Where EalSuite fits",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Key takeaways",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Sources",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "See EalSuite with your own data",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Platform",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Industries",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Company",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "For customers",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "http://localhost:3200/media/intro-logo-end-192.webp",
+     "alt": "",
+     "w": "192",
+     "h": "192",
+     "natural": [
+      192,
+      192
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/Ealsuit-Logo-248.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      124,
+      43
+     ],
+     "rendered": [
+      81,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "http://localhost:3200/blog/how-to-choose-erp-uae/#main",
+     "text": "Skip to content",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/why-ealsuite/",
+     "text": "Why EalSuite?",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/",
+     "text": "عربي",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/",
+     "text": "Home",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "Blog",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+     "text": "u.ae: Value added tax (VAT)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+     "text": "u.ae: Corporate tax",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/",
+     "text": "Ministry of Finance: UAE eInvoicing",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://tax.gov.ae/en/taxes/Vat/uae.einvoicing.aspx",
+     "text": "Federal Tax Authority: UAE e-invoicing",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "All articles",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Contact sales",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "Features",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-startups-in-uae/",
+     "text": "Startups",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "SMEs",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+     "text": "Medium businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+     "text": "Large businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "Trading & wholesale",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "Manufacturing",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "Professional services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "Construction",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "Financial services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "Retail",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "SaaS & subscription",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "Real estate",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/about/",
+     "text": "About",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Contact",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "Blog",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/privacy-policy/",
+     "text": "Privacy policy",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/terms-of-service/",
+     "text": "Terms of service",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "Documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "Release notes ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "API documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "Support",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "Chat with us on WhatsApp",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp"
+       }
+      },
+      {
+       "@type": "BlogPosting",
+       "@id": "https://ealsuite.com/blog/how-to-choose-erp-uae/#article",
+       "mainEntityOfPage": "https://ealsuite.com/blog/how-to-choose-erp-uae/",
+       "url": "https://ealsuite.com/blog/how-to-choose-erp-uae/",
+       "headline": "How to choose an ERP for a growing UAE business",
+       "description": "How to choose an ERP for a growing UAE business: requirements by size and industry, VAT and e-invoicing needs, questions to ask vendors and total cost.",
+       "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "datePublished": "2026-10-06",
+       "dateModified": "2026-10-06",
+       "inLanguage": "en-US",
+       "keywords": "ERP selection, UAE business, Cloud ERP",
+       "author": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "citation": [
+        "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+        "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+        "https://mof.gov.ae/en/about-us/initiatives/einvoicing/",
+        "https://tax.gov.ae/en/taxes/Vat/uae.einvoicing.aspx"
+       ]
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "Home",
+         "item": "https://ealsuite.com/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "Blog",
+         "item": "https://ealsuite.com/blog/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "How to choose an ERP for a growing UAE business",
+         "item": "https://ealsuite.com/blog/how-to-choose-erp-uae/"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "wordCount": 1032,
+   "hasMain": true,
+   "landmarks": {
+    "header": 2,
+    "nav": 2,
+    "footer": 2
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "http://localhost:3200/_next/static/chunks/2d2q3167uqxkm.js",
+    "http://localhost:3200/_next/static/chunks/23e6jep2anmtk.js",
+    "http://localhost:3200/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+    "http://localhost:3200/_next/static/chunks/3qfy96eoyh-ek.js",
+    "http://localhost:3200/_next/static/chunks/3c8ut-vignxfu.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "http://localhost:3200/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+   ],
+   "stylesheets": [
+    "http://localhost:3200/_next/static/chunks/0422q75cbpsyu.css",
+    "http://localhost:3200/_next/static/chunks/2kn5qku48glm_.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/3972092ebe867b96-s.p.3pc31ksexexjr.woff2"
+    ],
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/eae36d76604ca789-s.p.0c2_t2gk2q9t2.woff2"
+    ],
+    [
+     "image",
+     "http://localhost:3200/media/intro-logo-end-192.webp"
+    ],
+    [
+     "script",
+     "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Segoe UI",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "How to choose an ERP for a growing UAE business",
+     "ff": "Readex Pro",
+     "fs": "56px",
+     "fw": "700",
+     "lh": "62.72px",
+     "ls": "-1.12px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h2": [
+    {
+     "text": "What should an ERP do for a UAE business?",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "32px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "ERP requirements by business size",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "32px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "ERP requirements by industry",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "32px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Questions to ask ERP vendors",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "32px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Understanding the total cost of an ERP",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "32px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "How to plan an ERP implementation",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "32px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h3": [
+    {
+     "text": "Startups",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "-0.46px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Small and medium enterprises",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "-0.46px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Medium businesses",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "-0.46px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "Large businesses and groups",
+     "ff": "Readex Pro",
+     "fs": "18.4px",
+     "fw": "650",
+     "lh": "23.92px",
+     "ls": "-0.46px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "p": [
+    {
+     "text": "A practical guide to choosing an ERP in the UAE: r",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 726
+    },
+    {
+     "text": "Published 6 October 2026\n4 min read",
+     "ff": "Readex Pro",
+     "fs": "13px",
+     "fw": "400",
+     "lh": "20.8px",
+     "ls": "normal",
+     "color": "rgb(110, 106, 101)",
+     "maxW": 726
+    },
+    {
+     "text": "The right ERP for a growing UAE business is one th",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "Every business is different, but some requirements",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "Focus on invoicing, VAT, expenses and simple repor",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "SMEs replacing Tally or spreadsheets usually need ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "u.ae: Value added tax (VAT)",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "24.32px",
+     "ls": "normal",
+     "color": "rgb(53, 120, 118)",
+     "maxW": 198
+    },
+    {
+     "text": "u.ae: Corporate tax",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "24.32px",
+     "ls": "normal",
+     "color": "rgb(53, 120, 118)",
+     "maxW": 137
+    },
+    {
+     "text": "Ministry of Finance: UAE eInvoicing",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "24.32px",
+     "ls": "normal",
+     "color": "rgb(53, 120, 118)",
+     "maxW": 260
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Skip to content",
+     "h": 46,
+     "w": 146,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(173, 83, 5)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 40,
+     "w": 130,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 130,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 46,
+     "w": 142,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Contact sales",
+     "h": 46,
+     "w": 144,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "G2D_EG_article",
+     "tag": "ARTICLE",
+     "pt": "0px",
+     "pb": "0px",
+     "mt": "92px",
+     "h": 4715
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 164
+    }
+   ],
+   "containerMaxWidths": [
+    "840px",
+    "1200px",
+    "681.418px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "16px",
+      172
+     ],
+     [
+      "16.96px",
+      85
+     ],
+     [
+      "15px",
+      79
+     ],
+     [
+      "13px",
+      79
+     ],
+     [
+      "14px",
+      32
+     ],
+     [
+      "15.2px",
+      11
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "12px",
+      9
+     ],
+     [
+      "25.6px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "18.4px",
+      4
+     ],
+     [
+      "18.72px",
+      2
+     ],
+     [
+      "56px",
+      1
+     ],
+     [
+      "16.8px",
+      1
+     ],
+     [
+      "41.6px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      491
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      206
+     ],
+     [
+      "rgb(94, 94, 94)",
+      138
+     ],
+     [
+      "rgb(11, 11, 12)",
+      129
+     ],
+     [
+      "rgb(110, 106, 101)",
+      13
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ],
+     [
+      "rgb(173, 83, 5)",
+      5
+     ],
+     [
+      "rgb(53, 120, 118)",
+      5
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      11
+     ],
+     [
+      "rgb(255, 239, 228)",
+      6
+     ],
+     [
+      "rgb(53, 120, 118)",
+      3
+     ],
+     [
+      "rgb(173, 83, 5)",
+      1
+     ],
+     [
+      "rgba(255, 255, 255, 0.96)",
+      1
+     ],
+     [
+      "rgb(250, 248, 246)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      69
+     ],
+     [
+      "6px",
+      15
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "999px",
+      3
+     ],
+     [
+      "12px",
+      1
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(49, 49, 49, 0.45) 0px 30px 70px -36px, rgba(0, 0, 0, 0.16) 0px 8px 20px -12px",
+      4
+     ],
+     [
+      "rgb(235, 229, 223) 0px 1px 0px 0px, rgba(0, 0, 0, 0.18) 0px 6px 16px -12px",
+      1
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      349
+     ],
+     [
+      "600",
+      88
+     ],
+     [
+      "650",
+      34
+     ],
+     [
+      "500",
+      20
+     ],
+     [
+      "700",
+      11
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#6e6a65",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#ad5305",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-green": "#357876",
+    "--c-green-dark": "#2f6b69",
+    "--c-alt": "#faf8f6",
+    "--c-action": "var(--c-green)",
+    "--c-action-hover": "var(--c-green-dark)",
+    "--fs-display": "clamp(2.3rem, 4.4vw, 3.6rem)",
+    "--fs-h1": "clamp(2.2rem, 4.4vw, 3.5rem)",
+    "--fs-h2": "clamp(1.8rem, 3.2vw, 2.6rem)",
+    "--fs-h3": "clamp(1.3rem, 2vw, 1.6rem)",
+    "--fs-h4": "1.15rem",
+    "--fs-lead": "clamp(1.05rem, 1.3vw, 1.18rem)",
+    "--fs-body": "16px",
+    "--fs-md": "15px",
+    "--fs-sm": "14px",
+    "--fs-xs": "13px",
+    "--fs-2xs": "12px",
+    "--sp-1": "4px",
+    "--sp-2": "8px",
+    "--sp-3": "12px",
+    "--sp-4": "16px",
+    "--sp-5": "24px",
+    "--sp-6": "32px",
+    "--sp-7": "48px",
+    "--sp-8": "64px",
+    "--sp-9": "96px",
+    "--section-pad": "clamp(28px, 3.4vw, 48px)",
+    "--r-sm": "4px",
+    "--r-md": "6px",
+    "--r-lg": "8px",
+    "--r-xl": "12px",
+    "--r-pill": "999px",
+    "--shadow-sm": "0 1px 3px #0000001f",
+    "--shadow-md": "0 1px 2px #0000000a, 0 20px 48px -28px #00000047",
+    "--shadow-lg": "0 30px 70px -36px #31313173, 0 8px 20px -12px #00000029",
+    "--btn-h": "46px",
+    "--btn-pad": "0 22px",
+    "--btn-h-sm": "40px",
+    "--btn-pad-sm": "0 16px",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+  "viewport": "laptop-1366",
+  "status": 200,
+  "loadMs": 632,
+  "overflow": {
+   "clientWidth": 1366,
+   "scrollWidth": 1366,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5406
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+  "viewport": "tablet-768",
+  "status": 200,
+  "loadMs": 644,
+  "overflow": {
+   "clientWidth": 768,
+   "scrollWidth": 768,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5824
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 612,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 8835
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "How to choose an ERP for a growing UAE b",
+     "fs": "35.2px",
+     "lh": "39.424px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "What should an ERP do for a UAE business",
+     "fs": "20.8px",
+     "lh": "26px",
+     "fw": "650"
+    },
+    {
+     "text": "ERP requirements by business size",
+     "fs": "20.8px",
+     "lh": "26px",
+     "fw": "650"
+    },
+    {
+     "text": "ERP requirements by industry",
+     "fs": "20.8px",
+     "lh": "26px",
+     "fw": "650"
+    }
+   ],
+   "p": [
+    {
+     "text": "A practical guide to choosing an ERP in ",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    },
+    {
+     "text": "Published 6 October 2026\n4 min read",
+     "fs": "13px",
+     "lh": "20.8px",
+     "fw": "400"
+    },
+    {
+     "text": "The right ERP for a growing UAE business",
+     "fs": "16.96px",
+     "lh": "29.68px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 53,
+     "h": 24
+    },
+    {
+     "text": "Home",
+     "w": 37,
+     "h": 16
+    },
+    {
+     "text": "Blog",
+     "w": 28,
+     "h": 16
+    },
+    {
+     "text": "u.ae: Value added tax (VAT)",
+     "w": 198,
+     "h": 19
+    },
+    {
+     "text": "u.ae: Corporate tax",
+     "w": 137,
+     "h": 19
+    },
+    {
+     "text": "Ministry of Finance: UAE eInvo",
+     "w": 260,
+     "h": 19
+    },
+    {
+     "text": "Federal Tax Authority: UAE e-i",
+     "w": 280,
+     "h": 19
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 114,
+     "h": 18
+    }
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+  "viewport": "smallmobile-360",
+  "status": 200,
+  "loadMs": 615,
+  "overflow": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 9478
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ }
+]

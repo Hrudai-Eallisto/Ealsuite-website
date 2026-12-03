@@ -1,9 +1,9 @@
 // Checks every unique link found in the desktop crawl: internal (live host) and external.
 import fs from 'node:fs';
 import path from 'node:path';
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = process.env.AUDIT_ROOT ? path.resolve(process.env.AUDIT_ROOT) : path.resolve(import.meta.dirname, '..');
 const dir = path.join(ROOT, 'evidence', 'crawl');
-const BASE = 'https://ealsuiteweb.vercel.app';
+const BASE = process.env.AUDIT_BASE ?? 'https://ealsuiteweb.vercel.app';
 const links = new Map(); const imgs = new Map();
 for (const f of fs.readdirSync(dir)) {
   const d = JSON.parse(fs.readFileSync(path.join(dir, f)))[0];

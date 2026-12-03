@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 const BASE = process.env.AUDIT_BASE ?? 'https://ealsuiteweb.vercel.app';
-const ROOT = path.resolve(import.meta.dirname, '..');
+const ROOT = process.env.AUDIT_ROOT ? path.resolve(process.env.AUDIT_ROOT) : path.resolve(import.meta.dirname, '..');
 const OUT = process.env.AUDIT_LH_OUT ? path.resolve(process.env.AUDIT_LH_OUT) : path.join(ROOT, 'lighthouse'); fs.mkdirSync(OUT, { recursive: true });
 const PAGES = process.env.AUDIT_PAGES ? process.env.AUDIT_PAGES.split(',') : ['/', '/features/', '/product-tour/', '/contact/', '/manufacturing-erp-uae/', '/why-ealsuite/', '/about/', '/blog/', '/blog/how-to-choose-erp-uae/', '/ar/'];
 const slug = p => p === '/' ? 'home' : p === '/ar/' ? 'ar-home' : p.replace(/^\/|\/$/g, '').replace(/\//g, '--');

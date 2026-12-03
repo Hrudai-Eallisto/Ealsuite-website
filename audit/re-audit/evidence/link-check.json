@@ -1,0 +1,950 @@
+{
+ "checked": 113,
+ "problems": [],
+ "redirects": [
+  {
+   "url": "https://wa.me/917994331664",
+   "internal": false,
+   "status": 302,
+   "location": "https://api.whatsapp.com/send/?phone=917994331664&text&type=phone_number&app_absent=0",
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  }
+ ],
+ "images": {
+  "checked": 45,
+  "problems": []
+ },
+ "nonHttp": [
+  {
+   "href": "tel:+917994331664",
+   "foundOn": 76
+  },
+  {
+   "href": "mailto:info@ealsuite.com",
+   "foundOn": 6
+  },
+  {
+   "href": "mailto:support@ealsuite.com",
+   "foundOn": 4
+  },
+  {
+   "href": "mailto:legal@ealsuite.com",
+   "foundOn": 2
+  },
+  {
+   "href": "mailto:accounts@ealsuite.com",
+   "foundOn": 2
+  },
+  {
+   "href": "mailto:triage@ealsuite.com",
+   "foundOn": 2
+  }
+ ],
+ "all": [
+  {
+   "url": "http://localhost:3200/about/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/sales/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/purchase/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/inventory/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/manufacturing/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/accounting/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/projects/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 52,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/reports/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/features/integrations/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/product-tour/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-startups-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-smes-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/manufacturing-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/professional-services-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/construction-projects-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/erp-for-financial-services-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/erp-for-retail-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/saas-subscription-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/real-estate/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/blog/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/support/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 40,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/intro/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/release-notes/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/developer/api/overview/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/contact/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 56,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/why-ealsuite/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/about/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://www.linkedin.com/company/ealsuite",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://www.instagram.com/ealsuite",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://www.youtube.com/@ealsuite",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://twitter.com/ealsuite",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/privacy-policy/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 40,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/terms-of-service/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "https://wa.me/917994331664",
+   "internal": false,
+   "status": 302,
+   "location": "https://api.whatsapp.com/send/?phone=917994331664&text&type=phone_number&app_absent=0",
+   "foundOn": 76,
+   "example": "http://localhost:3200/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/sales/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/purchase/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/inventory/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/manufacturing/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/accounting/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/projects/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/reports/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/integrations/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/product-tour/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/manufacturing-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/professional-services-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/construction-projects-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/erp-for-retail-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/real-estate/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/support/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/contact/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/why-ealsuite/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/privacy-policy/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/terms-of-service/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 39,
+   "example": "http://localhost:3200/ar/about/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/"
+  },
+  {
+   "url": "http://localhost:3200/blog/how-to-choose-erp-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/"
+  },
+  {
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/"
+  },
+  {
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/"
+  },
+  {
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/"
+  },
+  {
+   "url": "https://tax.gov.ae/en/taxes/Vat/uae.einvoicing.aspx",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/how-to-choose-erp-uae/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/"
+  },
+  {
+   "url": "http://localhost:3200/blog/month-end-close-checklist-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/"
+  },
+  {
+   "url": "https://tax.gov.ae/en/taxes/Vat/vat.topics/filing.vat.returns.and.making.payments.aspx",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/"
+  },
+  {
+   "url": "https://tax.gov.ae/DataFolder/Files/Guides/VAT/Awareness/Get%20to%20know%20your%20Tax%20Obligations.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/"
+  },
+  {
+   "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Knowledge%20Center%20Page/VAT11%20-%20Tax%20invoices%20En.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 6,
+   "example": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/"
+  },
+  {
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-to-implement-vat-law-amendments-starting-january-2026/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/month-end-close-checklist-uae/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/"
+  },
+  {
+   "url": "http://localhost:3200/blog/stock-count-inventory-valuation-uae/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/"
+  },
+  {
+   "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-2-inventories/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/"
+  },
+  {
+   "url": "https://www.ifrs.org/content/dam/ifrs/about-us/our-history/2003-pr-on-improvements.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/"
+  },
+  {
+   "url": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal-Decree-Law-No-8-of-2017-and-amendments.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/"
+  },
+  {
+   "url": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Accounting%20Standards%20Guide%20-%2006%2011%202023.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/stock-count-inventory-valuation-uae/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/"
+  },
+  {
+   "url": "http://localhost:3200/blog/tally-to-cloud-erp-migration-checklist/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/"
+  },
+  {
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/"
+  },
+  {
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 6,
+   "example": "http://localhost:3200/ar/blog/tally-to-cloud-erp-migration-checklist/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-corporate-tax-records-small-business/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "https://tax.gov.ae/en/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20EN%20-%2010%2009%202023.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "https://mof.gov.ae/wp-content/uploads/2024/03/Cabinet-Decision-No.-75-of-2023-and-its-amendments-on-the-Administrative-Penalties-for-Violations-Related-to-the-Application-of-Federal-Decree-Law-No.-47-of-2022.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-corporate-tax-records-small-business/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/uae-e-invoicing-guide/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/uae-e-invoicing-guide/"
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-e-invoicing-guide/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/blog/uae-e-invoicing-guide/"
+  },
+  {
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-the-issuance-of-two-ministerial-decisions-on-the-scope-of-obligations-and-the-timelines-for-implementing-the-electronic-invoicing-system-2/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-e-invoicing-guide/"
+  },
+  {
+   "url": "http://localhost:3200/ar/blog/uae-vat-return-guide/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/uae-vat-return-guide/"
+  },
+  {
+   "url": "http://localhost:3200/blog/uae-vat-return-guide/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 3,
+   "example": "http://localhost:3200/ar/blog/uae-vat-return-guide/"
+  },
+  {
+   "url": "https://mof.gov.ae/wp-content/uploads/2025/11/Cabinet-Decision-No.-40-of-2017-and-its-amendments-v14.11.25.pdf",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/blog/uae-vat-return-guide/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/accounting/overview/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/accounting/"
+  },
+  {
+   "url": "http://localhost:3200/ar/features/tax/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 6,
+   "example": "http://localhost:3200/ar/features/accounting/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/inventory/overview/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/inventory/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/manufacturing/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/manufacturing/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/project-management/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/projects/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/purchase/overview/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/purchase/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/reports/overview/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/reports/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/sales/overview/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 4,
+   "example": "http://localhost:3200/ar/features/sales/"
+  },
+  {
+   "url": "http://localhost:3200/features/tax/",
+   "internal": true,
+   "status": 200,
+   "location": null,
+   "foundOn": 6,
+   "example": "http://localhost:3200/ar/features/tax/"
+  },
+  {
+   "url": "https://docs.ealsuite.com/docs/reports/tax-report/",
+   "internal": false,
+   "status": 200,
+   "location": null,
+   "foundOn": 2,
+   "example": "http://localhost:3200/ar/features/tax/"
+  }
+ ]
+}

@@ -1,0 +1,1642 @@
+[
+ {
+  "url": "http://localhost:3200/ar/blog/uae-vat-return-guide/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 671,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 5567
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+   "titleLen": 65,
+   "description": "كيفية تقديم إقرارات ضريبة القيمة المضافة عبر EmaraTax: مواعيد الاستحقاق، والفترات الضريبية، والسجلات، والأخطاء الشائعة، والغرامات، وقائمة تحقق لنهاية الفترة.",
+   "descLen": 157,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/ar/blog/uae-vat-return-guide/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/blog/uae-vat-return-guide/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/blog/uae-vat-return-guide/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/blog/uae-vat-return-guide/"
+    ]
+   ],
+   "og": {
+    "title": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+    "description": "كيفية تقديم إقرارات ضريبة القيمة المضافة عبر EmaraTax: مواعيد الاستحقاق، والفترات الضريبية، والسجلات، والأخطاء الشائعة، والغرامات، وقائمة تحقق لنهاية الفترة.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/ar/blog/uae-vat-return-guide/",
+    "type": "article",
+    "locale": "ar_AE"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "ar",
+   "dir": "rtl",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ما أساسيات ضريبة القيمة المضافة في الإمارات التي يجب أن يعرفها كل فريق مالي؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "متى يستحق إقرار ضريبة القيمة المضافة في الإمارات؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ماذا يتضمن إقرار ضريبة القيمة المضافة في الإمارات؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ما السجلات الواجب الاحتفاظ بها لضريبة القيمة المضافة في الإمارات؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ما الأخطاء الشائعة في إقرارات ضريبة القيمة المضافة وكيف تتجنبها؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "ما غرامات التأخر في تقديم الإقرار والتأخر في السداد؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "قائمة تحقق لنهاية الفترة لضريبة القيمة المضافة في الإمارات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "كيف يحافظ نظام تخطيط موارد المؤسسات (ERP) على دقة إقرارات ضريبة القيمة المضافة؟",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "أبرز النقاط",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المصادر",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "شاهد EalSuite ببيانات شركتك",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "المنصة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "القطاعات",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "الشركة",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "للعملاء",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "http://localhost:3200/media/intro-logo-end-192.webp",
+     "alt": "",
+     "w": "192",
+     "h": "192",
+     "natural": [
+      192,
+      192
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/Ealsuit-Logo-248.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      124,
+      43
+     ],
+     "rendered": [
+      81,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "http://localhost:3200/ar/blog/uae-vat-return-guide/#main",
+     "text": "انتقل إلى المحتوى",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/why-ealsuite/",
+     "text": "لماذا EalSuite؟",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/uae-vat-return-guide/",
+     "text": "EN",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/uae-vat-return-guide/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "الرئيسية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat",
+     "text": "u.ae: تقديم الإقرار الضريبي لضريبة القيمة المضافة",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+     "text": "u.ae: ضريبة القيمة المضافة (التسجيل)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Knowledge%20Center%20Page/VAT11%20-%20Tax%20invoices%20En.pdf",
+     "text": "الهيئة الاتحادية للضرائب: الفواتير الضريبية (دليل ضريبة القيمة المضافة)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/wp-content/uploads/2025/11/Cabinet-Decision-No.-40-of-2017-and-its-amendments-v14.11.25.pdf",
+     "text": "وزارة المالية: قرار مجلس الوزراء رقم 40 لسنة 2017 وتعديلاته (الغرامات الإدارية)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+     "text": "وزارة المالية: إرشادات الفوترة الإلكترونية في الإمارات (الاحتفاظ بالسجلات)",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "جميع المقالات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "احجز عرضًا توضيحيًا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "تواصل مع فريق المبيعات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "http://localhost:3200/ar/features/",
+     "text": "الميزات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-startups-in-uae/",
+     "text": "الشركات الناشئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-smes-in-uae/",
+     "text": "الشركات الصغيرة والمتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-medium-businesses-in-uae/",
+     "text": "الشركات المتوسطة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-software-for-large-businesses-in-uae/",
+     "text": "الشركات الكبيرة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/trading-and-wholesale-distribution-erp-uae/",
+     "text": "التجارة والجملة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/manufacturing-erp-uae/",
+     "text": "التصنيع",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/professional-services-erp-uae/",
+     "text": "الخدمات المهنية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/construction-projects-erp-uae/",
+     "text": "المقاولات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-financial-services-uae/",
+     "text": "الخدمات المالية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/erp-for-retail-uae/",
+     "text": "التجزئة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/saas-subscription-erp-uae/",
+     "text": "البرمجيات والاشتراكات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/real-estate/",
+     "text": "العقارات",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/about/",
+     "text": "من نحن",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/contact/",
+     "text": "اتصل بنا",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/blog/",
+     "text": "المدونة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/privacy-policy/",
+     "text": "سياسة الخصوصية",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/terms-of-service/",
+     "text": "شروط الخدمة",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "التوثيق ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "ملاحظات الإصدار ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "توثيق API ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/ar/support/",
+     "text": "الدعم",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "تحدّث معنا عبر واتساب",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp"
+       }
+      },
+      {
+       "@type": "BlogPosting",
+       "@id": "https://ealsuite.com/ar/blog/uae-vat-return-guide/#article",
+       "mainEntityOfPage": "https://ealsuite.com/ar/blog/uae-vat-return-guide/",
+       "url": "https://ealsuite.com/ar/blog/uae-vat-return-guide/",
+       "headline": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+       "description": "كيفية تقديم إقرارات ضريبة القيمة المضافة عبر EmaraTax: مواعيد الاستحقاق، والفترات الضريبية، والسجلات، والأخطاء الشائعة، والغرامات، وقائمة تحقق لنهاية الفترة.",
+       "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+       "datePublished": "2026-11-04",
+       "dateModified": "2026-11-04",
+       "inLanguage": "ar",
+       "keywords": "ضريبة القيمة المضافة, الضرائب في الإمارات, الفرق المالية",
+       "author": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "citation": [
+        "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat",
+        "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+        "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Knowledge%20Center%20Page/VAT11%20-%20Tax%20invoices%20En.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2025/11/Cabinet-Decision-No.-40-of-2017-and-its-amendments-v14.11.25.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf"
+       ]
+      },
+      {
+       "@type": "BreadcrumbList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "الرئيسية",
+         "item": "https://ealsuite.com/ar/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "المدونة",
+         "item": "https://ealsuite.com/ar/blog/"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عملي للفرق المالية",
+         "item": "https://ealsuite.com/ar/blog/uae-vat-return-guide/"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "wordCount": 1207,
+   "hasMain": true,
+   "landmarks": {
+    "header": 2,
+    "nav": 2,
+    "footer": 2
+   },
+   "videos": [],
+   "iframes": [],
+   "scripts": [
+    "http://localhost:3200/_next/static/chunks/2d2q3167uqxkm.js",
+    "http://localhost:3200/_next/static/chunks/23e6jep2anmtk.js",
+    "http://localhost:3200/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+    "http://localhost:3200/_next/static/chunks/3qfy96eoyh-ek.js",
+    "http://localhost:3200/_next/static/chunks/3c8ut-vignxfu.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "http://localhost:3200/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+   ],
+   "stylesheets": [
+    "http://localhost:3200/_next/static/chunks/0422q75cbpsyu.css",
+    "http://localhost:3200/_next/static/chunks/2kn5qku48glm_.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/3972092ebe867b96-s.p.3pc31ksexexjr.woff2"
+    ],
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/eae36d76604ca789-s.p.0c2_t2gk2q9t2.woff2"
+    ],
+    [
+     "image",
+     "http://localhost:3200/media/intro-logo-end-192.webp"
+    ],
+    [
+     "script",
+     "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Segoe UI",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "إقرارات ضريبة القيمة المضافة في الإمارات: دليل عمل",
+     "ff": "Readex Pro",
+     "fs": "56px",
+     "fw": "700",
+     "lh": "72.8px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h2": [
+    {
+     "text": "ما أساسيات ضريبة القيمة المضافة في الإمارات التي ي",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "33.28px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "متى يستحق إقرار ضريبة القيمة المضافة في الإمارات؟",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "33.28px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "ماذا يتضمن إقرار ضريبة القيمة المضافة في الإمارات؟",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "33.28px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "ما السجلات الواجب الاحتفاظ بها لضريبة القيمة المضا",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "33.28px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "ما الأخطاء الشائعة في إقرارات ضريبة القيمة المضافة",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "33.28px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    },
+    {
+     "text": "ما غرامات التأخر في تقديم الإقرار والتأخر في السدا",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "33.28px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 726
+    }
+   ],
+   "h3": [],
+   "p": [
+    {
+     "text": "كيف تعمل إقرارات ضريبة القيمة المضافة في الإمارات،",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 726
+    },
+    {
+     "text": "تاريخ النشر 4 نوفمبر 2026\nمدة القراءة: 5 دقائق",
+     "ff": "Readex Pro",
+     "fs": "13px",
+     "fw": "400",
+     "lh": "22.75px",
+     "ls": "normal",
+     "color": "rgb(110, 106, 101)",
+     "maxW": 726
+    },
+    {
+     "text": "تُقدَّم إقرارات ضريبة القيمة المضافة في الإمارات إ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "يستحق الإقرار والدفع عمومًا خلال 28 يومًا من نهاية",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "ضع تقويمك الداخلي بالعد التنازلي من تاريخ الاستحقا",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    },
+    {
+     "text": "يلخّص الإقرار قيمة توريداتك ومشترياتك خلال الفترة ",
+     "ff": "Readex Pro",
+     "fs": "16.96px",
+     "fw": "400",
+     "lh": "29.68px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 726
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "17px",
+     "fw": "400",
+     "lh": "29.75px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "u.ae: تقديم الإقرار الضريبي لضريبة القيمة المضافة",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(53, 120, 118)",
+     "maxW": 333
+    },
+    {
+     "text": "u.ae: ضريبة القيمة المضافة (التسجيل)",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(53, 120, 118)",
+     "maxW": 257
+    },
+    {
+     "text": "الهيئة الاتحادية للضرائب: الفواتير الضريبية (دليل ",
+     "ff": "Readex Pro",
+     "fs": "15.2px",
+     "fw": "400",
+     "lh": "26.6px",
+     "ls": "normal",
+     "color": "rgb(53, 120, 118)",
+     "maxW": 469
+    }
+   ],
+   "buttons": [
+    {
+     "text": "انتقل إلى المحتوى",
+     "h": 50,
+     "w": 163,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(173, 83, 5)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "17px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 40,
+     "w": 169,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 169,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "احجز عرضًا توضيحيًا",
+     "h": 46,
+     "w": 181,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "تواصل مع فريق المبيعات",
+     "h": 46,
+     "w": 217,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "G2D_EG_article",
+     "tag": "ARTICLE",
+     "pt": "0px",
+     "pb": "0px",
+     "mt": "92px",
+     "h": 4832
+    },
+    {
+     "cls": "_8IguOG_cta",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 172
+    }
+   ],
+   "containerMaxWidths": [
+    "840px",
+    "1200px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "17px",
+      172
+     ],
+     [
+      "15px",
+      79
+     ],
+     [
+      "13px",
+      79
+     ],
+     [
+      "16.96px",
+      77
+     ],
+     [
+      "14px",
+      32
+     ],
+     [
+      "15.2px",
+      13
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "12px",
+      9
+     ],
+     [
+      "25.6px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "18.72px",
+      2
+     ],
+     [
+      "56px",
+      1
+     ],
+     [
+      "16.8px",
+      1
+     ],
+     [
+      "41.6px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      475
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      6
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      200
+     ],
+     [
+      "rgb(94, 94, 94)",
+      138
+     ],
+     [
+      "rgb(11, 11, 12)",
+      124
+     ],
+     [
+      "rgb(110, 106, 101)",
+      13
+     ],
+     [
+      "rgb(53, 120, 118)",
+      6
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ],
+     [
+      "rgb(173, 83, 5)",
+      5
+     ],
+     [
+      "rgb(235, 229, 223)",
+      1
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      11
+     ],
+     [
+      "rgb(255, 239, 228)",
+      6
+     ],
+     [
+      "rgb(53, 120, 118)",
+      3
+     ],
+     [
+      "rgb(173, 83, 5)",
+      1
+     ],
+     [
+      "rgba(255, 255, 255, 0.96)",
+      1
+     ],
+     [
+      "rgb(250, 248, 246)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      69
+     ],
+     [
+      "6px",
+      15
+     ],
+     [
+      "4px",
+      4
+     ],
+     [
+      "999px",
+      3
+     ],
+     [
+      "12px",
+      1
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(49, 49, 49, 0.45) 0px 30px 70px -36px, rgba(0, 0, 0, 0.16) 0px 8px 20px -12px",
+      4
+     ],
+     [
+      "rgb(235, 229, 223) 0px 1px 0px 0px, rgba(0, 0, 0, 0.18) 0px 6px 16px -12px",
+      1
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      344
+     ],
+     [
+      "600",
+      88
+     ],
+     [
+      "650",
+      29
+     ],
+     [
+      "500",
+      20
+     ],
+     [
+      "700",
+      11
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#6e6a65",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#ad5305",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-green": "#357876",
+    "--c-green-dark": "#2f6b69",
+    "--c-alt": "#faf8f6",
+    "--c-action": "var(--c-green)",
+    "--c-action-hover": "var(--c-green-dark)",
+    "--fs-display": "clamp(2.3rem, 4.4vw, 3.6rem)",
+    "--fs-h1": "clamp(2.2rem, 4.4vw, 3.5rem)",
+    "--fs-h2": "clamp(1.8rem, 3.2vw, 2.6rem)",
+    "--fs-h3": "clamp(1.3rem, 2vw, 1.6rem)",
+    "--fs-h4": "1.15rem",
+    "--fs-lead": "clamp(1.05rem, 1.3vw, 1.18rem)",
+    "--fs-body": "16px",
+    "--fs-md": "15px",
+    "--fs-sm": "14px",
+    "--fs-xs": "13px",
+    "--fs-2xs": "12px",
+    "--sp-1": "4px",
+    "--sp-2": "8px",
+    "--sp-3": "12px",
+    "--sp-4": "16px",
+    "--sp-5": "24px",
+    "--sp-6": "32px",
+    "--sp-7": "48px",
+    "--sp-8": "64px",
+    "--sp-9": "96px",
+    "--section-pad": "clamp(28px, 3.4vw, 48px)",
+    "--r-sm": "4px",
+    "--r-md": "6px",
+    "--r-lg": "8px",
+    "--r-xl": "12px",
+    "--r-pill": "999px",
+    "--shadow-sm": "0 1px 3px #0000001f",
+    "--shadow-md": "0 1px 2px #0000000a, 0 20px 48px -28px #00000047",
+    "--shadow-lg": "0 30px 70px -36px #31313173, 0 8px 20px -12px #00000029",
+    "--btn-h": "46px",
+    "--btn-pad": "0 22px",
+    "--btn-h-sm": "40px",
+    "--btn-pad-sm": "0 16px",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/ar/blog/uae-vat-return-guide/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 644,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 9391
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "إقرارات ضريبة القيمة المضافة في الإمارات",
+     "fs": "35.2px",
+     "lh": "45.76px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "ما أساسيات ضريبة القيمة المضافة في الإما",
+     "fs": "20.8px",
+     "lh": "27.04px",
+     "fw": "650"
+    },
+    {
+     "text": "متى يستحق إقرار ضريبة القيمة المضافة في ",
+     "fs": "20.8px",
+     "lh": "27.04px",
+     "fw": "650"
+    },
+    {
+     "text": "ماذا يتضمن إقرار ضريبة القيمة المضافة في",
+     "fs": "20.8px",
+     "lh": "27.04px",
+     "fw": "650"
+    }
+   ],
+   "p": [
+    {
+     "text": "كيف تعمل إقرارات ضريبة القيمة المضافة في",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    },
+    {
+     "text": "تاريخ النشر 4 نوفمبر 2026\nمدة القراءة: 5",
+     "fs": "13px",
+     "lh": "22.75px",
+     "fw": "400"
+    },
+    {
+     "text": "تُقدَّم إقرارات ضريبة القيمة المضافة في ",
+     "fs": "16.96px",
+     "lh": "29.68px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 43,
+     "h": 24
+    },
+    {
+     "text": "الرئيسية",
+     "w": 48,
+     "h": 16
+    },
+    {
+     "text": "المدونة",
+     "w": 42,
+     "h": 16
+    },
+    {
+     "text": "u.ae: ضريبة القيمة المضافة (ال",
+     "w": 257,
+     "h": 19
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 114,
+     "h": 18
+    }
+   ]
+  }
+ }
+]

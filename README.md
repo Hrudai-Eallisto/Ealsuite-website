@@ -30,6 +30,8 @@ npm start          # serves ./out like the live server does
 | Images | `public/images/` (WebP, sized for how they're displayed); `public/images/og/` for social previews |
 | Fonts | Readex Pro (English and Arabic) and Raleway (logo) via `next/font`, self-hosted at build time |
 | Server rules (redirects, caching, security headers) | `public/.htaccess` |
+| Module pages (`/features/<module>/`) | content in `src/data/pages/modules.ts` and `src/data/ar/modules.ts` (only documented features: check docs.ealsuite.com before adding a claim); template `src/components/site/ModuleTemplate.tsx` |
+| Quality checks | `.github/workflows/quality.yml` runs on every pull request: build, type-check, every sitemap page answers, axe accessibility, no sideways scroll, no JS errors (`audit/tooling/ci-check.mjs`) |
 | Sitemap / robots.txt | `src/app/sitemap.ts`, `src/app/robots.ts` |
 | Arabic `<html lang>` | `scripts/arabic-html-lang.mjs` runs after `next build` (`postbuild`) and writes `lang="ar" dir="rtl"` into the Arabic pages |
 | Vercel preview (ealsuiteweb.vercel.app) | `vercel.json` sends `X-Robots-Tag: noindex` so the preview never appears in search; the production server ignores this file |

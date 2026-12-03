@@ -4,8 +4,8 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const BASE = 'https://ealsuiteweb.vercel.app';
-const ROOT = path.resolve(import.meta.dirname, '..');
+const BASE = process.env.AUDIT_BASE ?? 'https://ealsuiteweb.vercel.app';
+const ROOT = process.env.AUDIT_ROOT ? path.resolve(process.env.AUDIT_ROOT) : path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'evidence', 'crawl');
 const SHOTS = path.join(ROOT, 'screenshots');
 fs.mkdirSync(OUT, { recursive: true });

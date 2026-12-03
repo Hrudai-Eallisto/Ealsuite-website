@@ -40,14 +40,14 @@ export const sizes: Link[] = [
   { label: "Startups", href: "/erp-software-for-startups-in-uae/", note: "Structured operations from day one" },
   { label: "SMEs", href: "/erp-software-for-smes-in-uae/", note: "Replace spreadsheets and Tally" },
   { label: "Medium businesses", href: "/erp-software-for-medium-businesses-in-uae/", note: "Branches, approvals and HR" },
-  { label: "Large businesses", href: "/erp-software-for-large-businesses-in-uae/", note: "Multi-company control" },
+  { label: "Large businesses", href: "/erp-software-for-large-businesses-in-uae/", note: "Branches, approvals and audit logs" },
 ];
 
 export const industries: (Link & { flow: string[] })[] = [
   { label: "Trading & wholesale", href: "/trading-and-wholesale-distribution-erp-uae/", note: "Stock, van sales and dispatch", flow: ["Order", "Van load", "Delivery", "Invoice"] },
   { label: "Manufacturing", href: "/manufacturing-erp-uae/", note: "Bills of materials and production", flow: ["Raw material", "BOM", "Production", "Finished goods"] },
-  { label: "Professional services", href: "/professional-services-erp-uae/", note: "Projects and billable time", flow: ["Proposal", "Project", "Timesheet", "Invoice"] },
-  { label: "Construction", href: "/construction-projects-erp-uae/", note: "Project costing and progress", flow: ["Estimate", "Project", "Progress bill", "Retention"] },
+  { label: "Professional services", href: "/professional-services-erp-uae/", note: "Projects, milestones and billing", flow: ["Proposal", "Project", "Milestones", "Invoice"] },
+  { label: "Construction", href: "/construction-projects-erp-uae/", note: "Project costing and progress", flow: ["Estimate", "Project", "Site stock", "Invoice"] },
   { label: "Financial services", href: "/erp-for-financial-services-uae/", note: "Audit trails and approvals", flow: ["Request", "Approval", "Posting", "Audit log"] },
   { label: "Retail", href: "/erp-for-retail-uae/", note: "Counter sales, stock and VAT", flow: ["Purchase", "Stock", "Retail invoice", "VAT return"] },
   { label: "SaaS & subscription", href: "/saas-subscription-erp-uae/", note: "Recurring billing", flow: ["Plan", "Subscription", "Invoice", "Renewal"] },
@@ -56,16 +56,16 @@ export const industries: (Link & { flow: string[] })[] = [
 
 /** Modules, linking to their sections on the Features page. */
 export const products: Link[] = [
-  { label: "Sales", href: "/features/#sales", note: "Quotes, orders and tax invoices" },
-  { label: "Purchase", href: "/features/#purchase", note: "Orders, receipts and bills" },
-  { label: "Inventory", href: "/features/#inventory", note: "Warehouses, batches and serials" },
-  { label: "Manufacturing", href: "/features/#manufacturing", note: "Bills of materials and manufacturing orders" },
-  { label: "Accounting", href: "/features/#accounting", note: "Ledgers, banking and cheques" },
-  { label: "Projects", href: "/features/#projects", note: "Budgets, tasks and progress" },
+  { label: "Sales", href: "/features/sales/", note: "Quotes, orders and tax invoices" },
+  { label: "Purchase", href: "/features/purchase/", note: "Orders, receipts and bills" },
+  { label: "Inventory", href: "/features/inventory/", note: "Warehouses, batches and serials" },
+  { label: "Manufacturing", href: "/features/manufacturing/", note: "Bills of materials and manufacturing orders" },
+  { label: "Accounting", href: "/features/accounting/", note: "Ledgers, banking and cheques" },
+  { label: "Projects", href: "/features/projects/", note: "Budgets, tasks and progress" },
   { label: "HR & payroll", href: "/features/#hr", note: "Employee records, leave and payroll" },
-  { label: "Leads", href: "/features/#sales", note: "Pipeline and follow-ups" },
-  { label: "Reports", href: "/features/#reports", note: "Live dashboards and reports" },
-  { label: "API & integrations", href: "/features/#integrations", note: "Connect your other software" },
+  { label: "Leads", href: "/features/sales/", note: "Pipeline and follow-ups" },
+  { label: "Reports", href: "/features/reports/", note: "Live dashboards and reports" },
+  { label: "API & integrations", href: "/features/integrations/", note: "Connect your other software" },
 ];
 
 export const resources: Link[] = [

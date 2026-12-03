@@ -124,7 +124,7 @@ export const featureModules: FeatureModule[] = [
     name: "Purchase",
     summary: "Control purchase requests, orders and supplier relationships.",
     features: [
-      { title: "Purchase management", text: "Automate purchase requests and orders." },
+      { title: "Purchase management", text: "Purchase orders, goods received notes, receipts and bills in one place." },
       { title: "Vendor management", text: "Keep supplier records and relationships in one place." },
     ],
     crop: "purchaseOrder",
@@ -136,7 +136,7 @@ export const featureModules: FeatureModule[] = [
     summary: "Track stock by location and reorder before you run short.",
     features: [
       { title: "Stock tracking", text: "See stock levels across every warehouse." },
-      { title: "Reorder levels", text: "Trigger replenishment automatically when stock runs low." },
+      { title: "Reorder levels", text: "Set a stock alert level per item and see what has fallen below it." },
     ],
     crop: "stockAlert",
     docs: "inventory/overview",
@@ -218,7 +218,7 @@ export const featureModules: FeatureModule[] = [
     name: "API & Integrations",
     summary: "Connect EalSuite to your systems through the API, built-in messaging and everyday tools.",
     features: [
-      { title: "EalSuite API", text: "Create and update documents, payments, journals, customers and items from your systems, within user permissions." },
+      { title: "EalSuite API", text: "Create and update sales and purchase documents, payments and journals from your systems, within user permissions." },
       { title: "Your everyday tools", text: "Works with GitHub, Zoom and Slack." },
       { title: "SMS and WhatsApp", text: "Message customers by SMS and WhatsApp from EalSuite." },
       { title: "Custom integrations", text: "Connect EalSuite to the systems you already run." },

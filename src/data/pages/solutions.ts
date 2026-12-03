@@ -147,6 +147,18 @@ export const solutionPages: SolutionPage[] = [
       { title: "Automated finance", text: "Automated financial processes for cash flow, budgets and compliance.", crop: "cashFlow" },
       { title: "Built to scale", text: "Start small and expand without replacing your system." },
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Your first weeks on EalSuite",
+      lead: "What getting started looks like for a new business.",
+      steps: [
+        { title: "Set up the company", text: "Enter your company details, financial year and TRN; VAT at 5% and 0% is ready to use." },
+        { title: "Bring your data in", text: "Import customers, suppliers, items and the chart of accounts from CSV, then enter opening balances." },
+        { title: "Decide who sees what", text: "Give each person a role, so they only see the modules and sections they need." },
+        { title: "Start selling", text: "Send quotes, convert accepted ones into invoices and record payments against them." },
+        { title: "Watch the numbers", text: "Check cash flow, receivables and profit and loss from the same live figures." },
+      ],
+    },
     modules: ["Sales", "Leads", "Purchase", "Inventory", "Accounting", "Projects", "HRM", "Reports"],
     benefits: [
       { title: "Lower costs", text: "Essential capabilities at a lower price, without cutting quality." },
@@ -297,6 +309,18 @@ export const solutionPages: SolutionPage[] = [
       { title: "Real-time data", text: "Current information across every business function.", crop: "salesPurchases" },
       { title: "Works with your tools", text: "Integrates with the tools and systems you already use." },
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Moving from spreadsheets or Tally",
+      lead: "How an SME moves onto one system and runs its month.",
+      steps: [
+        { title: "Import what you have", text: "Customers, suppliers, items, leads and the chart of accounts come in from CSV, with field mapping and a preview." },
+        { title: "Set opening balances", text: "Account balances, stock per warehouse, and customer and supplier balances bill by bill." },
+        { title: "Add approvals", text: "Invoices and bills above an amount you choose wait for approval before they go out." },
+        { title: "Fit it to the business", text: "Custom fields, number series and invoice templates in English or Arabic." },
+        { title: "Close the month", text: "Reconcile the bank, run the VAT 201 report and lock the period." },
+      ],
+    },
     modules: ["Sales", "Leads", "Purchase", "Inventory", "Accounting", "HRM", "Reports"],
     benefits: [
       { title: "Less manual work", text: "Fewer manual steps and fewer errors." },
@@ -318,7 +342,7 @@ export const solutionPages: SolutionPage[] = [
       },
       {
         q: "Will my business data be secure?",
-        a: "EalSuite protects data with user access controls, encryption and backups.",
+        a: "Roles, user policies and approvals control who can see and change what, and every document keeps a log of its changes.",
       },
       {
         q: "Which modules suit manufacturing SMEs?",
@@ -446,6 +470,18 @@ export const solutionPages: SolutionPage[] = [
       { title: "Built-in CRM", text: "Manage customer engagement on the same platform.", crop: "leadKpis" },
       { title: "Scales with you", text: "Add capabilities as you expand, without changing systems." },
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Running several teams and branches",
+      lead: "How work and control move between departments.",
+      steps: [
+        { title: "Branches that share the right things", text: "Share inventory, accounts, customers and suppliers between branches, or keep them apart." },
+        { title: "Roles and user policies", text: "Limit each user to the accounts, warehouses and cost centres they work with." },
+        { title: "Approvals where they matter", text: "Invoices, credit notes, purchase bills, receipts and warehouse transfers can need approval." },
+        { title: "Cost centres", text: "Tag transactions with a cost centre and filter every report by it." },
+        { title: "Reports by branch", text: "Filter reports by one or more branches to compare them." },
+      ],
+    },
     modules: ["Sales", "Leads", "Purchase", "Inventory", "Accounting", "HRM", "Reports"],
     benefits: [
       { title: "Cost efficiency", text: "Automation cuts errors, operating costs and waste." },
@@ -591,11 +627,24 @@ export const solutionPages: SolutionPage[] = [
       { title: "Multi-currency and regional compliance", text: "Multi-currency support, regional compliance options and one point of data access.", crop: "vat201" },
       { title: "Complex finances", text: "Manage complex finances and stay compliant.", crop: "balanceSheet" },
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Control across a larger organisation",
+      lead: "Governance for many users, branches and systems.",
+      steps: [
+        { title: "Branches and sharing", text: "Run each branch on its own books and share inventory, accounts and contacts where you choose." },
+        { title: "Custom roles", text: "Define roles by module and section, and user policies by account, warehouse and cost centre." },
+        { title: "Approvals with thresholds", text: "Any one or all approvers must approve above an amount, with final approval by an administrator." },
+        { title: "Logs and audit trails", text: "Every document keeps a log, and user and role changes are recorded." },
+        { title: "Connected systems", text: "The API works with the same roles and branch access, so other systems follow your rules." },
+        { title: "Closed periods stay closed", text: "Lock sales, purchase, accounts and inventory up to a date." },
+      ],
+    },
     modules: ["Sales", "Purchase", "Inventory", "Accounting", "HRM", "Reports"],
     benefits: [
       { title: "One view of the business", text: "Consolidated, real-time insight across departments." },
       { title: "Stronger coordination", text: "Clear communication across teams and locations." },
-      { title: "Global scale", text: "Adapts as you add regions, entities and teams." },
+      { title: "Room to grow", text: "Add branches, users and currencies as you expand." },
     ],
     faqs: [
       {
@@ -716,7 +765,7 @@ export const solutionPages: SolutionPage[] = [
     hero: {
       eyebrow: "Trading & wholesale distribution",
       title: "Trading and wholesale distribution ERP for the UAE",
-      lead: "Connect purchasing, inventory, sales and finance, with live stock levels, automatic reordering and VAT invoicing.",
+      lead: "Connect purchasing, inventory, sales and finance, with live stock levels, reorder alerts and VAT invoicing.",
     },
     challenges: [
       { title: "Stock imbalances", text: "Stock-outs lose sales; overstock ties up cash." },
@@ -727,7 +776,7 @@ export const solutionPages: SolutionPage[] = [
     capabilities: [
       { title: "Real-time inventory", text: "Track stock levels to avoid stock-outs and overstocking.", crop: "warehouseStock" },
       { title: "Barcode scanning and RFID", text: "Receive, pick and count stock faster." },
-      { title: "Automatic reordering", text: "Reorder at set stock levels to cut waste and carrying costs.", crop: "stockAlert" },
+      { title: "Reorder alerts", text: "Items below their alert level are listed with the shortfall, so you reorder in time.", crop: "stockAlert" },
       { title: "Integrated CRM", text: "See preferences and purchase history to personalize service and win repeat business.", crop: "topCustomers" },
       { title: "Unified buying and selling", text: "Procurement, inventory, sales and finance in one system.", crop: "purchaseOrder" },
       { title: "Invoicing and VAT", text: "Automatic invoicing and accounting, with UAE VAT compliance built in.", crop: "vat201" },
@@ -736,10 +785,23 @@ export const solutionPages: SolutionPage[] = [
     flow: [
       "Purchase from suppliers",
       "Receive and monitor stock",
-      "Reorder automatically at set levels",
+      "Reorder when stock runs low",
       "Sell and fulfil orders",
       "Invoice and account for VAT",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "A trading order, start to finish",
+      lead: "From the price list to the cheque clearing.",
+      steps: [
+        { title: "Price it right", text: "Each customer gets their own price list, and a minimum sales price protects your margin." },
+        { title: "Confirm and reserve", text: "The sales order reserves stock, so the warehouse knows what is committed." },
+        { title: "Deliver from the warehouse", text: "Deliver in stages; each delivery note takes stock out, and transfers move it between warehouses." },
+        { title: "Invoice with VAT", text: "Convert the delivery note into a tax invoice with your TRN and the place of supply." },
+        { title: "Collect, cheques included", text: "Allocate one payment across invoices and track post-dated cheques until they clear." },
+        { title: "Restock in time", text: "The stock alert report lists items below their level, ready for a purchase order." },
+      ],
+    },
     modules: ["Sales", "Leads", "Purchase", "Inventory", "Accounting", "Reports"],
     benefits: [
       { title: "Lower carrying costs", text: "Controlled stock reduces waste and carrying costs." },
@@ -752,8 +814,8 @@ export const solutionPages: SolutionPage[] = [
         a: "It unifies purchasing, inventory, sales and finance, with live information from supplier to fulfilment.",
       },
       {
-        q: "Can EalSuite reorder stock automatically?",
-        a: "Yes. It supports automatic purchasing, maximum stock levels and automatic reordering.",
+        q: "Does EalSuite tell us when to reorder?",
+        a: "Yes. Each item has a stock alert level, and the stock alert report lists items below it with the shortfall.",
       },
       {
         q: "Does EalSuite handle UAE VAT?",
@@ -877,7 +939,7 @@ export const solutionPages: SolutionPage[] = [
     capabilities: [
       { title: "Bills of materials", text: "Set the raw materials, quantities and expenses for each finished product, with a cost ratio for dividing manufacturing cost." },
       { title: "Manufacturing orders", text: "Start each order from a bill of materials and follow it from In-Process to Completed, with scrap and shared expenses recorded against it." },
-      { title: "Inventory control", text: "Monitor materials and stock, with automatic reorder points.", crop: "stockAlert" },
+      { title: "Inventory control", text: "Monitor materials and stock, with reorder alert levels.", crop: "stockAlert" },
       { title: "Procurement and orders", text: "Plan production around customer orders, from raw materials to finished goods.", crop: "purchaseOrder" },
       { title: "Cost and expense tracking", text: "Costs, expenses and invoicing in one place.", crop: "profitLoss" },
       { title: "UAE VAT", text: "Tax invoices with your TRN and VAT on every line, and the figures for your VAT return.", crop: "vat201" },
@@ -889,6 +951,18 @@ export const solutionPages: SolutionPage[] = [
       "Produce finished goods",
       "Invoice and account",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "From bill of materials to finished goods",
+      lead: "How a production run is set up, costed and reviewed.",
+      steps: [
+        { title: "Define the product", text: "Mark the item for manufacturing and set its bill of materials: raw materials, quantities and expenses." },
+        { title: "Check the materials", text: "The stock alert report shows raw materials below their level, so you can buy before you start." },
+        { title: "Run the order", text: "Create a manufacturing order from the BOM; it stays In-Process until it is completed." },
+        { title: "Record scrap and shared costs", text: "Add scrap and its value, and spread bills such as electricity across orders." },
+        { title: "Review the cost", text: "See total cost and cost per unit, then the finished goods and raw material consumption reports." },
+      ],
+    },
     modules: ["Manufacturing", "Inventory", "Purchase", "Sales", "Accounting", "Reports"],
     benefits: [
       { title: "Less waste", text: "Current stock levels prevent overstocking and stock-outs." },
@@ -902,7 +976,7 @@ export const solutionPages: SolutionPage[] = [
       },
       {
         q: "How does EalSuite reduce waste?",
-        a: "It tracks materials, stock and order quantities, and sets reorder points automatically.",
+        a: "It records scrap, reports raw material consumption and flags items below their reorder level.",
       },
       {
         q: "Can production be aligned with customer orders?",
@@ -1015,7 +1089,7 @@ export const solutionPages: SolutionPage[] = [
     hero: {
       eyebrow: "Professional services",
       title: "ERP for UAE professional services firms",
-      lead: "Run client projects, resource scheduling, billing and accounting on one cloud platform, with live visibility of every engagement.",
+      lead: "Run client projects, milestones, billing and accounting on one cloud platform, with live visibility of every engagement.",
     },
     challenges: [
       { title: "Fragmented project data", text: "Project, client and financial data sit in separate places." },
@@ -1025,19 +1099,32 @@ export const solutionPages: SolutionPage[] = [
     ],
     capabilities: [
       { title: "Project tracking", text: "Status, timelines and budgets for every project in one view.", crop: "projectTiles" },
-      { title: "Resource scheduling", text: "Schedule staff and improve team utilization." },
+      { title: "Milestones and tasks", text: "Milestones with budgets and members, and a task board that updates progress." },
       { title: "Built-in CRM", text: "Client interactions and project history in one record.", crop: "topCustomers" },
-      { title: "Scheduling and billing", text: "Automate scheduling, client reminders and invoicing.", crop: "taxInvoice" },
+      { title: "Reminders and billing", text: "Set reminders on quotes and invoices, and bill from inside the project.", crop: "taxInvoice" },
       { title: "Real-time financials", text: "Monitor cash flow and budgets as work progresses.", crop: "cashFlow" },
       { title: "Tax, invoicing and accounting", text: "Integrated modules that support UAE regulatory compliance." },
     ],
     flow: [
       "Set up the client and project",
-      "Schedule resources",
+      "Plan milestones and tasks",
       "Track progress and budget",
       "Bill the client",
       "Monitor cash flow",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Running a client engagement",
+      lead: "From the first enquiry to the profit on the job.",
+      steps: [
+        { title: "Win the work", text: "Track the enquiry as a lead, send a quote and convert the lead into a customer when it is accepted." },
+        { title: "Set up the project", text: "Create milestones with budgets and members, and manage tasks on a board." },
+        { title: "Take an advance", text: "Raise a pro forma invoice for the advance and record the payment against it." },
+        { title: "Book costs to the project", text: "Allocate expenses and journals to the project, or split them across several." },
+        { title: "Invoice from the project", text: "Invoices raised inside the project link to it automatically." },
+        { title: "See the margin", text: "The project report shows profit, invoices, purchases and journals together." },
+      ],
+    },
     modules: ["Projects", "Leads", "Sales", "Accounting", "Reports"],
     benefits: [
       { title: "Faster decisions", text: "Real-time data helps managers act sooner and avoid delays." },
@@ -1054,8 +1141,8 @@ export const solutionPages: SolutionPage[] = [
         a: "Yes. Built-in CRM records client requirements, interactions and past work.",
       },
       {
-        q: "Can EalSuite automate billing?",
-        a: "Yes. Scheduling, client reminders and billing run automatically.",
+        q: "Can we bill from the project?",
+        a: "Yes. Quotes, pro formas and invoices created inside a project are linked to it, so billing and profit stay together.",
       },
       {
         q: "Does it support UAE tax compliance?",
@@ -1175,10 +1262,10 @@ export const solutionPages: SolutionPage[] = [
     capabilities: [
       { title: "Single source of project data", text: "Real-time updates keep every stakeholder aligned.", crop: "projectList" },
       { title: "Budgeting and cost control", text: "Track costs and adjust budgets as work progresses.", crop: "projectTiles" },
-      { title: "Resource management", text: "Plan labor, materials and machinery to avoid waste and shortages." },
+      { title: "Materials on site", text: "Move stock into a project, record what is used and see what is left." },
       { title: "Accurate estimates", text: "Estimate on the same platform as costing and billing." },
       { title: "Procurement", text: "Control purchasing across every project.", crop: "purchaseOrder" },
-      { title: "Automated billing", text: "Bill clients automatically from project data.", crop: "taxInvoice" },
+      { title: "Billing from the project", text: "Invoices and pro formas raised inside the project are linked to it.", crop: "taxInvoice" },
     ],
     flow: [
       "Estimate the project",
@@ -1187,11 +1274,24 @@ export const solutionPages: SolutionPage[] = [
       "Track costs and progress",
       "Bill the client",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Running a site project",
+      lead: "Estimate, buy, build and bill, with cost checked against budget.",
+      steps: [
+        { title: "Estimate and budget", text: "The project holds its estimate and budget, and each milestone has its own budget." },
+        { title: "Buy for the site", text: "Raise purchase orders and bills inside the project; suppliers can accept orders online." },
+        { title: "Materials on site", text: "Move stock into the project, record what is used and see what is left." },
+        { title: "Pay suppliers", text: "Pay several bills at once and track post-dated cheques." },
+        { title: "Bill the client", text: "Take advances with pro forma invoices and raise invoices inside the project." },
+        { title: "Cost against budget", text: "The project cost report splits items from services, and milestone reports compare budget with spend." },
+      ],
+    },
     modules: ["Projects", "Purchase", "Accounting", "HRM", "Reports"],
     benefits: [
       { title: "On-time delivery", text: "Coordinated teams and live data keep projects on schedule." },
       { title: "Within budget", text: "Cost tracking and budget control help prevent overruns." },
-      { title: "Less waste", text: "Better resource planning prevents waste and shortages." },
+      { title: "Less waste", text: "Tracking materials on site prevents waste and shortages." },
     ],
     faqs: [
       {
@@ -1203,12 +1303,12 @@ export const solutionPages: SolutionPage[] = [
         a: "It tracks costs, supports budget adjustments and keeps each project under financial control.",
       },
       {
-        q: "Can EalSuite manage labor, materials and machinery?",
-        a: "Yes. Resource management helps you avoid waste and shortages.",
+        q: "Can we track materials on site?",
+        a: "Yes. Move stock into a project, record what is used and see what remains.",
       },
       {
         q: "Does EalSuite handle estimates and billing?",
-        a: "Yes. Estimates, procurement and automated billing sit on one platform.",
+        a: "Yes. The project holds its estimate and budget, and purchases and invoices are raised inside it.",
       },
     ],
   },
@@ -1325,7 +1425,7 @@ export const solutionPages: SolutionPage[] = [
       { title: "Client data in one place", text: "Client data, financial activity and regulatory actions together." },
       { title: "Integrated CRM", text: "Client needs, preferences and transaction history in one view.", crop: "topCustomers" },
       { title: "Accounting and tax", text: "Accounting, invoicing and tax, with continuous cash flow monitoring.", crop: "vat201" },
-      { title: "Automated client billing", text: "Accurate invoices and real-time tracking of cash cycles.", crop: "taxInvoice" },
+      { title: "Client billing", text: "Accurate invoices, payments allocated across them and receivables by age.", crop: "taxInvoice" },
       { title: "Financial reporting", text: "Instant reports on the firm's financial health.", crop: "balanceSheet" },
     ],
     flow: [
@@ -1335,6 +1435,19 @@ export const solutionPages: SolutionPage[] = [
       "Track payments and cash flow",
       "Report and stay compliant",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Keeping the books audit-ready",
+      lead: "Controls that run through every day, not just year end.",
+      steps: [
+        { title: "Approve before it posts", text: "Documents above a threshold wait for approval, by any one or all of the approvers." },
+        { title: "Clear on the bank date", text: "Keep entries uncleared and clear them when the bank does; they post on that date." },
+        { title: "Reconcile every account", text: "Match transactions to the statement until the difference is zero." },
+        { title: "Lock closed periods", text: "Stop changes to sales, purchases, accounts and inventory up to a date." },
+        { title: "Keep the trail", text: "Every document keeps a log of what changed and who changed it." },
+        { title: "Report", text: "Trial balance, ledgers, profit and loss and balance sheet whenever you need them." },
+      ],
+    },
     modules: ["Accounting", "Sales", "Leads", "Reports"],
     benefits: [
       { title: "Fewer errors", text: "Automated invoicing and reporting reduce human error." },
@@ -1351,8 +1464,8 @@ export const solutionPages: SolutionPage[] = [
         a: "Accounting, invoicing and tax share one platform, with automated reporting to support compliance.",
       },
       {
-        q: "Can EalSuite automate client billing?",
-        a: "Yes. It automates invoicing, monitors cash cycles and records financial data in real time.",
+        q: "How does EalSuite handle client billing?",
+        a: "Invoices, payments allocated across invoices and receivable ageing in one place, with every entry posted to the accounts.",
       },
       {
         q: "Does EalSuite include CRM?",
@@ -1461,7 +1574,7 @@ export const solutionPages: SolutionPage[] = [
     hero: {
       eyebrow: "Retail",
       title: "Retail ERP software for the UAE",
-      lead: "Real-time inventory, automatic reordering, sales, procurement and CRM on one cloud platform, so the right products are on hand.",
+      lead: "Real-time inventory, reorder alerts, counter sales, procurement and CRM on one cloud platform, so the right products are on hand.",
     },
     challenges: [
       { title: "Inventory imbalances", text: "Overstocking and stockouts lead to waste and missed sales." },
@@ -1471,9 +1584,9 @@ export const solutionPages: SolutionPage[] = [
     ],
     capabilities: [
       { title: "Real-time inventory", text: "See stock levels and reorder points in one place.", crop: "inventoryWarehouse" },
-      { title: "Automatic reordering", text: "Stock is reordered when it reaches the levels you set.", crop: "stockAlert" },
+      { title: "Reorder alerts", text: "Items below the level you set are listed with the shortfall.", crop: "stockAlert" },
       { title: "Vendor performance", text: "Monitor vendors alongside stock and sales trends.", crop: "topSuppliers" },
-      { title: "Sales tracking", text: "Track sales trends, with orders and invoices created automatically.", crop: "retailInvoice" },
+      { title: "Sales tracking", text: "Track sales trends, and sell at the counter with five-step retail invoices.", crop: "retailInvoice" },
       { title: "Customer insights", text: "See buying patterns to tailor products and campaigns.", crop: "topCustomers" },
     ],
     flow: [
@@ -1483,6 +1596,19 @@ export const solutionPages: SolutionPage[] = [
       "Sell and invoice",
       "Review sales and customer trends",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "A day at the counter",
+      lead: "Selling, restocking and closing out the VAT.",
+      steps: [
+        { title: "Sell in five steps", text: "A retail invoice goes from the customer's phone number to payment, and prints on thermal printers." },
+        { title: "Handle returns", text: "Issue a credit note from the retail invoice." },
+        { title: "Know what is running low", text: "The stock alert report lists items below the level you set." },
+        { title: "Restock", text: "Raise a purchase order; stock goes up when the receipt or bill is saved." },
+        { title: "Move stock between shops", text: "Transfer stock from one warehouse to one or several others." },
+        { title: "Close out the VAT", text: "Run the tax summary and the VAT 201 report for the period." },
+      ],
+    },
     modules: ["Inventory", "Purchase", "Sales", "Leads", "Reports"],
     benefits: [
       { title: "Less waste", text: "Balanced stock levels cut overstocking, stockouts and waste." },
@@ -1495,16 +1621,16 @@ export const solutionPages: SolutionPage[] = [
         a: "Inventory, sales, procurement and CRM on one platform, with real-time information.",
       },
       {
-        q: "Can EalSuite reorder stock automatically?",
-        a: "Yes. It reorders stock automatically and helps you set better reorder points.",
+        q: "Does EalSuite tell us when to reorder?",
+        a: "Yes. Set a stock alert level per item, and the stock alert report lists what has fallen below it.",
       },
       {
         q: "How does EalSuite help increase sales?",
         a: "It analyzes buying patterns so you can tailor products and campaigns.",
       },
       {
-        q: "Does EalSuite automate orders and invoices?",
-        a: "Yes. Orders and invoices are created automatically to speed up each sale.",
+        q: "How fast is a counter sale?",
+        a: "A retail invoice takes five steps, from the customer's phone number to payment, and prints on thermal printers.",
       },
     ],
   },
@@ -1632,6 +1758,18 @@ export const solutionPages: SolutionPage[] = [
       "Renew or upsell",
       "Report on revenue and churn",
     ],
+    workflow: {
+      nav: "In practice",
+      title: "A billing cycle",
+      lead: "From the customer record to the revenue report.",
+      steps: [
+        { title: "Set up the customer", text: "Currency, payment terms and place of supply are set once on the customer." },
+        { title: "Bill each cycle", text: "Recurring invoices go out on schedule with UAE VAT applied." },
+        { title: "Collect and allocate", text: "Record a payment against several invoices at once, including bank charges." },
+        { title: "Follow up what is overdue", text: "Receivables by age and customer due statements show who to chase." },
+        { title: "Report on revenue", text: "The invoices report gives a 12-month summary, alongside profit and loss." },
+      ],
+    },
     modules: ["Sales", "Leads", "Accounting", "Reports"],
     benefits: [
       { title: "Less admin", text: "Automated billing and collections cut admin work." },
@@ -1759,7 +1897,7 @@ export const solutionPages: SolutionPage[] = [
     hero: {
       eyebrow: "Real estate",
       title: "ERP software for UAE real estate firms",
-      lead: "Run accounting, projects and inventory on one cloud platform, and automate your VAT returns.",
+      lead: "Run accounting, projects and inventory on one cloud platform, and prepare your VAT returns from your transactions.",
     },
     challenges: [
       { title: "Complex accounting", text: "Accounting and business processes are spread across tools." },
@@ -1770,9 +1908,22 @@ export const solutionPages: SolutionPage[] = [
       { title: "Accounting and operations together", text: "Accounting and daily operations on one platform.", crop: "balances" },
       { title: "Project management", text: "Run projects in the same system as your accounts.", crop: "projectTiles" },
       { title: "Inventory control", text: "Materials and stock in the same system as projects and accounts.", crop: "stockAlert" },
-      { title: "Automated VAT returns", text: "Returns are compiled from your transactions, so filing takes less time.", crop: "vat201" },
+      { title: "VAT returns prepared for you", text: "Returns are compiled from your transactions, so filing takes less time.", crop: "vat201" },
       { title: "One set of records", text: "Every team works from the same figures.", crop: "dashboard" },
     ],
+    workflow: {
+      nav: "In practice",
+      title: "Running a development",
+      lead: "One project per development, with costs, billing and VAT in the same records.",
+      steps: [
+        { title: "A project per development", text: "Give each development its budget and milestones." },
+        { title: "Purchases for the project", text: "Purchase orders and bills raised inside the project are linked to it." },
+        { title: "Materials", text: "Move stock into the project and record what is used." },
+        { title: "Advances and invoices", text: "Take advances with pro forma invoices, invoice from the project and track post-dated cheques." },
+        { title: "VAT", text: "The VAT 201 report compiles the figures from your transactions." },
+        { title: "Profit per project", text: "The project report shows profit, invoices, purchases and journals together." },
+      ],
+    },
     modules: ["Accounting", "Projects", "Inventory"],
     benefits: [
       { title: "Faster VAT filing", text: "Less time spent preparing each return." },
@@ -1785,8 +1936,8 @@ export const solutionPages: SolutionPage[] = [
         a: "Accounting, project management and inventory control on one platform.",
       },
       {
-        q: "Can EalSuite automate VAT returns?",
-        a: "Yes. EalSuite automates VAT returns, so each filing takes less time.",
+        q: "Can EalSuite prepare our VAT returns?",
+        a: "Yes. The VAT Return 201 report compiles the figures from your transactions, laid out like the FTA form.",
       },
     ],
   },

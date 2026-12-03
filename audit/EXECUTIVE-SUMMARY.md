@@ -1,5 +1,7 @@
 # EalSuite website audit — executive summary
 
+> **Superseded (3 December 2026).** This describes the site before the fixes. Current scores and results are in [re-audit/REPORT.md](re-audit/REPORT.md) (overall 7.7 / 10, was 6.4).
+
 **Audited:** https://ealsuiteweb.vercel.app/ (Vercel preview of this repository, commit `34400a4`) and the source code · **Date:** 2 December 2026
 **Scope:** all 58 sitemap pages (29 English, 29 Arabic), 5 viewports, live browser automation, Lighthouse, axe-core, manual keyboard checks, code review.
 **Method:** assessment only; no website code, content, configuration or deployment was changed. All measurements come from tools run during this audit.

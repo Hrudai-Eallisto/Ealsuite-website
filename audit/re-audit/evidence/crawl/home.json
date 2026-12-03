@@ -1,0 +1,2600 @@
+[
+ {
+  "url": "http://localhost:3200/",
+  "viewport": "desktop-1440",
+  "status": 200,
+  "loadMs": 852,
+  "overflow": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 8418
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "seo": {
+   "title": "Cloud ERP Software in UAE for All Industries | EalSuite",
+   "titleLen": 55,
+   "description": "EalSuite is a cloud ERP for UAE businesses. Run sales, purchase, inventory, accounting, HR and projects in one system, with UAE VAT built in and e-invoicing on request.",
+   "descLen": 168,
+   "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "canonical": "https://ealsuite.com/",
+   "hreflang": [
+    [
+     "en",
+     "https://ealsuite.com/"
+    ],
+    [
+     "ar",
+     "https://ealsuite.com/ar/"
+    ],
+    [
+     "x-default",
+     "https://ealsuite.com/"
+    ]
+   ],
+   "og": {
+    "title": "Cloud ERP Software in UAE for All Industries | EalSuite",
+    "description": "EalSuite is a cloud ERP for UAE businesses. Run sales, purchase, inventory, accounting, HR and projects in one system, with UAE VAT built in and e-invoicing on request.",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg",
+    "url": "https://ealsuite.com/",
+    "type": "website",
+    "locale": "en_US"
+   },
+   "twitter": {
+    "card": "summary_large_image",
+    "image": "https://ealsuite.com/images/og/ealsuite-default.jpg"
+   },
+   "lang": "en-US",
+   "dir": "",
+   "headings": [
+    {
+     "tag": "H1",
+     "text": "Cloud ERP software for UAE businesses",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "EalSuite in numbers",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Choose your starting point",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "From quote to VAT return in one flow",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Every module, one database",
+     "visible": true
+    },
+    {
+     "tag": "H3",
+     "text": "Quote, invoice and collect payment",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Built for UAE tax rules",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Industries we serve",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Latest releases",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "What our customers say",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Frequently asked questions",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Book a demo",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Platform",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Industries",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "Company",
+     "visible": true
+    },
+    {
+     "tag": "H2",
+     "text": "For customers",
+     "visible": true
+    }
+   ],
+   "h1Count": 1,
+   "images": [
+    {
+     "src": "http://localhost:3200/media/intro-logo-end-192.webp",
+     "alt": "",
+     "w": "192",
+     "h": "192",
+     "natural": [
+      192,
+      192
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/product/dashboard.webp",
+     "alt": "EalSuite dashboard with cash in and cash out cards, outstanding post-dated cheques and the module menu",
+     "w": "1800",
+     "h": "900",
+     "natural": [
+      1200,
+      600
+     ],
+     "rendered": [
+      1318,
+      659
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/product/balances-top-lists.webp",
+     "alt": "Top customers by sales",
+     "w": null,
+     "h": null,
+     "natural": [
+      1359,
+      679
+     ],
+     "rendered": [
+      1355,
+      677
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/Ealsuit-Logo-248.webp",
+     "alt": "",
+     "w": "92",
+     "h": "24",
+     "natural": [
+      248,
+      86
+     ],
+     "rendered": [
+      63,
+      22
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/media/intro-logo-end-192.webp",
+     "alt": "",
+     "w": "60",
+     "h": "60",
+     "natural": [
+      192,
+      192
+     ],
+     "rendered": [
+      43,
+      43
+     ],
+     "loading": null,
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/8.webp",
+     "alt": "",
+     "w": "48",
+     "h": "48",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/12.webp",
+     "alt": "",
+     "w": "48",
+     "h": "48",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      48,
+      48
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/1-1.webp",
+     "alt": "DR.RX Medicals",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/2-1.webp",
+     "alt": "Balark Solar",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/3-1.webp",
+     "alt": "Ahsan Solutions",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/4-1.webp",
+     "alt": "BedX Mattress",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/5-1.webp",
+     "alt": "YMN",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/6-1.webp",
+     "alt": "White Paper Documents Clearing Services",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/7.webp",
+     "alt": "Technospark Trading & Contracting",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/8.webp",
+     "alt": "Al Tanzeel Building Contracting",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/9.webp",
+     "alt": "Sun Shade Curtains",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/10.webp",
+     "alt": "Fokfuel",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/11.webp",
+     "alt": "Soyuz Tec Trading",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/12.webp",
+     "alt": "Let's Talk Group",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/13.webp",
+     "alt": "Hastenway Shipping",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/1-1.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/2-1.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/3-1.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/4-1.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/5-1.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/6-1.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/7.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/8.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/9.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/10.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/11.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/12.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      334,
+      334
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/13.webp",
+     "alt": "",
+     "w": "84",
+     "h": "84",
+     "natural": [
+      0,
+      0
+     ],
+     "rendered": [
+      116,
+      116
+     ],
+     "loading": "lazy",
+     "broken": false
+    },
+    {
+     "src": "http://localhost:3200/images/Ealsuit-Logo-248.webp",
+     "alt": "EalSuite",
+     "w": "124",
+     "h": "32",
+     "natural": [
+      124,
+      43
+     ],
+     "rendered": [
+      81,
+      28
+     ],
+     "loading": "lazy",
+     "broken": false
+    }
+   ],
+   "links": [
+    {
+     "href": "http://localhost:3200/#main",
+     "text": "Skip to content",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/",
+     "text": "E a l S u i t e",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/why-ealsuite/",
+     "text": "Why EalSuite?",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "عربي",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/purchase/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/inventory/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/manufacturing/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/accounting/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/projects/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/#hr",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/sales/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/reports/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/integrations/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/product-tour/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-startups-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/about/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/why-ealsuite/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/ar/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Book a demo",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "Explore features",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/product-tour/",
+     "text": "Take the product tour →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "Migrate from Tally or spreadsheets Bring your data across and keep Tally-style s",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/uae-e-invoicing-guide/",
+     "text": "Prepare for e-invoicing What UAE e-invoicing requires and when it applies. →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "Manage stock across branches Warehouses, transfers, batch and serial tracking. →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "Bill projects and control costs For contractors and project-based service firms.",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/features/#sales",
+     "text": "More about sales →",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "Trading & wholesale Stock, van sales and dispatch Order Van load Delivery Invoic",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "Manufacturing Bills of materials and production Raw material BOM Production Fini",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "Professional services Projects, milestones and billing Proposal Project Mileston",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "Construction Project costing and progress Estimate Project Site stock Invoice",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "Financial services Audit trails and approvals Request Approval Posting Audit log",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "Retail Counter sales, stock and VAT Purchase Stock Retail invoice VAT return",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "SaaS & subscription Recurring billing Plan Subscription Invoice Renewal",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "Real estate Projects, accounts and VAT Project Costs Invoice VAT return",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "All release notes ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "tel:+917994331664",
+     "text": "+91 79943 31664",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://www.linkedin.com/company/ealsuite",
+     "text": "EalSuite on LinkedIn",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.instagram.com/ealsuite",
+     "text": "EalSuite on Instagram",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://www.youtube.com/@ealsuite",
+     "text": "EalSuite on YouTube",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "https://twitter.com/ealsuite",
+     "text": "EalSuite on X (Twitter)",
+     "target": "_blank",
+     "rel": "noopener noreferrer"
+    },
+    {
+     "href": "http://localhost:3200/features/",
+     "text": "Features",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-startups-in-uae/",
+     "text": "Startups",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-smes-in-uae/",
+     "text": "SMEs",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-medium-businesses-in-uae/",
+     "text": "Medium businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+     "text": "Large businesses",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/trading-and-wholesale-distribution-erp-uae/",
+     "text": "Trading & wholesale",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/manufacturing-erp-uae/",
+     "text": "Manufacturing",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/professional-services-erp-uae/",
+     "text": "Professional services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/construction-projects-erp-uae/",
+     "text": "Construction",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-financial-services-uae/",
+     "text": "Financial services",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/erp-for-retail-uae/",
+     "text": "Retail",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/saas-subscription-erp-uae/",
+     "text": "SaaS & subscription",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/real-estate/",
+     "text": "Real estate",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/about/",
+     "text": "About",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/contact/",
+     "text": "Contact",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/blog/",
+     "text": "Blog",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/privacy-policy/",
+     "text": "Privacy policy",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "http://localhost:3200/terms-of-service/",
+     "text": "Terms of service",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/intro/",
+     "text": "Documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/release-notes/",
+     "text": "Release notes ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
+     "text": "API documentation ↗",
+     "target": "_blank",
+     "rel": "noopener"
+    },
+    {
+     "href": "http://localhost:3200/support/",
+     "text": "Support",
+     "target": null,
+     "rel": null
+    },
+    {
+     "href": "https://wa.me/917994331664",
+     "text": "Chat with us on WhatsApp",
+     "target": "_blank",
+     "rel": "noopener"
+    }
+   ],
+   "jsonld": [
+    {
+     "@context": "https://schema.org",
+     "@graph": [
+      {
+       "@type": "Organization",
+       "@id": "https://ealsuite.com/#organization",
+       "name": "EalSuite",
+       "telephone": "+917994331664",
+       "email": "info@ealsuite.com",
+       "url": "https://ealsuite.com",
+       "logo": {
+        "@type": "ImageObject",
+        "@id": "https://ealsuite.com/#logo",
+        "url": "https://ealsuite.com/images/Ealsuit-Logo.webp",
+        "caption": "EalSuite"
+       },
+       "sameAs": [
+        "https://www.linkedin.com/company/ealsuite",
+        "https://www.instagram.com/ealsuite",
+        "https://www.youtube.com/@ealsuite",
+        "https://twitter.com/ealsuite"
+       ]
+      },
+      {
+       "@type": "WebSite",
+       "@id": "https://ealsuite.com/#website",
+       "url": "https://ealsuite.com",
+       "name": "EalSuite",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "inLanguage": "en-US"
+      },
+      {
+       "@type": "ImageObject",
+       "@id": "https://ealsuite.com/images/arab-businessman-using-interactive-world-map-modern-office-scaled.webp",
+       "url": "https://ealsuite.com/images/arab-businessman-using-interactive-world-map-modern-office-scaled.webp",
+       "width": "2560",
+       "height": "1435",
+       "inLanguage": "en-US"
+      },
+      {
+       "@type": "WebPage",
+       "@id": "https://ealsuite.com/#webpage",
+       "url": "https://ealsuite.com/",
+       "name": "Cloud ERP Software in UAE for All Industries | EalSuite",
+       "datePublished": "2025-02-20T05:18:23+00:00",
+       "dateModified": "2026-11-03T12:51:02+00:00",
+       "about": {
+        "@id": "https://ealsuite.com/#organization"
+       },
+       "isPartOf": {
+        "@id": "https://ealsuite.com/#website"
+       },
+       "primaryImageOfPage": {
+        "@id": "https://ealsuite.com/images/arab-businessman-using-interactive-world-map-modern-office-scaled.webp"
+       },
+       "inLanguage": "en-US",
+       "description": "EalSuite is a cloud ERP for UAE businesses. Run sales, purchase, inventory, accounting, HR and projects in one system, with UAE VAT built in and e-invoicing on request."
+      },
+      {
+       "@type": "SoftwareApplication",
+       "@id": "https://ealsuite.com/#software",
+       "name": "EalSuite",
+       "url": "https://ealsuite.com/",
+       "applicationCategory": "BusinessApplication",
+       "operatingSystem": "Web",
+       "description": "EalSuite is a cloud ERP for businesses in the UAE covering sales, purchase, inventory, accounting, HR, projects, CRM and reports, with UAE VAT returns, tax invoices with TRN and QR code, Arabic and English invoices and multi-currency.",
+       "publisher": {
+        "@id": "https://ealsuite.com/#organization"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "What does EalSuite include?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sales, purchase, inventory, accounting, manufacturing, projects, HR, leads, documents and reports on one database, in multiple currencies and languages. UAE e-invoicing is available on request."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can EalSuite print Arabic invoices?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Invoices can be printed in Arabic, English or both."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can we migrate from Tally?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. EalSuite includes migration tools and Tally-style keyboard shortcuts, so your team keeps its pace."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How often is EalSuite updated?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About every two weeks. Every change is listed in the release notes on docs.ealsuite.com."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "How is EalSuite priced?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pricing depends on your users and modules. We quote after a short call about your needs."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Does EalSuite connect to other software?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The EalSuite API connects your own systems, and integrations include GitHub, Zoom and Slack."
+       }
+      }
+     ]
+    }
+   ],
+   "wordCount": 861,
+   "hasMain": true,
+   "landmarks": {
+    "header": 1,
+    "nav": 1,
+    "footer": 1
+   },
+   "videos": [
+    {
+     "src": "http://localhost:3200/media/hero-logo.webm",
+     "poster": "http://localhost:3200/media/hero-logo.webp",
+     "autoplay": true,
+     "muted": true,
+     "controls": false,
+     "preload": "auto"
+    }
+   ],
+   "iframes": [
+    {
+     "src": "https://app.cal.com/ealsuite/enquiry/embed?layout=month_view&embedType=inline&embed=enquiry",
+     "title": "Book a call"
+    }
+   ],
+   "scripts": [
+    "http://localhost:3200/_next/static/chunks/2d2q3167uqxkm.js",
+    "http://localhost:3200/_next/static/chunks/23e6jep2anmtk.js",
+    "http://localhost:3200/_next/static/chunks/turbopack-2u1d16houkiyo.js",
+    "http://localhost:3200/_next/static/chunks/3qfy96eoyh-ek.js",
+    "http://localhost:3200/_next/static/chunks/3c8ut-vignxfu.js",
+    "https://analytics.ahrefs.com/analytics.js",
+    "http://localhost:3200/_next/static/chunks/2acxgkyxlbzav.js",
+    "http://localhost:3200/_next/static/chunks/0x2knix3s9v6m.js",
+    "http://localhost:3200/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "https://app.cal.com/embed/embed.js",
+    "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+   ],
+   "stylesheets": [
+    "http://localhost:3200/_next/static/chunks/0422q75cbpsyu.css",
+    "http://localhost:3200/_next/static/chunks/2kn5qku48glm_.css",
+    "http://localhost:3200/_next/static/chunks/1s0mdzqxygd7y.css"
+   ],
+   "preloads": [
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/3972092ebe867b96-s.p.3pc31ksexexjr.woff2"
+    ],
+    [
+     "font",
+     "http://localhost:3200/_next/static/media/eae36d76604ca789-s.p.0c2_t2gk2q9t2.woff2"
+    ],
+    [
+     "image",
+     "http://localhost:3200/media/intro-logo-end-192.webp"
+    ],
+    [
+     "image",
+     ""
+    ],
+    [
+     "image",
+     "http://localhost:3200/media/intro-logo-end.webp"
+    ],
+    [
+     "image",
+     "http://localhost:3200/images/Ealsuit-Logo-248.webp"
+    ],
+    [
+     "script",
+     "http://localhost:3200/_next/static/chunks/41mprv1-o9284.js"
+    ]
+   ]
+  },
+  "styles": {
+   "body": {
+    "ff": "Segoe UI",
+    "fs": "16px",
+    "fw": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)",
+    "maxW": 1440
+   },
+   "h1": [
+    {
+     "text": "Cloud ERP software for UAE businesses",
+     "ff": "Readex Pro",
+     "fs": "57.6px",
+     "fw": "700",
+     "lh": "59.904px",
+     "ls": "-1.152px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 760
+    }
+   ],
+   "h2": [
+    {
+     "text": "EalSuite in numbers",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "47.84px",
+     "ls": "-0.832px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 1160
+    },
+    {
+     "text": "Choose your starting point",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "27.648px",
+     "ls": "-0.64px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 1160
+    },
+    {
+     "text": "From quote to VAT return in one flow",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "44.928px",
+     "ls": "-1.04px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "Every module, one database",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "44.928px",
+     "ls": "-1.04px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    },
+    {
+     "text": "Built for UAE tax rules",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "44.928px",
+     "ls": "-1.04px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 506
+    },
+    {
+     "text": "Industries we serve",
+     "ff": "Readex Pro",
+     "fs": "41.6px",
+     "fw": "700",
+     "lh": "44.928px",
+     "ls": "-1.04px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 720
+    }
+   ],
+   "h3": [
+    {
+     "text": "Quote, invoice and collect payment",
+     "ff": "Readex Pro",
+     "fs": "25.6px",
+     "fw": "650",
+     "lh": "30.72px",
+     "ls": "-0.512px",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 524
+    }
+   ],
+   "p": [
+    {
+     "text": "Sales, purchase, inventory, accounting, HR and pro",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.016px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 636
+    },
+    {
+     "text": "Quotes, orders, delivery notes and tax invoices in",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 524
+    },
+    {
+     "text": "A new release roughly every two weeks.",
+     "ff": "Readex Pro",
+     "fs": "18.72px",
+     "fw": "400",
+     "lh": "29.952px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 506
+    },
+    {
+     "text": "70%\nhigher efficiency",
+     "ff": "Readex Pro",
+     "fs": "15px",
+     "fw": "400",
+     "lh": "24px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 591
+    },
+    {
+     "text": "Sales, purchase, inventory, accounting, manufactur",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 582
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(94, 94, 94)",
+     "maxW": 582
+    }
+   ],
+   "navLinks": [
+    {
+     "text": "E\na\nl\nS\nu\ni\nt\ne",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 105
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 133
+    }
+   ],
+   "footerLinks": [
+    {
+     "text": "+91 79943 31664",
+     "ff": "Readex Pro",
+     "fs": "14px",
+     "fw": "600",
+     "lh": "22.4px",
+     "ls": "normal",
+     "color": "rgb(11, 11, 12)",
+     "maxW": 114
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    },
+    {
+     "text": "",
+     "ff": "Readex Pro",
+     "fs": "16px",
+     "fw": "400",
+     "lh": "25.6px",
+     "ls": "normal",
+     "color": "rgb(49, 49, 49)",
+     "maxW": 34
+    }
+   ],
+   "buttons": [
+    {
+     "text": "Skip to content",
+     "h": 46,
+     "w": 146,
+     "pad": "10px 14px",
+     "radius": "8px",
+     "bg": "rgb(173, 83, 5)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 40,
+     "w": 130,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "",
+     "h": 40,
+     "w": 130,
+     "pad": "0px 16px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Book a demo",
+     "h": 46,
+     "w": 142,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(53, 120, 118)",
+     "color": "rgb(255, 255, 255)",
+     "border": "0px none rgb(255, 255, 255)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Explore features",
+     "h": 46,
+     "w": 168,
+     "pad": "0px 22px",
+     "radius": "6px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(11, 11, 12)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "01\nSend a quote\nPrices and discounts com",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgb(255, 255, 255)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgb(235, 229, 223)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "02\nConfirm the order\nThe quote becomes a",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "03\nDeliver the goods\nStock updates when ",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "04\nIssue the invoice\nTax invoice with TR",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "05\nReceive payment\nRecording the payment",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "06\nPost to the ledger\nEach step posts it",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "07\nFile the VAT return\nOutput VAT flows ",
+     "h": 74,
+     "w": 469,
+     "pad": "12px 16px",
+     "radius": "8px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(49, 49, 49)",
+     "border": "1px solid rgba(0, 0, 0, 0)",
+     "fs": "16px",
+     "fw": "400",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Sales",
+     "h": 50,
+     "w": 70,
+     "pad": "12px 16px",
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(173, 83, 5)",
+     "border": "",
+     "fs": "15px",
+     "fw": "600",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Purchase",
+     "h": 50,
+     "w": 98,
+     "pad": "12px 16px",
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(94, 94, 94)",
+     "border": "",
+     "fs": "15px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    },
+    {
+     "text": "Inventory",
+     "h": 50,
+     "w": 106,
+     "pad": "12px 16px",
+     "radius": "0px",
+     "bg": "rgba(0, 0, 0, 0)",
+     "color": "rgb(94, 94, 94)",
+     "border": "",
+     "fs": "15px",
+     "fw": "500",
+     "ff": "\"Readex Pro\""
+    }
+   ],
+   "sections": [
+    {
+     "cls": "_06co2W_hero",
+     "tag": "SECTION",
+     "pt": "104px",
+     "pb": "40px",
+     "mt": "0px",
+     "h": 1075
+    },
+    {
+     "cls": "_06co2W_metricsSection _06co2W_alt",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 548
+    },
+    {
+     "cls": "_06co2W_startSection _06co2W_alt",
+     "tag": "SECTION",
+     "pt": "0px",
+     "pb": "36px",
+     "mt": "0px",
+     "h": 236
+    },
+    {
+     "cls": "_06co2W_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 1042
+    },
+    {
+     "cls": "_06co2W_section _06co2W_alt",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 540
+    },
+    {
+     "cls": "_06co2W_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 610
+    },
+    {
+     "cls": "_06co2W_section _06co2W_alt",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 992
+    },
+    {
+     "cls": "_06co2W_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 650
+    },
+    {
+     "cls": "_06co2W_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 696
+    },
+    {
+     "cls": "_06co2W_section",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 541
+    },
+    {
+     "cls": "_8IguOG_logoStrip",
+     "tag": "SECTION",
+     "pt": "40px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 254
+    },
+    {
+     "cls": "_06co2W_section _06co2W_bookSection",
+     "tag": "SECTION",
+     "pt": "48px",
+     "pb": "48px",
+     "mt": "0px",
+     "h": 851
+    }
+   ],
+   "containerMaxWidths": [
+    "1200px",
+    "760px",
+    "635.99px",
+    "1560px",
+    "1320px",
+    "100%",
+    "720px",
+    "1040px"
+   ],
+   "tallies": {
+    "fontSize": [
+     [
+      "16px",
+      410
+     ],
+     [
+      "14px",
+      129
+     ],
+     [
+      "15px",
+      114
+     ],
+     [
+      "13px",
+      77
+     ],
+     [
+      "12px",
+      57
+     ],
+     [
+      "38.4px",
+      16
+     ],
+     [
+      "21.12px",
+      9
+     ],
+     [
+      "41.6px",
+      9
+     ],
+     [
+      "22px",
+      8
+     ],
+     [
+      "18.4px",
+      8
+     ],
+     [
+      "18.72px",
+      3
+     ],
+     [
+      "64px",
+      3
+     ],
+     [
+      "25.6px",
+      3
+     ],
+     [
+      "21.6px",
+      2
+     ],
+     [
+      "16.32px",
+      2
+     ],
+     [
+      "57.6px",
+      1
+     ],
+     [
+      "17px",
+      1
+     ],
+     [
+      "24px",
+      1
+     ],
+     [
+      "10px",
+      1
+     ],
+     [
+      "23.2px",
+      1
+     ]
+    ],
+    "fontFamily": [
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", system-ui, sans-serif",
+      841
+     ],
+     [
+      "Raleway, \"Raleway Fallback\"",
+      9
+     ],
+     [
+      "\"Readex Pro\", \"Readex Pro Fallback\", \"Segoe UI\", Tahoma, sans-serif",
+      3
+     ],
+     [
+      "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Noto Sans\", Ubuntu, Cantarell, \"Helvetica Neue\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+      2
+     ]
+    ],
+    "color": [
+     [
+      "rgb(49, 49, 49)",
+      365
+     ],
+     [
+      "rgb(94, 94, 94)",
+      206
+     ],
+     [
+      "rgb(11, 11, 12)",
+      190
+     ],
+     [
+      "rgb(110, 106, 101)",
+      64
+     ],
+     [
+      "rgb(173, 83, 5)",
+      16
+     ],
+     [
+      "rgb(53, 120, 118)",
+      9
+     ],
+     [
+      "rgb(255, 255, 255)",
+      5
+     ]
+    ],
+    "backgroundColor": [
+     [
+      "rgb(255, 255, 255)",
+      19
+     ],
+     [
+      "rgb(250, 248, 246)",
+      7
+     ],
+     [
+      "rgb(255, 239, 228)",
+      5
+     ],
+     [
+      "rgba(255, 255, 255, 0.94)",
+      5
+     ],
+     [
+      "rgb(53, 120, 118)",
+      3
+     ],
+     [
+      "rgb(173, 83, 5)",
+      1
+     ],
+     [
+      "rgb(255, 253, 250)",
+      1
+     ],
+     [
+      "rgb(37, 211, 102)",
+      1
+     ]
+    ],
+    "borderRadius": [
+     [
+      "8px",
+      83
+     ],
+     [
+      "6px",
+      21
+     ],
+     [
+      "12px",
+      7
+     ],
+     [
+      "4px",
+      6
+     ],
+     [
+      "2px",
+      1
+     ],
+     [
+      "50%",
+      1
+     ]
+    ],
+    "boxShadow": [
+     [
+      "rgba(49, 49, 49, 0.45) 0px 30px 70px -36px, rgba(0, 0, 0, 0.16) 0px 8px 20px -12px",
+      5
+     ],
+     [
+      "rgba(0, 0, 0, 0.04) 0px 1px 2px 0px, rgba(0, 0, 0, 0.28) 0px 20px 48px -28px",
+      3
+     ],
+     [
+      "rgb(235, 229, 223) 0px 1px 0px 0px, rgba(0, 0, 0, 0.18) 0px 6px 16px -12px",
+      1
+     ],
+     [
+      "rgba(0, 0, 0, 0.12) 0px 1px 3px 0px",
+      1
+     ],
+     [
+      "rgba(0, 0, 0, 0.3) 0px 8px 24px -6px",
+      1
+     ]
+    ],
+    "fontWeight": [
+     [
+      "400",
+      624
+     ],
+     [
+      "600",
+      138
+     ],
+     [
+      "700",
+      51
+     ],
+     [
+      "500",
+      32
+     ],
+     [
+      "650",
+      10
+     ]
+    ]
+   },
+   "rootVars": {
+    "--c-white": "#fff",
+    "--c-ink": "#0b0b0c",
+    "--c-charcoal": "#313131",
+    "--c-muted": "#5e5e5e",
+    "--c-soft": "#6e6a65",
+    "--c-line": "#ebe5df",
+    "--c-orange": "#e4740a",
+    "--c-orange-dark": "#ad5305",
+    "--c-peach": "#ffefe4",
+    "--c-teal": "#0ea09e",
+    "--c-green": "#357876",
+    "--c-green-dark": "#2f6b69",
+    "--c-alt": "#faf8f6",
+    "--c-action": "var(--c-green)",
+    "--c-action-hover": "var(--c-green-dark)",
+    "--fs-display": "clamp(2.3rem, 4.4vw, 3.6rem)",
+    "--fs-h1": "clamp(2.2rem, 4.4vw, 3.5rem)",
+    "--fs-h2": "clamp(1.8rem, 3.2vw, 2.6rem)",
+    "--fs-h3": "clamp(1.3rem, 2vw, 1.6rem)",
+    "--fs-h4": "1.15rem",
+    "--fs-lead": "clamp(1.05rem, 1.3vw, 1.18rem)",
+    "--fs-body": "16px",
+    "--fs-md": "15px",
+    "--fs-sm": "14px",
+    "--fs-xs": "13px",
+    "--fs-2xs": "12px",
+    "--sp-1": "4px",
+    "--sp-2": "8px",
+    "--sp-3": "12px",
+    "--sp-4": "16px",
+    "--sp-5": "24px",
+    "--sp-6": "32px",
+    "--sp-7": "48px",
+    "--sp-8": "64px",
+    "--sp-9": "96px",
+    "--section-pad": "clamp(28px, 3.4vw, 48px)",
+    "--r-sm": "4px",
+    "--r-md": "6px",
+    "--r-lg": "8px",
+    "--r-xl": "12px",
+    "--r-pill": "999px",
+    "--shadow-sm": "0 1px 3px #0000001f",
+    "--shadow-md": "0 1px 2px #0000000a, 0 20px 48px -28px #00000047",
+    "--shadow-lg": "0 30px 70px -36px #31313173, 0 8px 20px -12px #00000029",
+    "--btn-h": "46px",
+    "--btn-pad": "0 22px",
+    "--btn-h-sm": "40px",
+    "--btn-pad-sm": "0 16px",
+    "--w-page": "1200px",
+    "--gutter": "max(20px, env(safe-area-inset-left,0px))",
+    "--ease": "cubic-bezier(.2, .8, .2, 1)"
+   },
+   "fontsLoaded": [
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro 160 700 normal",
+    "Readex Pro Fallback normal normal",
+    "Raleway 700 normal"
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/",
+  "viewport": "laptop-1366",
+  "status": 200,
+  "loadMs": 783,
+  "overflow": {
+   "clientWidth": 1366,
+   "scrollWidth": 1366,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 8389
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "http://localhost:3200/",
+  "viewport": "tablet-768",
+  "status": 200,
+  "loadMs": 648,
+  "overflow": {
+   "clientWidth": 768,
+   "scrollWidth": 768,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 10526
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ },
+ {
+  "url": "http://localhost:3200/",
+  "viewport": "mobile-390",
+  "status": 200,
+  "loadMs": 658,
+  "overflow": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 11444
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "mobileStyles": {
+   "h1": [
+    {
+     "text": "Cloud ERP software for UAE businesses",
+     "fs": "36.8px",
+     "lh": "38.272px",
+     "fw": "700"
+    }
+   ],
+   "h2": [
+    {
+     "text": "EalSuite in numbers",
+     "fs": "28.8px",
+     "lh": "33.12px",
+     "fw": "700"
+    },
+    {
+     "text": "Choose your starting point",
+     "fs": "20.8px",
+     "lh": "22.464px",
+     "fw": "650"
+    },
+    {
+     "text": "From quote to VAT return in one flow",
+     "fs": "28.8px",
+     "lh": "31.104px",
+     "fw": "700"
+    }
+   ],
+   "p": [
+    {
+     "text": "Sales, purchase, inventory, accounting, ",
+     "fs": "16.8px",
+     "lh": "26.04px",
+     "fw": "400"
+    },
+    {
+     "text": "Quotes, orders, delivery notes and tax i",
+     "fs": "16px",
+     "lh": "25.6px",
+     "fw": "400"
+    },
+    {
+     "text": "A new release roughly every two weeks.",
+     "fs": "16.8px",
+     "lh": "26.88px",
+     "fw": "400"
+    }
+   ],
+   "smallTargets": [
+    {
+     "text": "",
+     "w": 53,
+     "h": 24
+    },
+    {
+     "text": "+91 79943 31664",
+     "w": 114,
+     "h": 18
+    }
+   ]
+  }
+ },
+ {
+  "url": "http://localhost:3200/",
+  "viewport": "smallmobile-360",
+  "status": 200,
+  "loadMs": 678,
+  "overflow": {
+   "clientWidth": 360,
+   "scrollWidth": 360,
+   "horizontalScroll": false,
+   "offenders": [],
+   "pageHeight": 11883
+  },
+  "console": [
+   {
+    "type": "warning",
+    "text": "Ignoring Event: localhost"
+   }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "httpErrors": []
+ }
+]

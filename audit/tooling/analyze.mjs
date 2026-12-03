@@ -1,5 +1,5 @@
 import fs from 'node:fs'; import path from 'node:path';
-const ROOT = path.resolve(import.meta.dirname, '..'); const dir = path.join(ROOT, 'evidence', 'crawl');
+const ROOT = process.env.AUDIT_ROOT ? path.resolve(process.env.AUDIT_ROOT) : path.resolve(import.meta.dirname, '..'); const dir = path.join(ROOT, 'evidence', 'crawl');
 const rows = [], issues = { console: [], failed: [], http: [], overflow: [], pageErr: [] }; const titles = {}, descs = {};
 const typesOf = j => (j['@graph'] ?? [j]).map(n => n['@type']).flat();
 for (const f of fs.readdirSync(dir).sort()) {

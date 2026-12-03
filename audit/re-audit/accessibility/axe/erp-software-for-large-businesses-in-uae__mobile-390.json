@@ -1,0 +1,13 @@
+{
+ "url": "http://localhost:3200/erp-software-for-large-businesses-in-uae/",
+ "viewport": "mobile-390",
+ "axe": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 52
+  }
+ ],
+ "passes": 46
+}

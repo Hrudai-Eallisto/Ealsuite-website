@@ -1,33 +1,33 @@
 /* Blog index and article pages. Uses the tokens from site.css. */
 .list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.card { display: grid; gap: 10px; align-content: start; height: 100%; padding: 26px; border: 1px solid var(--c-line); border-radius: var(--r-lg); background: rgba(255, 255, 255, .95); text-decoration: none; color: inherit; transition: border-color .2s var(--ease), transform .2s var(--ease), box-shadow .2s var(--ease); }
+.card { display: grid; gap: var(--sp-3); align-content: start; height: 100%; padding: var(--sp-5); border: 1px solid var(--c-line); border-radius: var(--r-lg); background: rgba(255, 255, 255, .95); text-decoration: none; color: inherit; transition: border-color .2s var(--ease), transform .2s var(--ease), box-shadow .2s var(--ease); }
 .card:hover { border-color: var(--c-action); transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .card h2 { font: 650 var(--fs-h4)/1.3 var(--f-display); color: var(--c-ink); }
 .card p { color: var(--c-muted); }
-.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: var(--fs-xs); color: var(--c-soft); }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tags span { font-size: var(--fs-2xs); font-weight: 500; padding: 3px 9px; border-radius: var(--r-pill); background: var(--c-peach); color: var(--c-orange-dark); }
+.meta { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); font-size: var(--fs-xs); color: var(--c-soft); }
+.tags { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.tags span { font-size: var(--fs-2xs); font-weight: 500; padding: 3px var(--sp-2); border-radius: var(--r-pill); background: var(--c-peach); color: var(--c-orange-dark); }
 .more { font-weight: 600; color: var(--c-action); }
 
 .article { max-width: 840px; margin: calc(92px + env(safe-area-inset-top, 0px)) auto 56px; padding: 0 clamp(20px, 5vw, 56px); background: rgba(255, 255, 255, .96); border: 1px solid var(--c-line); border-radius: var(--r-xl); }
-.head { display: grid; gap: 14px; padding: clamp(28px, 4vw, 44px) 0 28px; }
+.head { display: grid; gap: var(--sp-4); padding: clamp(28px, 4vw, 44px) 0 28px; }
 .title { font: 700 var(--fs-h1)/1.12 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
 .lead { font-size: var(--fs-lead); line-height: 1.6; color: var(--c-muted); }
-.body { display: grid; gap: 18px; padding: 8px 0 56px; font-size: 1.06rem; line-height: 1.75; color: var(--c-charcoal); }
-.body h2 { font: 650 var(--fs-h3)/1.25 var(--f-display); color: var(--c-ink); margin-top: 18px; }
-.body h3 { font: 650 var(--fs-h4)/1.3 var(--f-display); color: var(--c-ink); margin-top: 8px; }
-.body ul, .body ol { margin: 0; padding-inline-start: 1.3em; display: grid; gap: 8px; }
+.body { display: grid; gap: var(--sp-4); padding: var(--sp-2) 0 56px; font-size: 1.06rem; line-height: 1.75; color: var(--c-charcoal); }
+.body h2 { font: 650 var(--fs-h3)/1.25 var(--f-display); color: var(--c-ink); margin-top: var(--sp-4); }
+.body h3 { font: 650 var(--fs-h4)/1.3 var(--f-display); color: var(--c-ink); margin-top: var(--sp-2); }
+.body ul, .body ol { margin: 0; padding-inline-start: 1.3em; display: grid; gap: var(--sp-2); }
 .body strong { color: var(--c-ink); font-weight: 650; }
-.note { padding: 18px 20px; border-inline-start: 3px solid var(--c-orange); background: var(--c-peach); border-radius: var(--r-md); }
-.sources { display: grid; gap: 8px; padding: 22px 0 40px; border-top: 1px solid var(--c-line); font-size: .95rem; }
+.note { padding: var(--sp-4) 20px; border-inline-start: 3px solid var(--c-orange); background: var(--c-peach); border-radius: var(--r-md); }
+.sources { display: grid; gap: var(--sp-2); padding: var(--sp-5) 0 40px; border-top: 1px solid var(--c-line); font-size: .95rem; }
 .sources h2 { font: 650 1.05rem/1.3 var(--f-display); color: var(--c-ink); }
-.sources ol { margin: 0; padding-inline-start: 1.3em; display: grid; gap: 6px; }
+.sources ol { margin: 0; padding-inline-start: 1.3em; display: grid; gap: var(--sp-2); }
 .sources a { color: var(--c-action); word-break: break-word; }
 .back { font-weight: 600; color: var(--c-orange-dark); text-decoration: none; width: fit-content; }
 .back:hover { text-decoration: underline; }
 
 @media (max-width: 760px) {
-  .article { margin-inline: 12px; }
+  .article { margin-inline: var(--sp-3); }
   .list { grid-template-columns: 1fr; }
-  .card { padding: 22px; }
+  .card { padding: var(--sp-5); }
 }

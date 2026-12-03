@@ -1,0 +1,17 @@
+{
+ "url": "http://localhost:3200/",
+ "viewport": "desktop-1440",
+ "axe": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "count": 108
+  },
+  {
+   "id": "no-autoplay-audio",
+   "count": 1
+  }
+ ],
+ "passes": 55
+}

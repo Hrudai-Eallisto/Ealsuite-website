@@ -2,7 +2,7 @@
 // split hero with product UI on the right (SAP, Business Central), alternating feature rows
 // with real screenshots (Zoho, Katana), card grids, FAQ, and a closing call-to-action band.
 import type { ReactNode } from "react";
-import ShotImage from "./Shot";
+import CropImage from "./CropImage";
 import { crops } from "@/data/crops";
 import { content } from "@/i18n/content";
 import { getLocale } from "@/i18n/server";
@@ -42,7 +42,7 @@ export function Buttons({ primary, secondary }: { primary?: { label: string; hre
 
 /** A zoomed-in region of a real EalSuite screenshot, with alt text in the page's language. */
 export function Shot({ id, eager, className, fit }: { id: CropId; eager?: boolean; className?: string; fit?: number }) {
-  return <ShotImage id={id} alt={content(getLocale()).cropAlt(id)} eager={eager} className={className} fit={fit} />;
+  return <CropImage id={id} alt={content(getLocale()).cropAlt(id)} eager={eager} className={className} fit={fit} />;
 }
 
 export type Crumb = { label: string; href?: string };
@@ -51,7 +51,7 @@ export type Crumb = { label: string; href?: string };
 export function PageHero({ eyebrow, title, lead, crop, crumbs, secondary }: {
   eyebrow?: string; title: string; lead: string; crop?: CropId; crumbs?: Crumb[]; secondary?: { label: string; href: string };
 }) {
-  const { t, L, cropAlt } = content(getLocale());
+  const { t, L, cropCaption } = content(getLocale());
   return (
     <section className={s.hero}>
       <div className={`${s.wrap} ${crop ? s.heroSplit : s.heroCenter}`}>
@@ -68,7 +68,7 @@ export function PageHero({ eyebrow, title, lead, crop, crumbs, secondary }: {
           <p className={s.heroLead}>{lead}</p>
           <Buttons secondary={secondary ?? { label: t.exploreFeatures, href: L("/features/") }} />
         </div>
-        {crop && <div className={s.heroVisual}><Drafted label={cropAlt(crop)}><Shot id={crop} eager fit={620} /></Drafted></div>}
+        {crop && <div className={s.heroVisual}><Drafted label={cropCaption(crop)}><Shot id={crop} eager fit={620} /></Drafted></div>}
       </div>
     </section>
   );

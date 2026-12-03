@@ -32,3 +32,7 @@ design/erp-capture/shots/**/*.pdf
 
 # Audit tooling dependencies (reinstall with npm install in audit/tooling)
 audit/tooling/node_modules/
+
+# Re-audit visuals stay on disk only (regenerate with the audit/tooling scripts); reports and evidence are tracked.
+audit/re-audit/screenshots/
+audit/re-audit/lighthouse/*.html

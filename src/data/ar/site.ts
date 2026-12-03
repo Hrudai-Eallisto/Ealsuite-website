@@ -44,7 +44,7 @@ export const sizes: Link[] = [
   {
     "label": "الشركات الكبيرة",
     "href": "/erp-software-for-large-businesses-in-uae/",
-    "note": "إدارة متعددة الشركات"
+    "note": "الفروع والاعتمادات وسجلات التدقيق"
   }
 ];
 
@@ -74,11 +74,11 @@ export const industries: (Link & { flow: string[] })[] = [
   {
     "label": "الخدمات المهنية",
     "href": "/professional-services-erp-uae/",
-    "note": "المشاريع والوقت القابل للفوترة",
+    "note": "المشاريع والمراحل والفوترة",
     "flow": [
       "المقترح",
       "المشروع",
-      "سجل ساعات العمل",
+      "المراحل",
       "الفاتورة"
     ]
   },
@@ -89,8 +89,8 @@ export const industries: (Link & { flow: string[] })[] = [
     "flow": [
       "التقدير",
       "المشروع",
-      "فاتورة مرحلية",
-      "المحتجزات"
+      "مخزون الموقع",
+      "الفاتورة"
     ]
   },
   {
@@ -142,32 +142,32 @@ export const industries: (Link & { flow: string[] })[] = [
 export const products: Link[] = [
   {
     "label": "المبيعات",
-    "href": "/features/#sales",
+    "href": "/features/sales/",
     "note": "عروض الأسعار وأوامر البيع والفواتير الضريبية"
   },
   {
     "label": "المشتريات",
-    "href": "/features/#purchase",
+    "href": "/features/purchase/",
     "note": "أوامر الشراء والاستلام وفواتير الموردين"
   },
   {
     "label": "المخزون",
-    "href": "/features/#inventory",
+    "href": "/features/inventory/",
     "note": "المستودعات والدفعات والأرقام التسلسلية"
   },
   {
     "label": "التصنيع",
-    "href": "/features/#manufacturing",
+    "href": "/features/manufacturing/",
     "note": "قوائم المواد وأوامر التصنيع"
   },
   {
     "label": "المحاسبة",
-    "href": "/features/#accounting",
+    "href": "/features/accounting/",
     "note": "دفاتر الأستاذ والبنوك والشيكات"
   },
   {
     "label": "المشاريع",
-    "href": "/features/#projects",
+    "href": "/features/projects/",
     "note": "الميزانيات والمهام والتقدم"
   },
   {
@@ -177,17 +177,17 @@ export const products: Link[] = [
   },
   {
     "label": "العملاء المحتملون",
-    "href": "/features/#sales",
+    "href": "/features/sales/",
     "note": "مسار المبيعات والمتابعات"
   },
   {
     "label": "التقارير",
-    "href": "/features/#reports",
+    "href": "/features/reports/",
     "note": "لوحات معلومات وتقارير مباشرة"
   },
   {
     "label": "واجهة API والتكاملات",
-    "href": "/features/#integrations",
+    "href": "/features/integrations/",
     "note": "اربط برامجك الأخرى"
   }
 ];

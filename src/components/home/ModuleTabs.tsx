@@ -5,7 +5,7 @@
 // Keyboard follows the WAI-ARIA tabs pattern: one tab stop for the list, arrow keys move between tabs
 // (mirrored on right-to-left pages), Home/End jump to the first/last, and the panel is labelled by its tab.
 import { useId, useRef, useState, type KeyboardEvent } from "react";
-import Shot from "@/components/site/Shot";
+import CropImage from "@/components/site/CropImage";
 import type { HomeContent } from "@/data/home";
 import s from "./home.module.css";
 
@@ -63,7 +63,7 @@ export default function ModuleTabs({ t: c, base = "/features/", alts }: { t: Hom
           <ul>{t.points.map((p) => <li key={p}>{p}</li>)}</ul>
           <a className={s.textLink} href={`${base}#${t.id === "crm" ? "sales" : t.id}`}>{c.more.replace("{name}", t.label.toLowerCase())} <span aria-hidden="true">→</span></a>
         </div>
-        <Shot id={t.crop} alt={alts[i]} fit={580} />
+        <CropImage id={t.crop} alt={alts[i]} fit={580} />
       </div>
     </div>
   );

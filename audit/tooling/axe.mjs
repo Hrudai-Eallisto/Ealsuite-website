@@ -4,8 +4,8 @@ import { AxeBuilder } from '@axe-core/playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const BASE = 'https://ealsuiteweb.vercel.app';
-const ROOT = path.resolve(import.meta.dirname, '..');
+const BASE = process.env.AUDIT_BASE ?? 'https://ealsuiteweb.vercel.app';
+const ROOT = process.env.AUDIT_ROOT ? path.resolve(process.env.AUDIT_ROOT) : path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'accessibility', 'axe');
 fs.mkdirSync(OUT, { recursive: true });
 const urls = fs.readFileSync(path.join(ROOT, 'evidence', 'urls.txt'), 'utf8').trim().split(/\r?\n/).map(u => u.replace('https://ealsuite.com', BASE));

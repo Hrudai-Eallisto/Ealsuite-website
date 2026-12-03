@@ -1,0 +1,681 @@
+{
+ "lighthouse": "13.6.0",
+ "generated": "2026-12-03T06:29:15.660Z",
+ "host": "http://localhost:3200",
+ "summary": [
+  {
+   "page": "/",
+   "form": "mobile",
+   "scores": {
+    "performance": 94,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1053.4746,
+   "LCP": 2856.0805499999997,
+   "TBT": 21.000000000000227,
+   "CLS": 0,
+   "SI": 3872.465704857415,
+   "TTI": 3277.9936850000004,
+   "lcpElement": null,
+   "totalBytes": 577841,
+   "requests": 28,
+   "bootupMs": 235.5519999999995,
+   "mainThreadMs": 1964.6120000000055,
+   "failing": [
+    "largest-contentful-paint (2.9 s)",
+    "speed-index (3.9 s)",
+    "unused-javascript (Est savings of 47 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 48 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 200 ms)"
+   ]
+  },
+  {
+   "page": "/",
+   "form": "desktop",
+   "scores": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 283.9635,
+   "LCP": 648.9178750000001,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 1415.200658467694,
+   "TTI": 653.0169625000001,
+   "lcpElement": null,
+   "totalBytes": 975225,
+   "requests": 30,
+   "bootupMs": 60.64399999999995,
+   "mainThreadMs": 447.1100000000008,
+   "failing": [
+    "speed-index (1.4 s)",
+    "unused-javascript (Est savings of 47 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "forced-reflow-insight",
+    "image-delivery-insight (Est savings of 85 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 50 ms)"
+   ]
+  },
+  {
+   "page": "/features/",
+   "form": "mobile",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1053.0711,
+   "LCP": 1053.0711,
+   "TBT": 24.5,
+   "CLS": 0,
+   "SI": 1053.0711,
+   "TTI": 3533.6403075,
+   "lcpElement": null,
+   "totalBytes": 603977,
+   "requests": 24,
+   "bootupMs": 194.05599999999976,
+   "mainThreadMs": 785.1919999999992,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 30 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 220 ms)"
+   ]
+  },
+  {
+   "page": "/features/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 283.1328,
+   "LCP": 711.4823999999999,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 283.1328,
+   "TTI": 715.56072,
+   "lcpElement": null,
+   "totalBytes": 518251,
+   "requests": 23,
+   "bootupMs": 5.7919999999999945,
+   "mainThreadMs": 174.97999999999996,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 67 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/features/sales/",
+   "form": "mobile",
+   "scores": {
+    "performance": 92,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 903.1899000000001,
+   "LCP": 3318.7722249999993,
+   "TBT": 17.5,
+   "CLS": 0,
+   "SI": 903.1899000000001,
+   "TTI": 3341.3519724999996,
+   "lcpElement": null,
+   "totalBytes": 482695,
+   "requests": 21,
+   "bootupMs": 160.61200000000082,
+   "mainThreadMs": 585.1800000000009,
+   "failing": [
+    "largest-contentful-paint (3.3 s)",
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 230 ms)"
+   ]
+  },
+  {
+   "page": "/features/sales/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 243.7923,
+   "LCP": 686.68845,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 248.40030049989153,
+   "TTI": 690.68845,
+   "lcpElement": null,
+   "totalBytes": 514959,
+   "requests": 22,
+   "bootupMs": 58.242999999999746,
+   "mainThreadMs": 170.03399999999985,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 33 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/product-tour/",
+   "form": "mobile",
+   "scores": {
+    "performance": 79,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1053.8547,
+   "LCP": 5855.78205,
+   "TBT": 45,
+   "CLS": 0,
+   "SI": 1053.8547,
+   "TTI": 5885.78205,
+   "lcpElement": null,
+   "totalBytes": 951978,
+   "requests": 37,
+   "bootupMs": 185.65999999999954,
+   "mainThreadMs": 877.4120000000008,
+   "failing": [
+    "largest-contentful-paint (5.9 s)",
+    "interactive (5.9 s)",
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 557 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 230 ms)"
+   ]
+  },
+  {
+   "page": "/product-tour/",
+   "form": "desktop",
+   "scores": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 283.7925,
+   "LCP": 1125.68875,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 307.34096850038395,
+   "TTI": 1133.6887500000003,
+   "lcpElement": null,
+   "totalBytes": 1034754,
+   "requests": 38,
+   "bootupMs": 8.143999999999988,
+   "mainThreadMs": 224.07699999999988,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 623 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 50 ms)"
+   ]
+  },
+  {
+   "page": "/contact/",
+   "form": "mobile",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 77,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 903.9437,
+   "LCP": 903.9437,
+   "TBT": 25,
+   "CLS": 0.001076436918761153,
+   "SI": 1583.9391380008901,
+   "TTI": 3270.9155500000006,
+   "lcpElement": null,
+   "totalBytes": 2382899,
+   "requests": 115,
+   "bootupMs": 236.21599999999947,
+   "mainThreadMs": 806.3600000000001,
+   "failing": [
+    "third-party-cookies (3 cookies found)",
+    "unused-javascript (Est savings of 49 KiB)",
+    "inspector-issues",
+    "cache-insight (Est savings of 6 KiB)",
+    "forced-reflow-insight",
+    "image-delivery-insight (Est savings of 8 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 270 ms)"
+   ]
+  },
+  {
+   "page": "/contact/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 77,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 243.2049,
+   "LCP": 243.2049,
+   "TBT": 0,
+   "CLS": 0.02514684486475568,
+   "SI": 826.2793947502944,
+   "TTI": 243.2049,
+   "lcpElement": null,
+   "totalBytes": 2382599,
+   "requests": 115,
+   "bootupMs": 3.937999999999997,
+   "mainThreadMs": 195.9450000000002,
+   "failing": [
+    "third-party-cookies (3 cookies found)",
+    "unused-javascript (Est savings of 49 KiB)",
+    "inspector-issues",
+    "cache-insight (Est savings of 6 KiB)",
+    "forced-reflow-insight",
+    "image-delivery-insight (Est savings of 9 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "form": "mobile",
+   "scores": {
+    "performance": 92,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1053.4866,
+   "LCP": 3403.8448499999995,
+   "TBT": 23,
+   "CLS": 0,
+   "SI": 1053.4866,
+   "TTI": 3433.932015,
+   "lcpElement": null,
+   "totalBytes": 497692,
+   "requests": 23,
+   "bootupMs": 178.52399999999955,
+   "mainThreadMs": 615.4759999999998,
+   "failing": [
+    "largest-contentful-paint (3.4 s)",
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 220 ms)"
+   ]
+  },
+  {
+   "page": "/manufacturing-erp-uae/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 284.5825,
+   "LCP": 695.165,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 310.130452916443,
+   "TTI": 701.394125,
+   "lcpElement": null,
+   "totalBytes": 542546,
+   "requests": 24,
+   "bootupMs": 5.512999999999994,
+   "mainThreadMs": 205.10399999999962,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 100 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 50 ms)"
+   ]
+  },
+  {
+   "page": "/why-ealsuite/",
+   "form": "mobile",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1052.951,
+   "LCP": 1052.951,
+   "TBT": 10,
+   "CLS": 0,
+   "SI": 1052.951,
+   "TTI": 2083.07405,
+   "lcpElement": null,
+   "totalBytes": 284144,
+   "requests": 17,
+   "bootupMs": 141.88000000000056,
+   "mainThreadMs": 490.34800000000064,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 240 ms)"
+   ]
+  },
+  {
+   "page": "/why-ealsuite/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 282.6179,
+   "LCP": 282.6179,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 282.6179,
+   "TTI": 282.6179,
+   "lcpElement": null,
+   "totalBytes": 289213,
+   "requests": 18,
+   "bootupMs": 3.6749999999999963,
+   "mainThreadMs": 135.37499999999991,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/about/",
+   "form": "mobile",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1053.0251,
+   "LCP": 1053.0251,
+   "TBT": 22.5,
+   "CLS": 0,
+   "SI": 1053.0251,
+   "TTI": 3377.8695525000003,
+   "lcpElement": null,
+   "totalBytes": 460942,
+   "requests": 27,
+   "bootupMs": 187.3079999999996,
+   "mainThreadMs": 1549.704000000002,
+   "failing": [
+    "unused-javascript (Est savings of 49 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 104 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 250 ms)"
+   ]
+  },
+  {
+   "page": "/about/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 284.2411,
+   "LCP": 284.2411,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 284.2411,
+   "TTI": 284.2411000000001,
+   "lcpElement": null,
+   "totalBytes": 409192,
+   "requests": 28,
+   "bootupMs": 7.485999999999995,
+   "mainThreadMs": 362.3290000000002,
+   "failing": [
+    "unused-javascript (Est savings of 49 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 26 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/blog/",
+   "form": "mobile",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 904.0654,
+   "LCP": 904.0654,
+   "TBT": 30.983650000000125,
+   "CLS": 0,
+   "SI": 904.0654,
+   "TTI": 2789.216085,
+   "lcpElement": null,
+   "totalBytes": 287015,
+   "requests": 18,
+   "bootupMs": 166.73200000000065,
+   "mainThreadMs": 842.660000000002,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 240 ms)"
+   ]
+  },
+  {
+   "page": "/blog/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 242.47660000000002,
+   "LCP": 242.47660000000002,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 242.47660000000002,
+   "TTI": 242.47660000000002,
+   "lcpElement": null,
+   "totalBytes": 287015,
+   "requests": 18,
+   "bootupMs": 4.524999999999999,
+   "mainThreadMs": 159.658,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/blog/how-to-choose-erp-uae/",
+   "form": "mobile",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1054.5676,
+   "LCP": 1054.5676,
+   "TBT": 40.85809999999992,
+   "CLS": 0,
+   "SI": 1054.5676,
+   "TTI": 2950.1074900000003,
+   "lcpElement": null,
+   "totalBytes": 284898,
+   "requests": 17,
+   "bootupMs": 184.8759999999996,
+   "mainThreadMs": 772.5240000000002,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 240 ms)"
+   ]
+  },
+  {
+   "page": "/blog/how-to-choose-erp-uae/",
+   "form": "desktop",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 282.9058,
+   "LCP": 282.9058,
+   "TBT": 0,
+   "CLS": 0,
+   "SI": 282.9058,
+   "TTI": 282.9058,
+   "lcpElement": null,
+   "totalBytes": 284898,
+   "requests": 17,
+   "bootupMs": 6.181999999999999,
+   "mainThreadMs": 160.3070000000004,
+   "failing": [
+    "unused-javascript (Est savings of 50 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 60 ms)"
+   ]
+  },
+  {
+   "page": "/ar/",
+   "form": "mobile",
+   "scores": {
+    "performance": 88,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 1054.2862,
+   "LCP": 3336.5724,
+   "TBT": 182.35689999999977,
+   "CLS": 0.02649155011173457,
+   "SI": 3861.514251051689,
+   "TTI": 3358.85809,
+   "lcpElement": null,
+   "totalBytes": 580707,
+   "requests": 28,
+   "bootupMs": 244.66400000000002,
+   "mainThreadMs": 2320.488000000004,
+   "failing": [
+    "largest-contentful-paint (3.3 s)",
+    "speed-index (3.9 s)",
+    "max-potential-fid (150 ms)",
+    "mainthread-work-breakdown (2.3 s)",
+    "unused-javascript (Est savings of 47 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 48 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight (Est savings of 300 ms)"
+   ]
+  },
+  {
+   "page": "/ar/",
+   "form": "desktop",
+   "scores": {
+    "performance": 82,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+   },
+   "FCP": 479.7282,
+   "LCP": 601.4564,
+   "TBT": 292.5000000000001,
+   "CLS": 0.007091409120069552,
+   "SI": 2627.6955100050736,
+   "TTI": 1147.6282,
+   "lcpElement": null,
+   "totalBytes": 978115,
+   "requests": 30,
+   "bootupMs": 318.1749999999989,
+   "mainThreadMs": 2481.176000000007,
+   "failing": [
+    "speed-index (2.6 s)",
+    "total-blocking-time (290 ms)",
+    "max-potential-fid (260 ms)",
+    "mainthread-work-breakdown (2.5 s)",
+    "unused-javascript (Est savings of 47 KiB)",
+    "cache-insight (Est savings of 2 KiB)",
+    "image-delivery-insight (Est savings of 85 KiB)",
+    "legacy-javascript-insight (Est savings of 13 KiB)",
+    "network-dependency-tree-insight",
+    "render-blocking-insight"
+   ]
+  }
+ ]
+}

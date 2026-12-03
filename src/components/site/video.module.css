@@ -9,16 +9,16 @@
 
 /* Overview: video large, a short line beside it. */
 .overview { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: end; }
-.overview h2 { font: 700 clamp(1.7rem, 3vw, 2.4rem)/1.1 var(--f-display); letter-spacing: -.025em; color: var(--c-ink); margin: 8px 0 12px; }
+.overview h2 { font: 700 clamp(1.7rem, 3vw, 2.4rem)/1.1 var(--f-display); letter-spacing: -.025em; color: var(--c-ink); margin: var(--sp-2) 0 var(--sp-3); }
 .overview p { margin: 0; font-size: 1.08rem; line-height: 1.6; color: var(--c-muted); }
-.note { margin: 14px 0 0; font-size: .9rem; color: var(--c-muted); }
+.note { margin: var(--sp-4) 0 0; font-size: .9rem; color: var(--c-muted); }
 
 /* Walkthrough: video with its chapters beside it. */
 .chaptered { display: grid; grid-template-columns: minmax(0, 2.6fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; margin-top: clamp(20px, 3vw, 32px); }
 .chapters ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; counter-reset: ch; }
 .chapters button {
-  width: 100%; display: grid; grid-template-columns: 44px 1fr; gap: 10px; align-items: baseline; text-align: start;
-  padding: 10px 12px; border: 0; border-radius: var(--r-lg); background: transparent; color: var(--c-ink); font: inherit; font-size: .98rem; cursor: pointer;
+  width: 100%; display: grid; grid-template-columns: 44px 1fr; gap: var(--sp-3); align-items: baseline; text-align: start;
+  padding: var(--sp-3) var(--sp-3); border: 0; border-radius: var(--r-lg); background: transparent; color: var(--c-ink); font: inherit; font-size: .98rem; cursor: pointer;
   transition: background .2s, color .2s;
 }
 .chapters button:hover { background: rgba(228, 116, 10, .08); }
@@ -28,9 +28,9 @@
 
 /* Workflows: three cards. */
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 28px); margin-top: clamp(20px, 3vw, 32px); }
-.card { display: grid; gap: 14px; align-content: start; }
+.card { display: grid; gap: var(--sp-4); align-content: start; }
 .card .video { box-shadow: var(--shadow-md); }
-.cardTop { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.cardTop { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-3); }
 .card h3 { margin: 0; font: 650 var(--fs-h4)/1.2 var(--f-display); color: var(--c-ink); }
 .card p { margin: 0; line-height: 1.55; color: var(--c-muted); }
 

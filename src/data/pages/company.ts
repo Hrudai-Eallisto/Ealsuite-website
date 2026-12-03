@@ -810,7 +810,14 @@ export const confirmationContent: ConfirmationContent = {
 /** Headings and button labels used on the company pages. */
 export const companyLabels = {
   about: { contactUs: "Contact us", purpose: "Our purpose", principles: "Product principles", team: "Leadership and team", offices: "Our offices" },
-  contact: { demoTitle: "Demo and pricing", demoText: "Choose a time. We tailor the demo to your business and provide pricing for your team.", offices: "Our offices" },
+  contact: {
+    demoTitle: "Demo and pricing", demoText: "Choose a time. We tailor the demo to your business and provide pricing for your team.", offices: "Our offices",
+    form: {
+      title: "Prefer not to pick a time?", lead: "Send us a short note and our team will get back to you.",
+      name: "Your name", company: "Company", reach: "Email or phone", message: "What would you like to see in EalSuite?",
+      email: "Send by email", whatsapp: "Send on WhatsApp", note: "Opens your email app or WhatsApp with your message filled in.", subject: "EalSuite demo enquiry",
+    },
+  },
   support: { docs: "Product documentation", releases: "Release notes", responseTimes: "Response times", topicsLabel: "Support topics", topics: "Topics", issues: "Common issues and resolutions", security: "Account security" },
   blog: { updatesNote: "For product updates, see the release notes or documentation.", releases: "Release notes", docs: "Documentation" },
   confirmation: { home: "Return to home", features: "Explore features" },
