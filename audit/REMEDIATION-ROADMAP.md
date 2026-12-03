@@ -147,3 +147,21 @@ until verified facts exist; home-page section removal (P2-10) explained and left
 
 Verification on the production build (`evidence/p2-verification/`): axe **0 violations on 32 scans** (16 pages × desktop/mobile, incl. legal and an Arabic blog post), no overflow, no page errors; `verify-p2.mjs` checks tabs, legal markup, image selection, Arabic `lang`, breadcrumbs, menu and tokens; `verify-p1.mjs` regression still passes.
 Lighthouse mobile vs the P1 build (same local server): home 72 → 74, features 75 → 77 (1,121 → 971 KB), manufacturing 76 → 78 (1,031 → 853 KB), about 99 → 98. Absolute LCP stays high on this uncompressed local server; compare on Vercel after deploy.
+
+## Status update — home slider removed, P3 polish (3 December 2026)
+
+| ID | Status | What changed |
+|---|---|---|
+| P2-10 | **Done (owner chose)** | Removed only the "Grows with your business" size slider (en + ar: section, `GrowthDial`, data, styles); kept "Choose your starting point" and "Latest releases". Industries section now takes the tinted background so tints still alternate. Home has 10 content sections. |
+| P3-1 | **Corrected, no deletion** | Re-checked with redirect targets and size variants counted: only 14 files (629 KB) are unreferenced, all real product screenshots (`invoice-list`, `lead-view`, `pdc-receipt`, `purchase-trend`, `reverse-charge-bill`, `sales-trend`, `stock-alert` + their 960px versions). Kept for the industry-page rewrite. The audit's "118 files" counted WordPress redirect targets, which must stay. |
+| P3-2 | **Fixed** | Docs links end in `/` (no 301 on every page); Ministry of Finance e-invoicing link points at its final URL. |
+| P3-3 | **Fixed** | `body` has a system-font fallback. |
+| P3-4 | **Fixed** | README table matches the code (routes, data files, styles/tokens, fonts, postbuild, manual deploy workflow); stale IBM Plex comment fixed. |
+| P3-5 | Open | ESLint and CI checks not added (would add dependencies to the site's package.json); the audit scripts in `tooling/` can be wired into CI later. |
+| P3-6 | **Fixed** | Footer links are ≥ 26px tall (WCAG 2.5.8). |
+| P3-7 | Open | No Content-Security-Policy: Next's static export needs inline scripts and cal.com needs frames/scripts, so a CSP must be tested on the LiteSpeed staging server before shipping. |
+| P3-8 | Not done (by design) | Larger section padding would lengthen pages again. |
+| P3-9 | Done in P2-1 | |
+
+Open content question for the owner: the SaaS & subscription page and its home-page entry promise recurring billing, renewals, churn and customer-lifetime-value analytics; none of these appear in docs.ealsuite.com or the release notes.
+Verification on the production build: axe 0 violations on 32 scans (16 pages × desktop/mobile), no overflow, no page errors; P1 and P2 browser checks still pass (`evidence/p3-verification/`, `evidence/p1-verification/results.json`, `evidence/p2-verification/results.json`).

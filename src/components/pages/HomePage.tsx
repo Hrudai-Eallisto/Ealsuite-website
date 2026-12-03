@@ -5,14 +5,14 @@ import OrderStory from "@/components/home/OrderStory";
 import HeroLoop from "@/components/home/HeroLoop";
 import HeroScreen from "@/components/home/HeroScreen";
 import IntroOverlay from "@/components/intro/IntroOverlay";
-import { BilingualInvoice, GrowthDial } from "@/components/home/Interactive";
+import { BilingualInvoice } from "@/components/home/Interactive";
 import ModuleTabs from "@/components/home/ModuleTabs";
 import NumbersGrid from "@/components/home/NumbersGrid";
 import LogoStrip from "@/components/site/LogoStrip";
 import { Faq, QuoteOriginal } from "@/components/site/ui";
 import { DEMO_URL, RELEASE_NOTES_URL } from "@/data/site";
 import releases from "@/data/releases.json";
-import { Duotone, InkTrail, IsoMap, Lattice } from "@/components/art/Art";
+import { InkTrail, IsoMap, Lattice } from "@/components/art/Art";
 import { content } from "@/i18n/content";
 import type { Locale } from "@/i18n/locales";
 import { setLocale } from "@/i18n/server";
@@ -118,16 +118,6 @@ export default function HomePage({ locale }: { locale: Locale }) {
         </section>
 
         <section className={`${s.section} ${s.alt}`}>
-          <div className={`${s.wrap} ${s.split}`}>
-            <div className={s.head}>
-              <h2 className={s.h2}>{h.growTitle}</h2>
-              <Duotone className={s.growPhoto} src="/images/medium-shot-smiley-man-warehouse-scaled.webp" />
-            </div>
-            <GrowthDial t={h.growth} sizes={site.sizes.map(({ label, href }) => ({ label, href }))} />
-          </div>
-        </section>
-
-        <section className={s.section}>
           <div className={s.wrap}>
             <div className={s.head}>
               <h2 className={s.h2}>{h.industriesTitle}</h2>
@@ -154,7 +144,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
           </div>
         </section>
 
-        <section className={`${s.section} ${s.alt}`}>
+        <section className={s.section}>
           <div className={`${s.wrap} ${s.split} ${s.splitTop}`}>
             <div className={s.head}>
               <h2 className={s.h2}>{h.releases.title}</h2>

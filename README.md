@@ -22,15 +22,16 @@ npm start          # serves ./out like the live server does
 
 | What | Where |
 | --- | --- |
-| Pages (one folder per URL) | `src/app/<url>/page.tsx` — home is `src/app/page.tsx`, 404 is `src/app/not-found.tsx` |
-| Page title, description, social previews | the `seo` object at the top of each page file |
-| Header menu | `src/data/menu.ts` |
+| Pages (one folder per URL) | English: `src/app/(site)/<url>/page.tsx` (home is `src/app/(site)/page.tsx`); Arabic: `src/app/(ar)/ar/<url>/page.tsx`; 404 is `src/app/not-found.tsx` |
+| Page text, title, description, social previews | `src/data/` (English) and `src/data/ar/` (Arabic); per-page SEO in `src/data/pages/*.ts`, tidied on output by `src/components/Seo.tsx` |
+| Header menu and footer links | `src/data/site.ts` (and `src/data/ar/site.ts`), assembled in `src/components/site/SiteShell.tsx` |
 | Header, footer, menu behaviour, booking calendar | `src/components/` |
-| Styles | `src/app/globals.css` (block styles carried over from WordPress, then the theme styles at the end) |
+| Styles | design tokens (colours, type scale, spacing, radius, shadows, buttons) and base styles in `src/app/(site)/site.css`; component styles in `*.module.css` next to each component |
 | Images | `public/images/` (WebP, sized for how they're displayed); `public/images/og/` for social previews |
-| Fonts | `public/fonts/` (Raleway and Open Sans, self-hosted) |
+| Fonts | Readex Pro (English and Arabic) and Raleway (logo) via `next/font`, self-hosted at build time |
 | Server rules (redirects, caching, security headers) | `public/.htaccess` |
 | Sitemap / robots.txt | `src/app/sitemap.ts`, `src/app/robots.ts` |
+| Arabic `<html lang>` | `scripts/arabic-html-lang.mjs` runs after `next build` (`postbuild`) and writes `lang="ar" dir="rtl"` into the Arabic pages |
 | Vercel preview (ealsuiteweb.vercel.app) | `vercel.json` sends `X-Robots-Tag: noindex` so the preview never appears in search; the production server ignores this file |
 
 Internal links are plain `<a href="/about/">` links (a full page load, as on the WordPress site). That's
@@ -40,13 +41,14 @@ URLs Google already knows.
 
 ## Deploying
 
-Every push to `main` runs `.github/workflows/deploy.yml`: GitHub builds the site and uploads only the
-changed files in `out/` to `public_html` over FTPS. A normal deploy takes about a minute.
+`.github/workflows/deploy.yml` builds the site and uploads only the changed files in `out/` to `public_html`
+over FTPS. For now it runs only when started by hand (dry run by default); see `DEPLOYMENT.md` for the cutover
+steps and when automatic deploys on push to `main` are switched on. A normal deploy takes about a minute.
 
 The workflow needs three repository secrets (Settings → Secrets and variables → Actions):
 `FTP_SERVER` (`integrity.herosite.pro`), `FTP_USERNAME` (`deploy@ealsuite.com`) and `FTP_PASSWORD`.
 
-To preview what a deploy would change, open the Actions tab → **Deploy to cPanel** → **Run workflow**
+To preview what a deploy would change, open the Actions tab → **Deploy website** → **Run workflow**
 with "Dry run" ticked.
 
 Don't delete `.ftp-deploy-sync-state.json` from `public_html`: it's how the action knows what's

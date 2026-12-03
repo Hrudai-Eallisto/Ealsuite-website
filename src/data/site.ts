@@ -1,13 +1,13 @@
 // Content shared by the redesigned pages: navigation, footer, customers, offices.
 // Edit text and links here; the components render from these lists.
 
-export const DOCS_URL = "https://docs.ealsuite.com/docs/intro";
-export const RELEASE_NOTES_URL = "https://docs.ealsuite.com/docs/release-notes";
+export const DOCS_URL = "https://docs.ealsuite.com/docs/intro/";
+export const RELEASE_NOTES_URL = "https://docs.ealsuite.com/docs/release-notes/";
 export const WHATSAPP_URL = "https://wa.me/917994331664";
 /** Phone for sales and enquiries: shown on Contact, in the footer and in the structured data. */
 export const PHONE = { display: "+91 79943 31664", tel: "+917994331664" };
 /** Developer documentation for the EalSuite API (v1). */
-export const API_DOCS_URL = "https://docs.ealsuite.com/docs/developer/api/overview";
+export const API_DOCS_URL = "https://docs.ealsuite.com/docs/developer/api/overview/";
 /** Read-only demo company visitors can open. A "Launch demo" button appears beside "Book a demo" once filled in. */
 export const DEMO_URL = "";
 
@@ -75,7 +75,7 @@ export const resources: Link[] = [
 export const forCustomers: Link[] = [
   { label: "Documentation", href: DOCS_URL, note: "Module guides and reference", external: true },
   { label: "Release notes", href: RELEASE_NOTES_URL, note: "Recent product updates", external: true },
-  { label: "API documentation", href: "https://docs.ealsuite.com/docs/developer/api/overview", note: "Connect your systems to EalSuite", external: true },
+  { label: "API documentation", href: "https://docs.ealsuite.com/docs/developer/api/overview/", note: "Connect your systems to EalSuite", external: true },
   { label: "Support", href: "/support/", note: "Contact our support team" },
 ];
 export const company: Link[] = [

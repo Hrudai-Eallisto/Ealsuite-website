@@ -709,7 +709,7 @@ export const posts: BlogPost[] = [
         label: "Ministry of Finance: ministerial decisions on e-invoicing scope and timelines",
         url: "https://mof.gov.ae/en/news/ministry-of-finance-announces-the-issuance-of-two-ministerial-decisions-on-the-scope-of-obligations-and-the-timelines-for-implementing-the-electronic-invoicing-system-2/",
       },
-      { label: "Ministry of Finance: UAE eInvoicing", url: "https://mof.gov.ae/einvoicing/" },
+      { label: "Ministry of Finance: UAE eInvoicing", url: "https://mof.gov.ae/en/about-us/initiatives/einvoicing/" },
       {
         label: "Ministry of Finance: UAE Electronic Invoicing Guidelines (V2.0, October 2026)",
         url: "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
@@ -1194,7 +1194,7 @@ export const posts: BlogPost[] = [
         label: "u.ae: Corporate tax",
         url: "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
       },
-      { label: "Ministry of Finance: UAE eInvoicing", url: "https://mof.gov.ae/einvoicing/" },
+      { label: "Ministry of Finance: UAE eInvoicing", url: "https://mof.gov.ae/en/about-us/initiatives/einvoicing/" },
       { label: "Federal Tax Authority: UAE e-invoicing", url: "https://tax.gov.ae/en/taxes/Vat/uae.einvoicing.aspx" },
     ],
   },

@@ -24,7 +24,6 @@ export const homeContent = {
     { title: "GCC VAT", text: "Place of supply rules and the Bahrain VAT return." },
     { title: "Multi-currency", text: "AED base currency, shown with the dirham symbol." },
   ],
-  growTitle: "Grows with your business",
   industriesTitle: "Industries we serve",
   iso: { title: "Every location, one system", text: "Shops, warehouses, offices and deliveries work from the same live data." },
   releases: { title: "Latest releases", lead: "A new release roughly every two weeks.", all: "All release notes" },
@@ -81,22 +80,6 @@ export const homeContent = {
       { id: "crm", label: "Leads", title: "Every lead, from enquiry to sale", text: "A pipeline from first enquiry to won deal, with reminders.", points: ["Lead stages and assignment", "Won and lost leads by stage", "Follow-up reminders"], crop: "leadStages" },
       { id: "reports", label: "Reports", title: "Live reports, no spreadsheets", text: "Profit and loss, cash flow, aging and stock, always current.", points: ["Customisable dashboards", "Period and year comparisons", "Export to Excel and PDF"], crop: "profitLoss" },
     ] as { id: string; label: string; title: string; text: string; points: string[]; crop: CropId }[],
-  },
-
-  /** Growth slider: one stage per business size (same order as the sizes list). */
-  growth: {
-    sizeLabel: "Business size",
-    team: "Team",
-    users: "Typical users",
-    branches: "Branches",
-    /** Link text per stage (same order as the sizes list). */
-    links: ["ERP for startups", "ERP for SMEs", "ERP for medium businesses", "ERP for large businesses"],
-    stages: [
-      { team: "1–10 people", users: "3", branches: "1", setup: ["Sales", "Purchase", "Inventory", "Accounting"], extra: "Quick setup, with VAT ready from day one." },
-      { team: "10–50 people", users: "12", branches: "2", setup: ["Sales", "Purchase", "Inventory", "Accounting", "Projects", "Leads"], extra: "Approval workflows and migration from spreadsheets or Tally." },
-      { team: "50–250 people", users: "45", branches: "5", setup: ["Sales", "Purchase", "Inventory", "Accounting", "Projects", "Leads", "HRM", "Manufacturing"], extra: "Multiple branches, roles and custom forms." },
-      { team: "250+ people", users: "150+", branches: "Several companies", setup: ["Every module", "Custom dashboards", "Form Rules", "Audit logs", "Axle app builder"], extra: "Multi-company control with audit trails." },
-    ],
   },
 
   /** Bilingual invoice demo: the toggle's own labels (the invoice itself is shown in both languages). */

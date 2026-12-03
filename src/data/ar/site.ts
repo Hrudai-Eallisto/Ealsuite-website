@@ -208,19 +208,19 @@ export const resources: Link[] = [
 export const forCustomers: Link[] = [
   {
     "label": "التوثيق",
-    "href": "https://docs.ealsuite.com/docs/intro",
+    "href": "https://docs.ealsuite.com/docs/intro/",
     "note": "أدلة الوحدات والمراجع",
     "external": true
   },
   {
     "label": "ملاحظات الإصدار",
-    "href": "https://docs.ealsuite.com/docs/release-notes",
+    "href": "https://docs.ealsuite.com/docs/release-notes/",
     "note": "أحدث تحديثات المنتج",
     "external": true
   },
   {
     "label": "توثيق API",
-    "href": "https://docs.ealsuite.com/docs/developer/api/overview",
+    "href": "https://docs.ealsuite.com/docs/developer/api/overview/",
     "note": "اربط أنظمتك بـ EalSuite",
     "external": true
   },

@@ -724,7 +724,7 @@ export const posts: BlogPost[] = [
       },
       {
         "label": "وزارة المالية: الفوترة الإلكترونية في الإمارات",
-        "url": "https://mof.gov.ae/einvoicing/"
+        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
       },
       {
         "label": "وزارة المالية: إرشادات الفوترة الإلكترونية في الإمارات (الإصدار 2.0، أكتوبر 2026)",
@@ -1323,7 +1323,7 @@ export const posts: BlogPost[] = [
       },
       {
         "label": "وزارة المالية: الفوترة الإلكترونية في الإمارات",
-        "url": "https://mof.gov.ae/einvoicing/"
+        "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
       },
       {
         "label": "الهيئة الاتحادية للضرائب: الفوترة الإلكترونية في الإمارات",

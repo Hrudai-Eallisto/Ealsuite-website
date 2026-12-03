@@ -1,6 +1,6 @@
 "use client";
 
-// Interactive blocks on the home page: bilingual invoice and growth slider.
+// Interactive block on the home page: the bilingual invoice.
 import { useState } from "react";
 import type { HomeContent } from "@/data/home";
 import { Stamp, paper } from "@/components/art/Art";
@@ -48,37 +48,6 @@ export function BilingualInvoice({ label = "Invoice language", start = "en" }: {
         </dl>
         <Stamp label={lang === "ar" ? "مدفوع" : "PAID"} date="14 OCT 2026" className={s.invStamp} />
       </div>
-      </div>
-    </div>
-  );
-}
-
-/* ---------- growth slider ---------- */
-type Size = { label: string; href: string };
-export function GrowthDial({ t, sizes }: { t: HomeContent["growth"]; sizes: Size[] }) {
-  const [i, setI] = useState(1);
-  const st = t.stages[i];
-  const size = sizes[i];
-  return (
-    <div className={s.dial}>
-      <div className={s.dialTrack}>
-        <label htmlFor="growth" className={s.srOnly}>{t.sizeLabel}</label>
-        <input id="growth" type="range" min={0} max={3} step={1} value={i} onChange={(e) => setI(Number(e.target.value))} style={{ ["--p" as string]: `${(i / 3) * 100}%` }} />
-        <div className={s.dialLabels}>
-          {sizes.map((sz, k) => (
-            <button key={sz.href} type="button" className={k === i ? s.dialOn : ""} onClick={() => setI(k)}>{sz.label}</button>
-          ))}
-        </div>
-      </div>
-      <div className={s.dialCard} key={i}>
-        <div className={s.dialStats}>
-          <div><span>{t.team}</span><b>{st.team}</b></div>
-          <div><span>{t.users}</span><b>{st.users}</b></div>
-          <div><span>{t.branches}</span><b>{st.branches}</b></div>
-        </div>
-        <div className={s.dialChips}>{st.setup.map((m) => <span key={m}>{m}</span>)}</div>
-        <p>{st.extra}</p>
-        <a className={s.textLink} href={size.href}>{t.links[i]} <span aria-hidden="true">→</span></a>
       </div>
     </div>
   );

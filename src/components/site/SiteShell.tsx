@@ -9,7 +9,7 @@ import "@/app/(site)/site.css";
 
 // Readex Pro: one geometric typeface designed for both Latin and Arabic, so English and Arabic pages
 // share a type system that sits well beside the Raleway logo. Variable font: one file covers every weight.
-// IBM Plex Mono stays for figures and document numbers (tabular digits).
+// Figures and document numbers use the same face with tabular digits (see site.css).
 const body = Readex_Pro({ subsets: ["latin"], variable: "--font-body", display: "swap" });
 // The Arabic glyphs are only needed on Arabic text, so they are not preloaded on every page.
 const arabic = Readex_Pro({ subsets: ["arabic"], variable: "--font-arabic", display: "swap", preload: false });

@@ -53,7 +53,7 @@ export const whyContent: WhyContent = {
       "text": "أنشئ الفواتير وفواتير الموردين والمدفوعات واقرأها عبر واجهة API، واربط أدوات مثل GitHub وZoom وSlack.",
       "link": {
         "label": "اقرأ توثيق API",
-        "href": "https://docs.ealsuite.com/docs/developer/api/overview"
+        "href": "https://docs.ealsuite.com/docs/developer/api/overview/"
       }
     }
   ],

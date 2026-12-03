@@ -55,7 +55,7 @@ export const whyContent = {
       icon: "plug",
       title: "Connect your other software",
       text: "Create and read invoices, bills and payments through the EalSuite API, and connect tools such as GitHub, Zoom and Slack.",
-      link: { label: "Read the API documentation", href: "https://docs.ealsuite.com/docs/developer/api/overview" },
+      link: { label: "Read the API documentation", href: "https://docs.ealsuite.com/docs/developer/api/overview/" },
     },
   ] as Reason[],
 

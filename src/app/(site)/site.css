@@ -61,6 +61,7 @@ body {
   margin: 0;
   background: var(--c-white);
   color: var(--c-charcoal);
+  font-family: "Segoe UI", system-ui, sans-serif;   /* fallback for anything outside .site, which sets the brand font */
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }

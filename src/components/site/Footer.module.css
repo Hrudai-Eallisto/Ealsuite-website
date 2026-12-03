@@ -11,8 +11,9 @@
 
 .cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
 .colTitle { font: 600 var(--fs-sm)/1 var(--f-body); color: var(--c-ink); margin-bottom: 14px; letter-spacing: 0; }
-.cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.cols a { color: var(--c-muted); text-decoration: none; font-size: var(--fs-sm); transition: color .2s; }
+.cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+/* Each link is at least 24px tall (WCAG 2.5.8 target size) while keeping the same visual spacing. */
+.cols a { display: inline-block; padding-block: 3px; color: var(--c-muted); text-decoration: none; font-size: var(--fs-sm); line-height: 1.4; transition: color .2s; }
 .cols a:hover { color: var(--c-action); }
 
 .bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: var(--fs-xs); border-top: 1px solid var(--c-line); padding-top: 18px; }

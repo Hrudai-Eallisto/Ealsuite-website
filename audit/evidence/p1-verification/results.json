@@ -87,12 +87,12 @@
  ],
  "homeBooking": {
   "calRequestsBeforeScroll": 0,
-  "calRequestsAfterScroll": 90,
+  "calRequestsAfterScroll": 81,
   "iframe": true
  },
  "contactBooking_mobile": {
-  "iframeH": 2228,
-  "boxH": 2228,
+  "iframeH": 1612,
+  "boxH": 1612,
   "cardScroll": 0,
   "boxScroll": 0,
   "nestedScroll": false
@@ -105,9 +105,9 @@
   "nestedScroll": false
  },
  "intro": {
-  "msUntilDone": 2765,
+  "msUntilDone": 3243,
   "skipButtonShown": true,
-  "msFromSkipClickToDone": 849
+  "msFromSkipClickToDone": 1036
  },
  "ribbon_touch phone": {
   "liveCanvasRunning": false
