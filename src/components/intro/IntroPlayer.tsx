@@ -26,14 +26,12 @@ export default function IntroPlayer() {
   const [phase, setPhase] = useState<Phase>("wait");
   const [still, setStill] = useState(false);
   const [alive, setAlive] = useState(false);   // script is running: switch off the CSS safety timer
-  const [skipLabel, setSkipLabel] = useState("Skip intro");
   const finishRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     const root = document.documentElement;
     if (root.dataset.intro !== "on") { setPhase("gone"); return; }
     setAlive(true);
-    if (root.lang === "ar") setSkipLabel("تخطي المقدمة");
     const v = video.current;
     const timers: number[] = [];
     const later = (fn: () => void, ms: number) => timers.push(window.setTimeout(fn, ms));
@@ -100,7 +98,7 @@ export default function IntroPlayer() {
 
   if (phase === "gone") return null;
   return (
-    // A click or tap anywhere, Escape, or the Skip button ends the intro straight away.
+    // A click or tap anywhere, or Escape, ends the intro straight away.
     <div className={`${s.intro} ${phase === "wait" ? "" : s.go} ${phase === "glide" ? s.glide : ""} ${still ? s.still : ""} ${alive ? s.alive : ""}`} onClick={() => finishRef.current()}>
       <div className={s.lockup} ref={lockupRef} role="img" aria-label="EalSuite">
         <div className={s.mark} ref={markRef}>
@@ -116,7 +114,6 @@ export default function IntroPlayer() {
           <div className={s.spacer} />
         </div>
       </div>
-      {alive && phase !== "glide" && <button type="button" className={s.skip} onClick={(e) => { e.stopPropagation(); finishRef.current(); }}>{skipLabel}</button>}
     </div>
   );
 }

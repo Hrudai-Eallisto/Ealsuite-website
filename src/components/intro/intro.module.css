@@ -46,15 +46,6 @@
 .word span { display: inline-block; transform: translateY(112%); }
 .go .word span { animation: letterUp .6s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(.75s + var(--i) * 35ms); }   /* as the swirl settles */
 .still.go .word span { animation-delay: calc(.3s + var(--i) * 35ms); }
-/* Visible way out of the intro (Escape and a click anywhere also skip it). */
-.skip {
-  position: absolute; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); left: 50%; translate: -50% 0;
-  padding: 8px 16px; border: 1px solid var(--c-line, #ebe5df); border-radius: 999px; background: #fff;
-  font: 500 14px/1.2 var(--f-body, system-ui, sans-serif); color: var(--c-ink, #0b0b0c); cursor: pointer;
-  opacity: 0; animation: skipIn .3s .4s forwards;
-}
-.skip:hover { border-color: var(--c-soft, #6e6a65); }
-@keyframes skipIn { to { opacity: 1; } }
 @keyframes letterUp { to { transform: none; } }
 
 /* Invisible: matches the header logo's spacer so the word sits at exactly the same height. */
