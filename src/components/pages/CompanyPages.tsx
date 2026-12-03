@@ -218,7 +218,7 @@ export function ConfirmationPage({ locale }: { locale: Locale }) {
 function TourVideo({ video }: { video: { id: string; title: string } }) {
   const src = `/media/demos/${video.id}`;
   return (
-    <video className={vid.video} controls playsInline muted preload="metadata" poster={`${src}.jpg`} aria-label={video.title} width={1920} height={1080} dir="ltr">
+    <video className={vid.video} controls playsInline muted preload="metadata" poster={`${src}-poster.webp`} aria-label={video.title} width={1920} height={1080} dir="ltr">
       <source src={`${src}.mp4`} type="video/mp4" />
     </video>
   );
@@ -232,7 +232,7 @@ export function TourPage({ locale }: { locale: Locale }) {
   const { videoText: vt, videos } = tt;
   const { overview, walkthrough, workflows } = videos;
   // The overview video's poster is the largest thing on screen when the page opens: fetch it first.
-  preload(`/media/demos/${overview.id}.jpg`, { as: "image", fetchPriority: "high" });
+  preload(`/media/demos/${overview.id}-poster.webp`, { as: "image", fetchPriority: "high" });
   return (
     <>
       <Seo {...tt.seo} />

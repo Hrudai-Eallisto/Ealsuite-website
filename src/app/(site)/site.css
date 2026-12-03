@@ -70,7 +70,7 @@ body {
   --f-display: var(--font-body), "Segoe UI", system-ui, sans-serif;
   --f-body: var(--font-body), "Segoe UI", system-ui, sans-serif;
   --f-mono: var(--font-body), "Segoe UI", system-ui, sans-serif;   /* figures: the body face, tabular digits (below) */
-  --f-arabic: var(--font-arabic), "Segoe UI", Tahoma, sans-serif;
+  --f-arabic: var(--font-body), "Segoe UI", Tahoma, sans-serif;
   font: 400 16px/1.6 var(--f-body);
   overflow-x: clip;   /* safety net: nothing inside the page can make it scroll sideways */
 }
@@ -87,11 +87,11 @@ p { margin: 0; }
 .skip-link { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--c-orange-dark); color: #fff; padding: 10px 14px; border-radius: 8px; text-decoration: none; }
 .skip-link:focus { top: 12px; }
 
-/* Arabic pages: Arabic typeface first (it carries Latin too), natural letter spacing
+/* Arabic pages: the same Readex Pro (its Arabic glyphs load by unicode-range), Tahoma before system fallbacks, natural letter spacing
    (tracking breaks the joins between Arabic letters) and more line height for Arabic script. */
 .site[dir="rtl"] {
-  --f-display: var(--font-arabic), var(--font-body), "Segoe UI", Tahoma, sans-serif;
-  --f-body: var(--font-arabic), var(--font-body), "Segoe UI", Tahoma, sans-serif;
+  --f-display: var(--font-body), "Segoe UI", Tahoma, sans-serif;
+  --f-body: var(--font-body), "Segoe UI", Tahoma, sans-serif;
   font-size: 17px;
   line-height: 1.75;
 }

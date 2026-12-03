@@ -1,9 +1,53 @@
 {
   "source": "https://docs.ealsuite.com/docs/release-notes",
-  "fetchedAt": "2026-11-24",
-  "count": 174,
+  "fetchedAt": "2026-12-03",
+  "count": 176,
   "first": "2021-02-17",
   "latest": [
+    {
+      "date": "2026-11-28",
+      "features": [
+        {
+          "title": "Detailed Trial Balance – Excel Export",
+          "text": "Detailed trial balance can be exported to Excel."
+        },
+        {
+          "title": "Bank Charges on Supplier Payments",
+          "text": "Supplier payments can record bank charges. The payment posting and preference are updated so charges post with the payment."
+        }
+      ],
+      "enhancements": [
+        {
+          "title": "Dashboard Widget Lookup Updates",
+          "text": "Lookup fields are supported in the widget builder, with field aliases, date/time formatting, axis-type options and code cleanup."
+        }
+      ],
+      "fixes": 2
+    },
+    {
+      "date": "2026-11-14",
+      "features": [
+        {
+          "title": "Payment Logs",
+          "text": "Activity logs are now recorded for payments."
+        },
+        {
+          "title": "Global Search",
+          "text": "Workspace-wide search across modules (invoices, customers, suppliers, payments and more). Includes a dedicated search UI, per-module result limits, a \"view all\" option and search providers for selected modules."
+        }
+      ],
+      "enhancements": [
+        {
+          "title": "Relay Customer Creation Permission",
+          "text": "Updated the permission check for creating customers from Relay."
+        },
+        {
+          "title": "Daily Van Summary Report Tooltips",
+          "text": "A new tooltip helper, with tooltips added to the daily van summary report."
+        }
+      ],
+      "fixes": 3
+    },
     {
       "date": "2026-10-31",
       "features": [
@@ -52,54 +96,6 @@
         {
           "title": "Security Improvements",
           "text": "Security has been strengthened with internal changes."
-        }
-      ],
-      "fixes": 4
-    },
-    {
-      "date": "2026-10-03",
-      "features": [
-        {
-          "title": "Bill View Tabs",
-          "text": "Tables below the Terms section on bill view pages are now tabs, and actions in them no longer reload the whole page."
-        },
-        {
-          "title": "Advanced HRMS",
-          "text": "Advanced HRMS can now be enabled for your organisation, with guided confirmation during setup."
-        },
-        {
-          "title": "Thermal Print Custom Fields",
-          "text": "Bill and customer custom fields can now be shown on thermal prints."
-        }
-      ],
-      "enhancements": [
-        {
-          "title": "Improved Email Formatting",
-          "text": "Email message bodies are now better formatted."
-        },
-        {
-          "title": "Axle Builder Add-ons",
-          "text": "The Import App button has moved under app builder add-ons."
-        }
-      ],
-      "fixes": 4
-    },
-    {
-      "date": "2026-09-19",
-      "features": [
-        {
-          "title": "Default Quote Expiry Days",
-          "text": "Set a default expiry period for quotes in preferences, filled in automatically on new quotes."
-        }
-      ],
-      "enhancements": [
-        {
-          "title": "Remove User from Branch",
-          "text": "Removing a user from a branch now updates all related records correctly."
-        },
-        {
-          "title": "Opening Balance Inputs",
-          "text": "Opening balance fields in preferences now update on any input, including paste."
         }
       ],
       "fixes": 4

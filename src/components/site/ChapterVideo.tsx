@@ -24,7 +24,7 @@ export default function ChapterVideo({ id, title, chapters, label }: { id: strin
   };
   return (
     <div className={v.chaptered}>
-      <video ref={ref} className={v.video} controls playsInline muted preload="metadata" poster={`${src}.jpg`} aria-label={title} width={1920} height={1080} dir="ltr" onTimeUpdate={onTime}>
+      <video ref={ref} className={v.video} controls playsInline muted preload="metadata" poster={`${src}-poster.webp`} aria-label={title} width={1920} height={1080} dir="ltr" onTimeUpdate={onTime}>
         <source src={`${src}.mp4`} type="video/mp4" />
       </video>
       <nav className={v.chapters} aria-label={label}>

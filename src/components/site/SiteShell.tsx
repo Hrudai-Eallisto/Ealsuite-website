@@ -10,9 +10,9 @@ import "@/app/(site)/site.css";
 // Readex Pro: one geometric typeface designed for both Latin and Arabic, so English and Arabic pages
 // share a type system that sits well beside the Raleway logo. Variable font: one file covers every weight.
 // Figures and document numbers use the same face with tabular digits (see site.css).
+// One instance: the generated CSS covers Latin and Arabic by unicode-range, and only the Latin file is preloaded.
+// (A second Readex_Pro call for Arabic redeclared the Latin file under the same name, so every page downloaded it twice.)
 const body = Readex_Pro({ subsets: ["latin"], variable: "--font-body", display: "swap" });
-// The Arabic glyphs are only needed on Arabic text, so they are not preloaded on every page.
-const arabic = Readex_Pro({ subsets: ["arabic"], variable: "--font-arabic", display: "swap", preload: false });
 
 /** Fonts, header and footer for every redesigned page (and the 404 page). */
 export default function SiteShell({ children, locale = "en" }: { children: ReactNode; locale?: Locale }) {
@@ -37,7 +37,7 @@ export default function SiteShell({ children, locale = "en" }: { children: React
     company: [{ title: n.groups.company, links: site.company }],
   };
   return (
-    <div className={`site ${body.variable} ${arabic.variable}`} lang={htmlLang(locale)} dir={dir(locale)}>
+    <div className={`site ${body.variable}`} lang={htmlLang(locale)} dir={dir(locale)}>
       <a className="skip-link" href="#main">{t.skip}</a>
       <Header locale={locale} panels={panels} t={n} />
       {children}

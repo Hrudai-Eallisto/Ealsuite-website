@@ -54,7 +54,7 @@ is localhost. That is correct.
 | `/` | 94 | 98 | Mobile LCP 2.9 s |
 | `/features/` | 100 | 100 | |
 | `/features/sales/` (new) | 92 | 100 | Mobile LCP 3.3 s |
-| `/product-tour/` | **79** | 98 | Mobile LCP 5.9 s; 557 KiB of images could be smaller |
+| `/product-tour/` | 79 → **90** | 98 → 100 | Fixed after the re-audit: 1280px WebP posters (628 → 112 KB) and one font download instead of two. Mobile LCP 5.9 → 3.6 s, page weight 930 → 426 KiB |
 | `/contact/` | 100 | 100 | Best practices 77: cal.com sets third-party cookies |
 | `/manufacturing-erp-uae/` | 92 | 100 | Mobile LCP 3.4 s |
 | `/why-ealsuite/` | 100 | 100 | |
@@ -102,7 +102,7 @@ Same scale and rules as the first audit: 10 is best in class, 7 is solid profess
 
 | Item | Effect | Effort |
 |---|---|---|
-| Smaller poster images on `/product-tour/` (557 KiB savings) | Mobile performance 79 → about 95 | Small |
+| ~~Smaller poster images on `/product-tour/`~~ | Done: mobile 79 → 90 (four clean runs: 90, 90, 90, 91) | — |
 | Reduce main-thread work on `/ar/` | Arabic home 82–88 → 95+ | Small to medium |
 | Shorten 5 Arabic meta descriptions and 2 Arabic titles | SEO tidy-up | Small |
 | Move the remaining 13 font sizes and 103 spacing values to tokens | Typography, spacing | Small |

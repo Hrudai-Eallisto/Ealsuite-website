@@ -1,4 +1,4 @@
-// Videos on /product-tour/. Files: public/media/demos/<id>.mp4 and <id>.jpg (poster); edit projects in design/demos-uae/.
+// Videos on /product-tour/. Files: public/media/demos/<id>.mp4, <id>-poster.webp (1280px page poster) and <id>.jpg (1920px thumbnail for search); edit projects in design/demos-uae/.
 // Arabic copy: src/data/ar/tourVideos.ts (same shape). The videos themselves are in English.
 export type Chapter = { label: string; at: number };
 export type TourVideo = {
