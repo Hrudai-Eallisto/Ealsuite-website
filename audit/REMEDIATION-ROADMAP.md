@@ -163,5 +163,5 @@ Lighthouse mobile vs the P1 build (same local server): home 72 → 74, features 
 | P3-8 | Not done (by design) | Larger section padding would lengthen pages again. |
 | P3-9 | Done in P2-1 | |
 
-Open content question for the owner: the SaaS & subscription page and its home-page entry promise recurring billing, renewals, churn and customer-lifetime-value analytics; none of these appear in docs.ealsuite.com or the release notes.
+SaaS & subscription claims (recurring billing, renewals, churn and customer-lifetime-value analytics): not in docs.ealsuite.com, but **confirmed true by the owner on 3 December 2026** — kept as published. Adding them to the docs would let future reviews verify them.
 Verification on the production build: axe 0 violations on 32 scans (16 pages × desktop/mobile), no overflow, no page errors; P1 and P2 browser checks still pass (`evidence/p3-verification/`, `evidence/p1-verification/results.json`, `evidence/p2-verification/results.json`).
