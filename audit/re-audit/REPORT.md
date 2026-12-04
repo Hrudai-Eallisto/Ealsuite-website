@@ -61,7 +61,7 @@ is localhost. That is correct.
 | `/about/` | 100 | 100 | |
 | `/blog/` | 100 | 100 | |
 | `/blog/how-to-choose-erp-uae/` | 100 | 100 | |
-| `/ar/` | 88 | **82** | Main-thread work: TBT 182 ms mobile, 293 ms desktop |
+| `/ar/` | 88 → **91–92** | 82 → **98** | Fixed after the re-audit. The desktop 82 was a run on a slowed-down machine (Lighthouse CPU benchmark 604, normal is about 4,000). Mobile: the Arabic font is now preloaded, so the page no longer lays out twice when it arrives (TBT 160–260 ms → 20–60 ms over three runs each) |
 
 ## Updated scores
 
@@ -103,7 +103,8 @@ Same scale and rules as the first audit: 10 is best in class, 7 is solid profess
 | Item | Effect | Effort |
 |---|---|---|
 | ~~Smaller poster images on `/product-tour/`~~ | Done: mobile 79 → 90 (four clean runs: 90, 90, 90, 91) | — |
-| Reduce main-thread work on `/ar/` | Arabic home 82–88 → 95+ | Small to medium |
+| ~~Reduce main-thread work on `/ar/`~~ | Done: 91–92 mobile, 98 desktop, now level with the English home | — |
+| Home page LCP (3.1–3.2 s) and Speed Index (3.7–3.9 s) on mobile, both languages | Mostly the intro animation and the hero screenshot. `content-visibility` was tried and rejected: it halved layout work but made below-the-fold screenshots load late | Medium |
 | Shorten 5 Arabic meta descriptions and 2 Arabic titles | SEO tidy-up | Small |
 | Move the remaining 13 font sizes and 103 spacing values to tokens | Typography, spacing | Small |
 | Manual screen-reader pass (NVDA, VoiceOver) | Confirms the accessibility score | Half a day |
