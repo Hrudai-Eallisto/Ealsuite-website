@@ -7,7 +7,7 @@
 }
 .jump a {
   display: inline-flex; align-items: baseline; gap: var(--sp-2); padding: var(--sp-2) var(--sp-4); border-radius: var(--r-pill);
-  background: rgba(255, 255, 255, .95); border: 1px solid #ebe5df; color: var(--c-ink); text-decoration: none; font-weight: 500; font-size: .95rem;
+  border: 1px solid #ebe5df; color: var(--c-ink); text-decoration: none; font-weight: 500; font-size: .95rem;
   transition: border-color .2s, background .2s;
 }
 .jump a:hover { border-color: var(--c-action); background: #fff; }

@@ -1,11 +1,11 @@
 /* "Why EalSuite?" page. Uses the tokens from site.css. */
 .wrap { max-width: var(--w-page); margin: 0 auto; padding-inline: var(--gutter); }
 .section { padding: var(--section-pad) 0; position: relative; }
-.alt { background: var(--c-alt); }
+.alt { background: none; }
 .head { display: grid; gap: var(--sp-3); max-width: 720px; margin-bottom: clamp(28px, 4vw, 44px); }
 .h2 { font: 700 var(--fs-h2)/1.12 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
 .lead { font-size: var(--fs-lead); line-height: 1.65; color: var(--c-muted); max-width: 60ch; }
-.link { display: inline-flex; gap: var(--sp-2); width: fit-content; margin-top: var(--sp-1); font-weight: 600; color: var(--c-action); text-decoration: none; }
+.link { display: inline-flex; gap: var(--sp-2); width: fit-content; margin-top: var(--sp-1); font-weight: 600; color: var(--c-link); text-decoration: none; }
 .link:hover { text-decoration: underline; }
 
 /* Key figures band */
@@ -21,7 +21,7 @@
 .reasons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
 .reason {
   display: grid; align-content: start; gap: var(--sp-3); padding: 28px; border-radius: var(--r-xl);
-  border: 1px solid var(--c-line); background: rgba(255, 255, 255, .94);
+  border: 1px solid var(--c-line);
   transition: border-color .2s var(--ease), box-shadow .2s var(--ease), transform .2s var(--ease);
 }
 .reason:hover { border-color: rgba(228, 116, 10, .45); box-shadow: var(--shadow-md); transform: translateY(-2px); }
@@ -38,7 +38,7 @@
 .releases { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: var(--sp-7); align-items: center; }
 .releases .lead { margin-top: var(--sp-3); }
 .stats { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-4); }
-.stats div { padding: var(--sp-5); border: 1px solid var(--c-line); border-radius: var(--r-xl); background: rgba(255, 255, 255, .94); display: flex; flex-direction: column-reverse; gap: var(--sp-2); }
+.stats div { padding: var(--sp-5); border: 1px solid var(--c-line); border-radius: var(--r-xl); display: flex; flex-direction: column-reverse; gap: var(--sp-2); }
 .stats dt { font-size: var(--fs-sm); color: var(--c-muted); }
 .stats dd { margin: 0; font: 700 clamp(2rem, 4vw, 2.8rem)/1 var(--f-display); color: var(--c-orange-dark); }
 
@@ -52,7 +52,7 @@
 
 /* Customer quotes */
 .quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
-.quote { margin: 0; display: grid; align-content: space-between; gap: var(--sp-4); padding: 28px; border-radius: var(--r-xl); border: 1px solid var(--c-line); background: rgba(255, 255, 255, .94); }
+.quote { margin: 0; display: grid; align-content: space-between; gap: var(--sp-4); padding: 28px; border-radius: var(--r-xl); border: 1px solid var(--c-line); }
 .quote blockquote { margin: 0; color: var(--c-ink); line-height: 1.65; }
 .metric { font-size: var(--fs-sm); color: var(--c-muted); }
 .metric b { font: 700 1.8rem/1 var(--f-display); color: var(--c-orange-dark); margin-inline-end: var(--sp-2); }

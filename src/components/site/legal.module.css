@@ -11,7 +11,7 @@
 .doc :global(p) { margin: 0 0 var(--sp-4); color: var(--c-charcoal); }
 .doc :global(ul), .doc :global(ol) { margin: 0 0 var(--sp-4); padding-inline-start: var(--sp-5); }
 .doc :global(li) { margin-bottom: var(--sp-2); }
-.doc :global(a) { color: var(--c-action); }
+.doc :global(a) { color: var(--c-link); }
 .doc :global(strong), .doc :global(b) { color: var(--c-ink); }
 /* Arabic pages: the note that the English text is the authoritative version. */
 .doc p.note { margin: 0 0 var(--sp-2); padding: var(--sp-4) var(--sp-4); background: var(--c-peach); border-radius: var(--r-md); color: var(--c-ink); }

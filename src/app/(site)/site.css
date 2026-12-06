@@ -6,10 +6,10 @@
   --c-ink: #0b0b0c;
   --c-charcoal: #313131;
   --c-muted: #5e5e5e;
-  --c-soft: #6e6a65;        /* secondary text: 4.5:1+ on white, alt and peach */
+  --c-soft: #5f5b56;        /* secondary text: 6.6:1 on white, 4.5:1+ on alt and peach */
   --c-line: #ebe5df;
   --c-orange: #e4740a;       /* accents, borders, large figures only: 3.1:1 on white, too light for small text */
-  --c-orange-dark: #ad5305;  /* orange text at any size: 4.6:1+ on white and peach */
+  --c-orange-dark: #974804;  /* orange text at any size: 6.5:1 on white, 4.5:1+ on peach */
   --c-peach: #ffefe4;
   --c-teal: #0ea09e;
   --c-green: #357876;        /* primary buttons: the logo teal-green (#48a09e) darkened so white text reaches 5.1:1 */
@@ -19,6 +19,13 @@
   /* One action colour: buttons and text links share the green; orange is for accents, numbers and rules. */
   --c-action: var(--c-green);
   --c-action-hover: var(--c-green-dark);
+  --c-link: var(--c-green-dark);   /* link text: the darker green, 4.5:1+ on every tint; buttons keep --c-action */
+
+  /* The four logo colours (header stripe), as R G B so they can be tinted with alpha. */
+  --logo-teal: 72 160 158;     /* #48A09E */
+  --logo-ochre: 174 151 50;    /* #AE9732 */
+  --logo-red: 210 74 79;       /* #D24A4F */
+  --logo-orange: 215 122 41;   /* #D77A29 */
 
   /* Type scale. Headings: h1/h2 weight 700, h3/h4 weight 650. */
   --fs-display: clamp(2.3rem, 4.4vw, 3.6rem);  /* home hero */
@@ -75,6 +82,7 @@ body {
   overflow-x: clip;   /* safety net: nothing inside the page can make it scroll sideways */
 }
 img, svg, video, canvas { display: block; max-width: 100%; }
+
 /* Even-width digits wherever figures are set (numbers, amounts, document numbers). */
 .site :where(td, dd, time, [class*="No"], [class*="num"], [class*="length"], [class*="time"]) { font-variant-numeric: tabular-nums; }
 a { color: inherit; }

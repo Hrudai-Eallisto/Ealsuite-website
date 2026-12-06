@@ -6,7 +6,7 @@
 .brand p { font-size: var(--fs-sm); }
 .social :global(.social-links) { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--sp-2); }
 .social :global(.social-links a) { display: grid; place-items: center; width: 34px; height: 34px; border-radius: var(--r-sm); border: 1px solid var(--c-line); background: #fff; color: var(--c-charcoal); transition: color .2s, border-color .2s; }
-.social :global(.social-links a:hover) { color: var(--c-action); border-color: var(--c-action); }
+.social :global(.social-links a:hover) { color: var(--c-link); border-color: var(--c-action); }
 .social :global(.social-links svg) { width: 15px; height: 15px; fill: currentColor; }
 
 .cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
@@ -14,7 +14,7 @@
 .cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 /* Each link is at least 24px tall (WCAG 2.5.8 target size) while keeping the same visual spacing. */
 .cols a { display: inline-block; padding-block: 3px; color: var(--c-muted); text-decoration: none; font-size: var(--fs-sm); line-height: 1.4; transition: color .2s; }
-.cols a:hover { color: var(--c-action); }
+.cols a:hover { color: var(--c-link); }
 
 .bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--sp-2) var(--sp-5); font-size: var(--fs-xs); border-top: 1px solid var(--c-line); padding-top: var(--sp-4); }
 .bottom a { color: var(--c-charcoal); }
@@ -34,4 +34,4 @@
 
 .phone { font-size: var(--fs-sm); color: var(--c-muted); }
 .phone a { color: var(--c-ink); font-weight: 600; text-decoration: none; }
-.phone a:hover { color: var(--c-action); }
+.phone a:hover { color: var(--c-link); }

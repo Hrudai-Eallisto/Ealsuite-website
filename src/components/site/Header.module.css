@@ -18,7 +18,7 @@
 /* Brand line along the bottom edge of the header, in the four logo colours. */
 .brandRule {
   position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; pointer-events: none;
-  background: linear-gradient(90deg, #48A09E 0 25%, #AE9732 25% 50%, #D24A4F 50% 75%, #D77A29 75%);
+  background: linear-gradient(90deg, rgb(var(--logo-teal)) 0 25%, rgb(var(--logo-ochre)) 25% 50%, rgb(var(--logo-red)) 50% 75%, rgb(var(--logo-orange)) 75%);
 }
 
 .links { list-style: none; margin: 0 0 0 var(--sp-2); padding: 0; display: flex; gap: 2px; flex: 1; }
@@ -37,7 +37,7 @@
 .lang > span, .lang > a { padding: var(--sp-1) var(--sp-3); border-radius: var(--r-md); line-height: 1.2; }
 .langOn { background: var(--c-peach); color: var(--c-orange-dark); }
 .langOff { color: var(--c-muted); text-decoration: none; transition: background-color .15s, color .15s; }
-.langOff:hover { color: var(--c-action); background: var(--c-alt); }
+.langOff:hover { color: var(--c-link); background: var(--c-alt); }
 .lang [lang="ar"] { font-family: var(--f-arabic); }
 .cta {
   display: inline-flex; align-items: center; height: var(--btn-h-sm); padding: var(--btn-pad-sm); border-radius: var(--r-md);

@@ -1,15 +1,15 @@
 /* Blog index and article pages. Uses the tokens from site.css. */
 .list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.card { display: grid; gap: var(--sp-3); align-content: start; height: 100%; padding: var(--sp-5); border: 1px solid var(--c-line); border-radius: var(--r-lg); background: rgba(255, 255, 255, .95); text-decoration: none; color: inherit; transition: border-color .2s var(--ease), transform .2s var(--ease), box-shadow .2s var(--ease); }
+.card { display: grid; gap: var(--sp-3); align-content: start; height: 100%; padding: var(--sp-5); border: 1px solid var(--c-line); border-radius: var(--r-lg); text-decoration: none; color: inherit; transition: border-color .2s var(--ease), transform .2s var(--ease), box-shadow .2s var(--ease); }
 .card:hover { border-color: var(--c-action); transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .card h2 { font: 650 var(--fs-h4)/1.3 var(--f-display); color: var(--c-ink); }
 .card p { color: var(--c-muted); }
 .meta { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); font-size: var(--fs-xs); color: var(--c-soft); }
 .tags { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .tags span { font-size: var(--fs-2xs); font-weight: 500; padding: 3px var(--sp-2); border-radius: var(--r-pill); background: var(--c-peach); color: var(--c-orange-dark); }
-.more { font-weight: 600; color: var(--c-action); }
+.more { font-weight: 600; color: var(--c-link); }
 
-.article { max-width: 840px; margin: calc(92px + env(safe-area-inset-top, 0px)) auto 56px; padding: 0 clamp(20px, 5vw, 56px); background: rgba(255, 255, 255, .96); border: 1px solid var(--c-line); border-radius: var(--r-xl); }
+.article { max-width: 840px; margin: calc(92px + env(safe-area-inset-top, 0px)) auto 56px; padding: 0 clamp(20px, 5vw, 56px); border: 1px solid var(--c-line); border-radius: var(--r-xl); }
 .head { display: grid; gap: var(--sp-4); padding: clamp(28px, 4vw, 44px) 0 28px; }
 .title { font: 700 var(--fs-h1)/1.12 var(--f-display); letter-spacing: -.02em; color: var(--c-ink); }
 .lead { font-size: var(--fs-lead); line-height: 1.6; color: var(--c-muted); }
@@ -22,7 +22,7 @@
 .sources { display: grid; gap: var(--sp-2); padding: var(--sp-5) 0 40px; border-top: 1px solid var(--c-line); font-size: .95rem; }
 .sources h2 { font: 650 1.05rem/1.3 var(--f-display); color: var(--c-ink); }
 .sources ol { margin: 0; padding-inline-start: 1.3em; display: grid; gap: var(--sp-2); }
-.sources a { color: var(--c-action); word-break: break-word; }
+.sources a { color: var(--c-link); word-break: break-word; }
 .back { font-weight: 600; color: var(--c-orange-dark); text-decoration: none; width: fit-content; }
 .back:hover { text-decoration: underline; }
 
